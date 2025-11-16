@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ab43099cc3ebe250f78d99cc05013122" label="Courses" max_length="40" name="x_1825945_mock_ski_courses" type="collection">
+        <element display="true" label="Training" max_length="40" name="training" type="string"/>
+        <element label="Order" max_length="40" name="order" type="integer"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element label="Duration" max_length="40" name="duration" type="float"/>
+        <element label="URL" max_length="40" name="url" type="url"/>
+    </element>
+</database>

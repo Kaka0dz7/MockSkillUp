@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_header_footer">
+    <sp_header_footer action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[function() {
+  /* widget controller */
+  var c = this;
+}]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #663E02; 
+  color: white;
+  padding: 3rem 6rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.footer-logo img {
+  width: 60px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 5rem;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-column h4 {
+  color: #aeb6cf;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer-column a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.footer-column a:hover {
+  opacity: 0.7;
+}
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>true</has_preview>
+        <id>edx</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>Copy of LegalFooter</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+	
+})();]]></script>
+        <servicenow>false</servicenow>
+        <static>false</static>
+        <sys_class_name>sp_header_footer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-17 15:57:54</sys_created_on>
+        <sys_id>6e2144d7c32c7210f78d99cc050131c7</sys_id>
+        <sys_mod_count>118</sys_mod_count>
+        <sys_name>Copy of LegalFooter</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_header_footer_6e2144d7c32c7210f78d99cc050131c7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-11 19:51:34</sys_updated_on>
+        <template><![CDATA[<div class="footer">
+  <div class="footer-logo">
+    <img src="Colaborador.png" width="100" higth="100" alt="Logo EDX" />
+  </div>
+
+  <div class="footer-links">
+    <div class="footer-column">
+      <h4>EDX</h4>
+      <a href="#">Serviços</a>
+      <a href="#">Extreme Group</a>
+      <a href="#">Carreiras</a>
+      <a href="#">Compliance</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Nossas redes</h4>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Conheça</h4>
+      <a href="#">Nimo</a>
+    </div>
+  </div>
+</div>
+]]></template>
+    </sp_header_footer>
+</record_update>

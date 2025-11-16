@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="04d30949c33bee10f78d99cc05013162" extends="sys_import_set_row" label="Skill" max_length="40" name="x_1825945_mock_ski_skill" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Name" display="true" label="Skill" max_length="42" name="u_name" type="string"/>
+        <element choice="1" label="Technical" max_length="40" name="technical" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Experience" value="Experience"/>
+                <element inactive_on_update="false" label="Technical" value="technical"/>
+                <element inactive_on_update="false" label="General" value="general"/>
+                <element inactive_on_update="false" label="Language" value="language"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Level type" choice="1" label="Level type" max_length="40" name="u_level_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Basic" value="basic"/>
+                <element inactive_on_update="false" label="Advanced" value="advanced"/>
+                <element inactive_on_update="false" label="Intermediate" value="intermediate"/>
+            </choice>
+        </element>
+    </element>
+</database>

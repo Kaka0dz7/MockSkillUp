@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_translated">
+    <sys_translated action="INSERT_OR_UPDATE">
+        <element>name</element>
+        <id/>
+        <label>Widget teste</label>
+        <language>pt</language>
+        <name>sp_widget</name>
+        <sys_class_name>sys_translated</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:21:56</sys_created_on>
+        <sys_id>5cce0545c301b210f78d99cc0501317d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Widget teste</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sys_translated_5cce0545c301b210f78d99cc0501317d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:21:56</sys_updated_on>
+        <value>Widget teste</value>
+    </sys_translated>
+</record_update>

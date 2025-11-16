@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance_link">
+    <sp_instance_link action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <class_name>text-primary</class_name>
+        <color>primary</color>
+        <css/>
+        <glyph>dropbox</glyph>
+        <id/>
+        <kb_article/>
+        <kb_category/>
+        <kb_topic/>
+        <order>1</order>
+        <roles/>
+        <sc_cat_item display_value="Reportar Bug em Lote (Cliente)">b5274a2cc3276650f78d99cc0501310b</sc_cat_item>
+        <sc_category/>
+        <short_description>registre os bugs em lote</short_description>
+        <size>md</size>
+        <sp_column display_value="3">6bfd28bac3307e10f78d99cc050131af</sp_column>
+        <sp_page display_value="copy_of_sc_cat_item_1">566412e0c3557610f78d99cc05013159</sp_page>
+        <sp_widget display_value="icone de link">89f4670cc3d1f210f78d99cc0501319b</sp_widget>
+        <sys_class_name>sp_instance_link</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-14 13:04:17</sys_created_on>
+        <sys_id>f8f56b4cc3d1f210f78d99cc050131e9</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Registro de Bugs em Lote</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_instance_link_f8f56b4cc3d1f210f78d99cc050131e9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-15 20:31:09</sys_updated_on>
+        <title>Registro de Bugs em Lote</title>
+        <type>sc_cat_item</type>
+        <url/>
+        <widget_parameters><![CDATA[{
+	"link_template": {
+		"value": "",
+		"displayValue": ""
+	}
+}]]></widget_parameters>
+    </sp_instance_link>
+    <sys_translated_text action="delete_multiple" query="documentkey=f8f56b4cc3d1f210f78d99cc050131e9"/>
+    <sys_translated_text action="INSERT_OR_UPDATE">
+        <documentkey>f8f56b4cc3d1f210f78d99cc050131e9</documentkey>
+        <fieldname>short_description</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-14 13:04:17</sys_created_on>
+        <sys_id>34f56b4cc3d1f210f78d99cc050131ea</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-14 13:08:00</sys_updated_on>
+        <tablename>sp_instance_link</tablename>
+        <value>registre os bugs em lote</value>
+    </sys_translated_text>
+    <sys_translated_text action="INSERT_OR_UPDATE">
+        <documentkey>f8f56b4cc3d1f210f78d99cc050131e9</documentkey>
+        <fieldname>title</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-14 13:04:17</sys_created_on>
+        <sys_id>fcf5ef4cc3d1f210f78d99cc05013169</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-14 13:05:01</sys_updated_on>
+        <tablename>sp_instance_link</tablename>
+        <value>Registro de Bugs em Lote</value>
+    </sys_translated_text>
+</record_update>

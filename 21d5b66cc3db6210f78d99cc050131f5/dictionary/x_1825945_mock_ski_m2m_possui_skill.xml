@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1ee4c149c33bee10f78d99cc05013130" label="Possui Skill" max_length="40" name="x_1825945_mock_ski_m2m_possui_skill" type="collection">
+        <element attributes="encode_utf8=false" label="Skills" mandatory="true" max_length="32" name="x_1825945_mock_ski_skill" reference="x_1825945_mock_ski_skill" type="reference"/>
+        <element choice="1" label="Nível" max_length="40" name="nivel" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Intermediate" value="intermediate"/>
+                <element inactive_on_update="false" label="Advanced" value="advanced"/>
+                <element inactive_on_update="false" label="Basic" value="basic"/>
+            </choice>
+        </element>
+        <element choice="1" label="Technical" max_length="40" name="technical" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="General" value="general"/>
+                <element inactive_on_update="false" label="Technical" value="technical"/>
+                <element inactive_on_update="false" label="Language" value="language"/>
+            </choice>
+        </element>
+        <element label="Profissional" max_length="32" name="profissional" reference="x_1825945_mock_ski_team" type="reference"/>
+        <element display="true" label="Funcionário" mandatory="true" max_length="32" name="funcionario" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="funcionario"/>
+        </index>
+        <index name="index2">
+            <element name="profissional"/>
+        </index>
+        <index name="index3">
+            <element name="x_1825945_mock_ski_skill"/>
+        </index>
+    </element>
+</database>

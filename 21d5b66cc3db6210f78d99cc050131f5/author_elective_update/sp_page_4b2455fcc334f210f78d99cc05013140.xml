@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page">
+    <sp_page action="DELETE">
+        <category>other</category>
+        <css>section.page {&#13;
+	background-color: $sp-homepage-bg;&#13;
+}&#13;
+section.page, main.body {&#13;
+    padding-top: 0px !important;&#13;
+}&#13;
+</css>
+        <draft>false</draft>
+        <dynamic_title_structure>Bem-vindo ao Mock SkillUP</dynamic_title_structure>
+        <human_readable_url_structure/>
+        <id>edx</id>
+        <internal>false</internal>
+        <omit_watcher>false</omit_watcher>
+        <public>false</public>
+        <roles/>
+        <seo_script/>
+        <short_description/>
+        <sys_class_name>sp_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 13:51:26</sys_created_on>
+        <sys_id>4b2455fcc334f210f78d99cc05013140</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>edx</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_page_4b2455fcc334f210f78d99cc05013140</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-23 13:50:22</sys_updated_on>
+        <title>Copy of Home Page (1)</title>
+        <use_seo_script>false</use_seo_script>
+    </sp_page>
+    <sys_translated_text action="DELETE" query="documentkey=4b2455fcc334f210f78d99cc05013140"/>
+    <sys_translated_text action="DELETE">
+        <documentkey>4b2455fcc334f210f78d99cc05013140</documentkey>
+        <fieldname>dynamic_title_structure</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 13:51:26</sys_created_on>
+        <sys_id>0b24d5fcc334f210f78d99cc0501311e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-23 13:50:22</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value>Mock SkillUP</value>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>4b2455fcc334f210f78d99cc05013140</documentkey>
+        <fieldname>short_description</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 13:51:26</sys_created_on>
+        <sys_id>0f2455fcc334f210f78d99cc05013141</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-22 13:51:26</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>4b2455fcc334f210f78d99cc05013140</documentkey>
+        <fieldname>title</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 13:51:26</sys_created_on>
+        <sys_id>4b24d5fcc334f210f78d99cc0501311c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-22 13:52:09</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value>Extreme digital experience</value>
+    </sys_translated_text>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_page_4b2455fcc334f210f78d99cc05013140</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page"><sp_page action="INSERT_OR_UPDATE"><category>other</category><css>section.page {&#13;
+	background-color: $sp-homepage-bg;&#13;
+}&#13;
+section.page, main.body {&#13;
+    padding-top: 0px !important;&#13;
+}&#13;
+</css><draft>false</draft><dynamic_title_structure>Bem-vindo ao Mock SkillUP</dynamic_title_structure><human_readable_url_structure/><id>edx</id><internal>false</internal><omit_watcher>false</omit_watcher><public>false</public><roles/><seo_script/><short_description/><sys_class_name>sp_page</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-22 13:51:26</sys_created_on><sys_id>4b2455fcc334f210f78d99cc05013140</sys_id><sys_mod_count>3</sys_mod_count><sys_name>edx</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sp_page_4b2455fcc334f210f78d99cc05013140</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-23 13:50:22</sys_updated_on><title>Copy of Home Page (1)</title><use_seo_script>false</use_seo_script></sp_page><sys_translated_text action="delete_multiple" query="documentkey=4b2455fcc334f210f78d99cc05013140"/><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>4b2455fcc334f210f78d99cc05013140</documentkey><fieldname>dynamic_title_structure</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-22 13:51:26</sys_created_on><sys_id>0b24d5fcc334f210f78d99cc0501311e</sys_id><sys_mod_count>2</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-23 13:50:22</sys_updated_on><tablename>sp_page</tablename><value>Mock SkillUP</value></sys_translated_text><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>4b2455fcc334f210f78d99cc05013140</documentkey><fieldname>short_description</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-22 13:51:26</sys_created_on><sys_id>0f2455fcc334f210f78d99cc05013141</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-22 13:51:26</sys_updated_on><tablename>sp_page</tablename><value/></sys_translated_text><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>4b2455fcc334f210f78d99cc05013140</documentkey><fieldname>title</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-22 13:51:26</sys_created_on><sys_id>4b24d5fcc334f210f78d99cc0501311c</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-22 13:52:09</sys_updated_on><tablename>sp_page</tablename><value>Extreme digital experience</value></sys_translated_text></record_update>]]></payload>
+        <payload_hash>1332561321</payload_hash>
+        <record_name>edx</record_name>
+        <reverted_from/>
+        <source>f365e6f4c3f8f210f78d99cc0501315f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-23 13:50:22</sys_created_on>
+        <sys_id>c98dda89c3bc3610f78d99cc0501319b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a1155b9f50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-23 13:50:22</sys_updated_on>
+        <type>Page</type>
+        <update_guid>418dda891dbc361097ed09f5dd3f059b</update_guid>
+        <update_guid_history>418dda891dbc361097ed09f5dd3f059b:1332561321,952a92c593bc36102e736bcbbeb39100:-645561240,2954d9fc6b34f2101cfcde552786e465:-961352759,4724d5fcbb34f210ffcb224344eb491f:1741801949,8724d5fc1234f21060aecbcf0bd2581d:2075137315,cb2455fc5d34f210430ea61b8c614142:1359314186</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="edx">2a65ef59c3b0b610f78d99cc0501316d</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-24 13:43:01</sys_created_on>
+        <sys_db_object display_value="" name="sp_page">sp_page</sys_db_object>
+        <sys_id>010886a59d544f2d863c47d9a1c91cf1</sys_id>
+        <sys_metadata>4b2455fcc334f210f78d99cc05013140</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>edx</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_page_4b2455fcc334f210f78d99cc05013140</sys_update_name>
+        <sys_update_version display_value="sp_page_4b2455fcc334f210f78d99cc05013140">c98dda89c3bc3610f78d99cc0501319b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-24 13:43:01</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

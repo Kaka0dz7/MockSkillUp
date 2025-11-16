@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="DELETE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller =function skill($scope, $onInit) {
+  var c = this;
+
+  c.$onInit = function() {
+    // c.data já vindo do server script
+    c.skills = c.data.skills || [];
+    c.is_owner = c.data.is_own_profile;
+    c.newSkillModel = { skill: '', nivel: 'Básico' };
+    c.editing = {}; // mapa sys_id -> boolean
+    c.loading = false;
+    c.errorMsg = '';
+  };
+
+  // Recarrega os dados do server
+  c.reload = function() {
+    c.loading = true;
+    c.server.get().then(function() {
+      c.skills = c.data.skills;
+      c.loading = false;
+    });
+  };
+
+  c.createSkill = function() {
+    c.errorMsg = '';
+    if (!c.newSkillModel.skill) {
+      c.errorMsg = 'Informe o nome da skill';
+      return;
+    }
+    c.loading = true;
+    c.server.update({ action: 'createSkill', newSkill: c.newSkillModel }).then(function() {
+      c.newSkillModel = { skill: '', nivel: 'Básico' };
+      c.skills = c.data.skills;
+      c.loading = false;
+    });
+  };
+
+  c.startEdit = function(skill) {
+    c.editing[skill.sys_id] = angular.copy(skill); // guarda cópia para edição
+    c.editMode = c.editMode || {};
+    c.editMode[skill.sys_id] = true;
+  };
+
+  c.cancelEdit = function(sys_id) {
+    c.editMode[sys_id] = false;
+    delete c.editing[sys_id];
+  };
+
+  c.saveSkill = function(sys_id) {
+    var edited = c.editing[sys_id];
+    if (!edited) return;
+    c.loading = true;
+    c.server.update({ action: 'updateSkill', updateSkill: { sys_id: sys_id, nivel: edited.nivel } }).then(function() {
+      c.skills = c.data.skills;
+      c.editMode[sys_id] = false;
+      delete c.editing[sys_id];
+      c.loading = false;
+    });
+  };
+
+  c.deleteSkill = function(skill) {
+    c.errorMsg = '';
+    // validação: se for a última skill do usuário logado, impede e mostra mensagem
+    if (c.is_owner) {
+      var mySkillsCount = 0;
+      for (var i=0;i<c.skills.length;i++){
+        if (c.skills[i].user === c.data.profile_user) mySkillsCount++;
+      }
+      if (mySkillsCount <= 1) {
+        c.errorMsg = 'Você precisa ter pelo menos uma skill adicionada';
+        return;
+      }
+    } else {
+      // se não for dono, não permitir deletar (botão não será exibido)
+      return;
+    }
+
+    if (!confirm('Confirma exclusão da skill "' + skill.skill + '"?')) return;
+
+    c.loading = true;
+    c.server.update({ action: 'deleteSkill', deleteSysId: skill.sys_id }).then(function() {
+      c.skills = c.data.skills;
+      c.loading = false;
+    });
+  };
+}
+]]></client_script>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>true</has_preview>
+        <id>skill</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Skill</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  // dados iniciais expostos ao cliente
+  data.skills = [];
+  data.is_own_profile = false;
+  data.profile_user = null;
+
+  // identificar usuário do perfil: pode vir via options.user_id (opções do widget) ou via parâmetro URL (ex: sys_id)
+  var profileUser = options.user_id || (input && input.profile_user) || $sp.getParameter('user_id') || gs.getUserID();
+  data.profile_user = profileUser;
+  var loggedUser = gs.getUserID();
+  data.is_own_profile = (profileUser == loggedUser);
+
+  // Função util para carregar skills do profileUser
+  function loadSkills() {
+    data.skills = [];
+    var gr = new GlideRecord('');
+    gr.addQuery('u_user', profileUser);
+    gr.orderBy('u_skill'); // opcional
+    gr.query();
+    while (gr.next()) {
+      data.skills.push({
+        sys_id: gr.getValue('sys_id'),
+        skill: gr.getValue('u_name'),
+        tipo: gr.getValue('technical'),
+        nivel: gr.getValue('u_level_type'),
+        user: gr.getValue('u_user')
+      });
+    }
+  }
+
+  // Se vier uma ação do client (CRUD), trata aqui
+  if (input && input.action) {
+    var action = input.action;
+
+    if (action === 'createSkill') {
+      // input.newSkill: { skill: "...", nivel: "..." }
+      var ns = new GlideRecord('x_1825945_mock_ski_skill');
+      ns.initialize();
+      ns.u_skill = input.newSkill.skill;
+      // regra de negócio para preencher tipo automaticamente (exemplo simples)
+      ns.u_tipo = determineTipo(input.newSkill.technical); // função abaixo
+      ns.u_nivel = input.newSkill.nivel || 'Básico';
+      ns.u_user = loggedUser; // cria sempre para o usuário logado (criação no próprio perfil)
+      ns.insert();
+      loadSkills();
+      return;
+    }
+
+    if (action === 'updateSkill') {
+      // input.updateSkill: { sys_id, nivel }
+      var ur = new GlideRecord('x_1825945_mock_ski_skill');
+      if (ur.get(input.updateSkill.sys_id)) {
+        // só permite update se for dono
+        if (ur.u_user.toString() === loggedUser) {
+          ur.u_nivel = input.updateSkill.nivel;
+          // permitir também alterar nome da skill se desejar (descomente se quiser)
+          // ur.u_skill = input.updateSkill.skill;
+          ur.update();
+        } else {
+          gs.addErrorMessage('Permissão negada');
+        }
+      }
+      loadSkills();
+      return;
+    }
+
+    if (action === 'deleteSkill') {
+      // input.deleteSysId
+      var dr = new GlideRecord('x_1825945_mock_ski_skill');
+      if (dr.get(input.deleteSysId)) {
+        if (dr.u_user.toString() === loggedUser) {
+          dr.deleteRecord();
+        } else {
+          gs.addErrorMessage('Permissão negada');
+        }
+      }
+      loadSkills();
+      return;
+    }
+  } // fim if input.action
+
+  // Carregamento inicial de skills
+  loadSkills();
+
+  // Função exemplo para determinar 'tipo' a partir do nome da skill.
+  function determineTipo(skillName) {
+    if (!skillName) return 'Outros';
+    skillName = skillName.toLowerCase();
+    if (skillName.indexOf('java') !== -1 || skillName.indexOf('python') !== -1 || skillName.indexOf('javascript') !== -1) {
+      return 'Técnica';
+    }
+    if (skillName.indexOf('comunicação') !== -1 || skillName.indexOf('liderança') !== -1) {
+      return 'Comportamental';
+    }
+    return 'Outros';
+  }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-20 12:44:52</sys_created_on>
+        <sys_id>e3a17ec4c3303210f78d99cc050131aa</sys_id>
+        <sys_mod_count>34</sys_mod_count>
+        <sys_name>Skill</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_widget_e3a17ec4c3303210f78d99cc050131aa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-20 17:12:01</sys_updated_on>
+        <template><![CDATA[<div class="panel panel-default">
+  <div class="panel-heading">
+    <h4>Skills do Colaborador</h4>
+  </div>
+  <div class="panel-body">
+    <div ng-if="c.errorMsg" class="alert alert-danger">{{ c.errorMsg }}</div>
+
+    <!-- Seção: criar nova skill (aparecer só se for o próprio perfil) -->
+    <div ng-if="c.is_owner" class="mb-3">
+      <form ng-submit="$event.preventDefault(); c.createSkill();">
+        <div class="row">
+          <div class="col-sm-6">
+            <input type="text" class="form-control" placeholder="Nome da Skill" ng-model="c.newSkillModel.skill">
+          </div>
+       
+          <div class="col-sm-3">
+            <select class="form-control" ng-model="c.newSkillModel.nivel">
+              <option>Básico</option>
+              <option>Intermediário</option>
+              <option>Avançado</option>
+            </select>
+          </div>
+          <div class="col-sm-3">
+            <button type="button" class="btn btn-primary" ng-click="c.createSkill()">Adicionar Skill</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- Lista de skills -->
+      <div class="skill-row" ng-repeat="s in c.skills track by s.sys_id">
+  <div class="skill-name">
+    {{ s.skill }}
+  </div>
+
+  <div class="skill-type">
+    {{ s.tipo }}
+  </div>
+
+      <select ng-if="!c.editMode || !c.editMode[s.sys_id]" disabled>
+        <option ng-selected="s.nivel === 'Básico'">Básico</option>
+        <option ng-selected="s.nivel === 'Intermediário'">Intermediário</option>
+        <option ng-selected="s.nivel === 'Avançado'">Avançado</option>
+      </select>
+
+
+          <div class="col-sm-4 text-right">
+            <!-- Botões visíveis somente se for o próprio perfil -->
+            <div ng-if="c.is_owner">
+              <button class="btn btn-sm btn-default" ng-if="!c.editMode || !c.editMode[s.sys_id]" ng-click="c.startEdit(s)">
+                <i class="fa fa-pencil"></i> Editar
+              </button>
+              <button class="btn btn-sm btn-success" ng-if="c.editMode && c.editMode[s.sys_id]" ng-click="c.saveSkill(s.sys_id)">
+                <i class="fa fa-check"></i> Salvar
+              </button>
+              <button class="btn btn-sm btn-warning" ng-if="c.editMode && c.editMode[s.sys_id]" ng-click="c.cancelEdit(s.sys_id)">
+                Cancelar
+              </button>
+              <button class="btn btn-sm btn-danger" ng-click="c.deleteSkill(s)">
+                <i class="fa fa-trash"></i> Deletar
+              </button>
+            </div>
+            <!-- Se não for dono, só visualizar -->
+            <div ng-if="!c.is_owner">
+              <button class="btn btn-sm btn-default" disabled>Visualizar</button>
+            </div>
+          </div>
+        </div>
+  </div>
+</div>
+]]></template>
+    </sp_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_widget_e3a17ec4c3303210f78d99cc050131aa</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_widget"&gt;&lt;sp_widget action="INSERT_OR_UPDATE"&gt;&lt;category&gt;custom&lt;/category&gt;&lt;client_script&gt;&lt;![CDATA[api.controller =function skill($scope, $onInit) {
+  var c = this;
+
+  c.$onInit = function() {
+    // c.data já vindo do server script
+    c.skills = c.data.skills || [];
+    c.is_owner = c.data.is_own_profile;
+    c.newSkillModel = { skill: '', nivel: 'Básico' };
+    c.editing = {}; // mapa sys_id -&gt; boolean
+    c.loading = false;
+    c.errorMsg = '';
+  };
+
+  // Recarrega os dados do server
+  c.reload = function() {
+    c.loading = true;
+    c.server.get().then(function() {
+      c.skills = c.data.skills;
+      c.loading = false;
+    });
+  };
+
+  c.createSkill = function() {
+    c.errorMsg = '';
+    if (!c.newSkillModel.skill) {
+      c.errorMsg = 'Informe o nome da skill';
+      return;
+    }
+    c.loading = true;
+    c.server.update({ action: 'createSkill', newSkill: c.newSkillModel }).then(function() {
+      c.newSkillModel = { skill: '', nivel: 'Básico' };
+      c.skills = c.data.skills;
+      c.loading = false;
+    });
+  };
+
+  c.startEdit = function(skill) {
+    c.editing[skill.sys_id] = angular.copy(skill); // guarda cópia para edição
+    c.editMode = c.editMode || {};
+    c.editMode[skill.sys_id] = true;
+  };
+
+  c.cancelEdit = function(sys_id) {
+    c.editMode[sys_id] = false;
+    delete c.editing[sys_id];
+  };
+
+  c.saveSkill = function(sys_id) {
+    var edited = c.editing[sys_id];
+    if (!edited) return;
+    c.loading = true;
+    c.server.update({ action: 'updateSkill', updateSkill: { sys_id: sys_id, nivel: edited.nivel } }).then(function() {
+      c.skills = c.data.skills;
+      c.editMode[sys_id] = false;
+      delete c.editing[sys_id];
+      c.loading = false;
+    });
+  };
+
+  c.deleteSkill = function(skill) {
+    c.errorMsg = '';
+    // validação: se for a última skill do usuário logado, impede e mostra mensagem
+    if (c.is_owner) {
+      var mySkillsCount = 0;
+      for (var i=0;i&lt;c.skills.length;i++){
+        if (c.skills[i].user === c.data.profile_user) mySkillsCount++;
+      }
+      if (mySkillsCount &lt;= 1) {
+        c.errorMsg = 'Você precisa ter pelo menos uma skill adicionada';
+        return;
+      }
+    } else {
+      // se não for dono, não permitir deletar (botão não será exibido)
+      return;
+    }
+
+    if (!confirm('Confirma exclusão da skill "' + skill.skill + '"?')) return;
+
+    c.loading = true;
+    c.server.update({ action: 'deleteSkill', deleteSysId: skill.sys_id }).then(function() {
+      c.skills = c.data.skills;
+      c.loading = false;
+    });
+  };
+}
+]]&gt;&lt;/client_script&gt;&lt;controller_as&gt;c&lt;/controller_as&gt;&lt;css/&gt;&lt;data_table&gt;sp_instance&lt;/data_table&gt;&lt;demo_data/&gt;&lt;description/&gt;&lt;docs/&gt;&lt;field_list/&gt;&lt;has_preview&gt;true&lt;/has_preview&gt;&lt;id&gt;skill&lt;/id&gt;&lt;internal&gt;false&lt;/internal&gt;&lt;link&gt;&lt;![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]&gt;&lt;/link&gt;&lt;name&gt;Skill&lt;/name&gt;&lt;option_schema/&gt;&lt;public&gt;false&lt;/public&gt;&lt;roles/&gt;&lt;script&gt;&lt;![CDATA[(function() {
+  // dados iniciais expostos ao cliente
+  data.skills = [];
+  data.is_own_profile = false;
+  data.profile_user = null;
+
+  // identificar usuário do perfil: pode vir via options.user_id (opções do widget) ou via parâmetro URL (ex: sys_id)
+  var profileUser = options.user_id || (input &amp;&amp; input.profile_user) || $sp.getParameter('user_id') || gs.getUserID();
+  data.profile_user = profileUser;
+  var loggedUser = gs.getUserID();
+  data.is_own_profile = (profileUser == loggedUser);
+
+  // Função util para carregar skills do profileUser
+  function loadSkills() {
+    data.skills = [];
+    var gr = new GlideRecord('');
+    gr.addQuery('u_user', profileUser);
+    gr.orderBy('u_skill'); // opcional
+    gr.query();
+    while (gr.next()) {
+      data.skills.push({
+        sys_id: gr.getValue('sys_id'),
+        skill: gr.getValue('u_name'),
+        tipo: gr.getValue('technical'),
+        nivel: gr.getValue('u_level_type'),
+        user: gr.getValue('u_user')
+      });
+    }
+  }
+
+  // Se vier uma ação do client (CRUD), trata aqui
+  if (input &amp;&amp; input.action) {
+    var action = input.action;
+
+    if (action === 'createSkill') {
+      // input.newSkill: { skill: "...", nivel: "..." }
+      var ns = new GlideRecord('x_1825945_mock_ski_skill');
+      ns.initialize();
+      ns.u_skill = input.newSkill.skill;
+      // regra de negócio para preencher tipo automaticamente (exemplo simples)
+      ns.u_tipo = determineTipo(input.newSkill.technical); // função abaixo
+      ns.u_nivel = input.newSkill.nivel || 'Básico';
+      ns.u_user = loggedUser; // cria sempre para o usuário logado (criação no próprio perfil)
+      ns.insert();
+      loadSkills();
+      return;
+    }
+
+    if (action === 'updateSkill') {
+      // input.updateSkill: { sys_id, nivel }
+      var ur = new GlideRecord('x_1825945_mock_ski_skill');
+      if (ur.get(input.updateSkill.sys_id)) {
+        // só permite update se for dono
+        if (ur.u_user.toString() === loggedUser) {
+          ur.u_nivel = input.updateSkill.nivel;
+          // permitir também alterar nome da skill se desejar (descomente se quiser)
+          // ur.u_skill = input.updateSkill.skill;
+          ur.update();
+        } else {
+          gs.addErrorMessage('Permissão negada');
+        }
+      }
+      loadSkills();
+      return;
+    }
+
+    if (action === 'deleteSkill') {
+      // input.deleteSysId
+      var dr = new GlideRecord('x_1825945_mock_ski_skill');
+      if (dr.get(input.deleteSysId)) {
+        if (dr.u_user.toString() === loggedUser) {
+          dr.deleteRecord();
+        } else {
+          gs.addErrorMessage('Permissão negada');
+        }
+      }
+      loadSkills();
+      return;
+    }
+  } // fim if input.action
+
+  // Carregamento inicial de skills
+  loadSkills();
+
+  // Função exemplo para determinar 'tipo' a partir do nome da skill.
+  function determineTipo(skillName) {
+    if (!skillName) return 'Outros';
+    skillName = skillName.toLowerCase();
+    if (skillName.indexOf('java') !== -1 || skillName.indexOf('python') !== -1 || skillName.indexOf('javascript') !== -1) {
+      return 'Técnica';
+    }
+    if (skillName.indexOf('comunicação') !== -1 || skillName.indexOf('liderança') !== -1) {
+      return 'Comportamental';
+    }
+    return 'Outros';
+  }
+})();
+]]&gt;&lt;/script&gt;&lt;servicenow&gt;false&lt;/servicenow&gt;&lt;sys_class_name&gt;sp_widget&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-20 12:44:52&lt;/sys_created_on&gt;&lt;sys_id&gt;e3a17ec4c3303210f78d99cc050131aa&lt;/sys_id&gt;&lt;sys_mod_count&gt;34&lt;/sys_mod_count&gt;&lt;sys_name&gt;Skill&lt;/sys_name&gt;&lt;sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Mock SkillUp"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_widget_e3a17ec4c3303210f78d99cc050131aa&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-20 17:12:01&lt;/sys_updated_on&gt;&lt;template&gt;&lt;![CDATA[&lt;div class="panel panel-default"&gt;
+  &lt;div class="panel-heading"&gt;
+    &lt;h4&gt;Skills do Colaborador&lt;/h4&gt;
+  &lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    &lt;div ng-if="c.errorMsg" class="alert alert-danger"&gt;{{ c.errorMsg }}&lt;/div&gt;
+
+    &lt;!-- Seção: criar nova skill (aparecer só se for o próprio perfil) --&gt;
+    &lt;div ng-if="c.is_owner" class="mb-3"&gt;
+      &lt;form ng-submit="$event.preventDefault(); c.createSkill();"&gt;
+        &lt;div class="row"&gt;
+          &lt;div class="col-sm-6"&gt;
+            &lt;input type="text" class="form-control" placeholder="Nome da Skill" ng-model="c.newSkillModel.skill"&gt;
+          &lt;/div&gt;
+       
+          &lt;div class="col-sm-3"&gt;
+            &lt;select class="form-control" ng-model="c.newSkillModel.nivel"&gt;
+              &lt;option&gt;Básico&lt;/option&gt;
+              &lt;option&gt;Intermediário&lt;/option&gt;
+              &lt;option&gt;Avançado&lt;/option&gt;
+            &lt;/select&gt;
+          &lt;/div&gt;
+          &lt;div class="col-sm-3"&gt;
+            &lt;button type="button" class="btn btn-primary" ng-click="c.createSkill()"&gt;Adicionar Skill&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/form&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Lista de skills --&gt;
+      &lt;div class="skill-row" ng-repeat="s in c.skills track by s.sys_id"&gt;
+  &lt;div class="skill-name"&gt;
+    {{ s.skill }}
+  &lt;/div&gt;
+
+  &lt;div class="skill-type"&gt;
+    {{ s.tipo }}
+  &lt;/div&gt;
+
+      &lt;select ng-if="!c.editMode || !c.editMode[s.sys_id]" disabled&gt;
+        &lt;option ng-selected="s.nivel === 'Básico'"&gt;Básico&lt;/option&gt;
+        &lt;option ng-selected="s.nivel === 'Intermediário'"&gt;Intermediário&lt;/option&gt;
+        &lt;option ng-selected="s.nivel === 'Avançado'"&gt;Avançado&lt;/option&gt;
+      &lt;/select&gt;
+
+
+          &lt;div class="col-sm-4 text-right"&gt;
+            &lt;!-- Botões visíveis somente se for o próprio perfil --&gt;
+            &lt;div ng-if="c.is_owner"&gt;
+              &lt;button class="btn btn-sm btn-default" ng-if="!c.editMode || !c.editMode[s.sys_id]" ng-click="c.startEdit(s)"&gt;
+                &lt;i class="fa fa-pencil"&gt;&lt;/i&gt; Editar
+              &lt;/button&gt;
+              &lt;button class="btn btn-sm btn-success" ng-if="c.editMode &amp;&amp; c.editMode[s.sys_id]" ng-click="c.saveSkill(s.sys_id)"&gt;
+                &lt;i class="fa fa-check"&gt;&lt;/i&gt; Salvar
+              &lt;/button&gt;
+              &lt;button class="btn btn-sm btn-warning" ng-if="c.editMode &amp;&amp; c.editMode[s.sys_id]" ng-click="c.cancelEdit(s.sys_id)"&gt;
+                Cancelar
+              &lt;/button&gt;
+              &lt;button class="btn btn-sm btn-danger" ng-click="c.deleteSkill(s)"&gt;
+                &lt;i class="fa fa-trash"&gt;&lt;/i&gt; Deletar
+              &lt;/button&gt;
+            &lt;/div&gt;
+            &lt;!-- Se não for dono, só visualizar --&gt;
+            &lt;div ng-if="!c.is_owner"&gt;
+              &lt;button class="btn btn-sm btn-default" disabled&gt;Visualizar&lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+]]&gt;&lt;/template&gt;&lt;/sp_widget&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-378806435</payload_hash>
+        <record_name>Skill</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-20 17:12:01</sys_created_on>
+        <sys_id>bdeeafc0c3743210f78d99cc0501315b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a029b44c30000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-20 17:12:01</sys_updated_on>
+        <type>Widget</type>
+        <update_guid>75eeafc03a743210dd2edf0710f66b5b</update_guid>
+        <update_guid_history>75eeafc03a743210dd2edf0710f66b5b:-378806435,2e655b8082f03210994d0986ff5a6736:1587578921,ed4513440bf03210d2bbce74cec5ae78:-613868183,4a2513044ff03210f35f31af11e1d837:549869107,c25497cc3eb03210c54dc69f4f59dd3f:177100074,b3a35bcc8eb032107fe7328c3aa05a6f:-1126505385,ec535b80d4f032106cacb21142c81514:665136112,65c2930c91b032104069e5ec24b8aec6:2037570707,ccd09b4c4cb03210a6569bdeed72c76f:1903444620,a9df830c0fb03210a0b1b2187483c2bc:541009937,c19fc30c22b032104a09e53e4400bf77:-939821637,5b6f034c49b03210727b8e521facc919:1401490246,e1ee034c55b032105bb9a9546b5fdc12:2070082478,7fce4f883ab03210cbf79117f29f62d9:-556812161,094ecfc851b03210826dc7accfcdeb55:732574075,eb6b0b08e0b0321099c015c887aecae6:-909405805,6e5b4bc472b032104f4bc649d32d9f08:1798994093,83dacbc07db032101fad2e737f2af301:-909405805,14cacbc495b032108c549ed800ea8832:-519753071,d2aa4bc4d4b03210c49df0b550ceed01:1325331245,6f9947447cb032103221e0e269d524c2:-909405805,72d847441cb03210a3185bf23667abbb:-1553437193,03888f0444b03210b1f754cf3086daaa:-909405805,26784bc0feb032105d6fa87f2a052229:-1553437193,8c684bc0f4b0321085985585a4969621:-1804531472,43778bc073b03210ea0a33b4d65c88ec:-909405805,81678300fab03210276c0cb944dda5f9:-1808035553,0f078f0c1b703210757a38c0dd708d06:336152365,39f6c3cc97703210bf80a812cfc0d556:-143032874,c3d34b0c61703210f2fab56cf2de0389:-626672789,e11287880d7032105518748f58eb7bb2:-517846061,a6d14b0c327032101a5853ed7a257048:1733466392,738efac43a7032101f1dc54e0a189147:398513984,14fbb60015703210595f95c13f2c1b17:863820736,68c1fec4d8303210508166eb5c3e358a:684027548</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Skill">9950b384c3743210f78d99cc05013164</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-20 17:18:16</sys_created_on>
+        <sys_db_object display_value="" name="sp_widget">sp_widget</sys_db_object>
+        <sys_id>1bdb266db1664b34af7acfa80bcc8e90</sys_id>
+        <sys_metadata>e3a17ec4c3303210f78d99cc050131aa</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Skill</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_widget_e3a17ec4c3303210f78d99cc050131aa</sys_update_name>
+        <sys_update_version display_value="sp_widget_e3a17ec4c3303210f78d99cc050131aa">bdeeafc0c3743210f78d99cc0501315b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-20 17:18:16</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

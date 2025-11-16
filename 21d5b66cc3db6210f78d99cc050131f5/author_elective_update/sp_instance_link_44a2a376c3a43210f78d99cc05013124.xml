@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance_link">
+    <sp_instance_link action="DELETE">
+        <active>true</active>
+        <class_name/>
+        <color>info</color>
+        <css/>
+        <glyph/>
+        <id/>
+        <kb_article/>
+        <kb_category/>
+        <kb_topic/>
+        <order>1</order>
+        <roles/>
+        <sc_cat_item/>
+        <sc_category/>
+        <short_description/>
+        <size>md</size>
+        <sp_column display_value="1">7b161776c3643210f78d99cc05013179</sp_column>
+        <sp_page display_value="page_of_aviso">6c00ab72c3a43210f78d99cc0501312b</sp_page>
+        <sp_widget display_value="Icon Link">3caa67afcb13020000f8d856634c9c2e</sp_widget>
+        <sys_class_name>sp_instance_link</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 19:05:59</sys_created_on>
+        <sys_id>44a2a376c3a43210f78d99cc05013124</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Avisos</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_instance_link_44a2a376c3a43210f78d99cc05013124</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-17 14:43:14</sys_updated_on>
+        <title>Avisos</title>
+        <type>page</type>
+        <url/>
+        <widget_parameters><![CDATA[{
+	"link_template": {
+		"value": "Color Box",
+		"displayValue": "Color Box"
+	}
+}]]></widget_parameters>
+    </sp_instance_link>
+    <sys_translated_text action="DELETE" query="documentkey=44a2a376c3a43210f78d99cc05013124"/>
+    <sys_translated_text action="DELETE">
+        <documentkey>44a2a376c3a43210f78d99cc05013124</documentkey>
+        <fieldname>short_description</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 19:05:59</sys_created_on>
+        <sys_id>8ca2a376c3a43210f78d99cc05013124</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 19:05:59</sys_updated_on>
+        <tablename>sp_instance_link</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>44a2a376c3a43210f78d99cc05013124</documentkey>
+        <fieldname>title</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 19:05:59</sys_created_on>
+        <sys_id>80a2a376c3a43210f78d99cc05013127</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 19:06:25</sys_updated_on>
+        <tablename>sp_instance_link</tablename>
+        <value>Avisos</value>
+    </sys_translated_text>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_instance_link_44a2a376c3a43210f78d99cc05013124</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_instance_link"&gt;&lt;sp_instance_link action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;class_name/&gt;&lt;color&gt;info&lt;/color&gt;&lt;css/&gt;&lt;glyph/&gt;&lt;id/&gt;&lt;kb_article/&gt;&lt;kb_category/&gt;&lt;kb_topic/&gt;&lt;order&gt;1&lt;/order&gt;&lt;roles/&gt;&lt;sc_cat_item/&gt;&lt;sc_category/&gt;&lt;short_description/&gt;&lt;size&gt;md&lt;/size&gt;&lt;sp_column display_value="1"&gt;7b161776c3643210f78d99cc05013179&lt;/sp_column&gt;&lt;sp_page display_value="page_of_aviso"&gt;6c00ab72c3a43210f78d99cc0501312b&lt;/sp_page&gt;&lt;sp_widget display_value="Icon Link"&gt;3caa67afcb13020000f8d856634c9c2e&lt;/sp_widget&gt;&lt;sys_class_name&gt;sp_instance_link&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-16 19:05:59&lt;/sys_created_on&gt;&lt;sys_id&gt;44a2a376c3a43210f78d99cc05013124&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name&gt;Avisos&lt;/sys_name&gt;&lt;sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Mock SkillUp"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_instance_link_44a2a376c3a43210f78d99cc05013124&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-17 14:43:14&lt;/sys_updated_on&gt;&lt;title&gt;Avisos&lt;/title&gt;&lt;type&gt;page&lt;/type&gt;&lt;url/&gt;&lt;widget_parameters&gt;&lt;![CDATA[{
+	"link_template": {
+		"value": "Color Box",
+		"displayValue": "Color Box"
+	}
+}]]&gt;&lt;/widget_parameters&gt;&lt;/sp_instance_link&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=44a2a376c3a43210f78d99cc05013124"/&gt;&lt;sys_translated_text action="INSERT_OR_UPDATE"&gt;&lt;documentkey&gt;44a2a376c3a43210f78d99cc05013124&lt;/documentkey&gt;&lt;fieldname&gt;short_description&lt;/fieldname&gt;&lt;language&gt;pt&lt;/language&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-16 19:05:59&lt;/sys_created_on&gt;&lt;sys_id&gt;8ca2a376c3a43210f78d99cc05013124&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-16 19:05:59&lt;/sys_updated_on&gt;&lt;tablename&gt;sp_instance_link&lt;/tablename&gt;&lt;value/&gt;&lt;/sys_translated_text&gt;&lt;sys_translated_text action="INSERT_OR_UPDATE"&gt;&lt;documentkey&gt;44a2a376c3a43210f78d99cc05013124&lt;/documentkey&gt;&lt;fieldname&gt;title&lt;/fieldname&gt;&lt;language&gt;pt&lt;/language&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-16 19:05:59&lt;/sys_created_on&gt;&lt;sys_id&gt;80a2a376c3a43210f78d99cc05013127&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-16 19:06:25&lt;/sys_updated_on&gt;&lt;tablename&gt;sp_instance_link&lt;/tablename&gt;&lt;value&gt;Avisos&lt;/value&gt;&lt;/sys_translated_text&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1013252277</payload_hash>
+        <record_name>Avisos</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-17 14:43:14</sys_created_on>
+        <sys_id>8110f783c3e87210f78d99cc050131b8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199f29ffa9c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-17 14:43:14</sys_updated_on>
+        <type>Instance with Link</type>
+        <update_guid>4910f783a8e87210bf9932a54136c0b7</update_guid>
+        <update_guid_history>4910f783a8e87210bf9932a54136c0b7:-1013252277,1700f783c6e872100a5b464a8afc52b3:1590833590,c5ffef43b3a472100362f72d2a9339c3:-2088054837,7defefcf5768721059d88ffe8e74b12c:443787180,2eb2abbe5d6432107f78a15fafc176ee:1362424886,8ca2a37635a432107a27d76137671827:1905200956,8ca2a3767fa43210d7ddf491b461fe25:128562923</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Avisos">f8d7774fc3a87210f78d99cc05013138</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-17 15:17:04</sys_created_on>
+        <sys_db_object display_value="" name="sp_instance_link">sp_instance_link</sys_db_object>
+        <sys_id>64f3d6bb7c994012aa4b17178fc2c7a4</sys_id>
+        <sys_metadata>44a2a376c3a43210f78d99cc05013124</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Avisos</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_instance_link_44a2a376c3a43210f78d99cc05013124</sys_update_name>
+        <sys_update_version display_value="sp_instance_link_44a2a376c3a43210f78d99cc05013124">8110f783c3e87210f78d99cc050131b8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-17 15:17:04</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

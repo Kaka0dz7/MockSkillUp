@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container">
+    <sp_container action="DELETE">
+        <background_color/>
+        <background_image/>
+        <background_style>default</background_style>
+        <bootstrap_alt>false</bootstrap_alt>
+        <class_name/>
+        <container_class_name/>
+        <name>Copy of Home Page (1) - Container 4</name>
+        <order>4</order>
+        <semantic_tag/>
+        <sp_page display_value="copy_of_index_1">ac68d550c324f210f78d99cc05013140</sp_page>
+        <subheader>false</subheader>
+        <sys_class_name>sp_container</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 19:49:55</sys_created_on>
+        <sys_id>3dff525cc368f210f78d99cc0501315a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Copy of Home Page (1) - Container 4</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_container_3dff525cc368f210f78d99cc0501315a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 14:53:53</sys_updated_on>
+        <title/>
+        <width>container</width>
+    </sp_container>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_container_3dff525cc368f210f78d99cc0501315a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container"><sp_container action="INSERT_OR_UPDATE"><background_color/><background_image/><background_style>default</background_style><bootstrap_alt>false</bootstrap_alt><class_name/><container_class_name/><name>Copy of Home Page (1) - Container 4</name><order>4</order><semantic_tag/><sp_page display_value="copy_of_index_1">ac68d550c324f210f78d99cc05013140</sp_page><subheader>false</subheader><sys_class_name>sp_container</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-08 19:49:55</sys_created_on><sys_id>3dff525cc368f210f78d99cc0501315a</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Copy of Home Page (1) - Container 4</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sp_container_3dff525cc368f210f78d99cc0501315a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-09 14:53:53</sys_updated_on><title/><width>container</width></sp_container></record_update>]]></payload>
+        <payload_hash>-1218903214</payload_hash>
+        <record_name>Copy of Home Page (1) - Container 4</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 14:53:53</sys_created_on>
+        <sys_id>13c5e6acc3603210f78d99cc050131a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199c976d9830000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 14:53:53</sys_updated_on>
+        <type>Container</type>
+        <update_guid>97c5e6ac20603210c26de4ff998593a7</update_guid>
+        <update_guid_history>97c5e6ac20603210c26de4ff998593a7:-1218903214,8d00a25c8a68f210df68dca61d1a924a:-73083949,35ff525cf568f210a18ec96dfb2ef65c:-1218903214</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Copy of Home Page (1) - Container 4">d6e5e6acc3603210f78d99cc050131f1</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 14:54:22</sys_created_on>
+        <sys_db_object display_value="" name="sp_container">sp_container</sys_db_object>
+        <sys_id>003baeca42c74274ba661344285fbd09</sys_id>
+        <sys_metadata>3dff525cc368f210f78d99cc0501315a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Copy of Home Page (1) - Container 4</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_container_3dff525cc368f210f78d99cc0501315a</sys_update_name>
+        <sys_update_version display_value="sp_container_3dff525cc368f210f78d99cc0501315a">13c5e6acc3603210f78d99cc050131a8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 14:54:22</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page">
+    <sp_page action="DELETE">
+        <category>sc</category>
+        <css/>
+        <draft>false</draft>
+        <dynamic_title_structure/>
+        <human_readable_url_structure/>
+        <id>copy_of_sw_sc_cat_item_2</id>
+        <internal>false</internal>
+        <omit_watcher>false</omit_watcher>
+        <public>false</public>
+        <roles>workspace_user</roles>
+        <seo_script/>
+        <short_description>Display a Catalog Item</short_description>
+        <sys_class_name>sp_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 14:03:21</sys_created_on>
+        <sys_id>cb3a1aecc3203210f78d99cc050131e2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>copy_of_sw_sc_cat_item_2</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_page_cb3a1aecc3203210f78d99cc050131e2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 14:03:44</sys_updated_on>
+        <title>Copy of Catalog Item (1)</title>
+        <use_seo_script>false</use_seo_script>
+    </sp_page>
+    <sys_translated_text action="DELETE" query="documentkey=cb3a1aecc3203210f78d99cc050131e2"/>
+    <sys_translated_text action="DELETE">
+        <documentkey>cb3a1aecc3203210f78d99cc050131e2</documentkey>
+        <fieldname>dynamic_title_structure</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 14:03:21</sys_created_on>
+        <sys_id>cb3a5aecc3203210f78d99cc05013163</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 14:03:21</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>cb3a1aecc3203210f78d99cc050131e2</documentkey>
+        <fieldname>short_description</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 14:03:21</sys_created_on>
+        <sys_id>c33a1aecc3203210f78d99cc050131e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 14:03:21</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value>Display a Catalog Item</value>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>cb3a1aecc3203210f78d99cc050131e2</documentkey>
+        <fieldname>title</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 14:03:21</sys_created_on>
+        <sys_id>0f3a5aecc3203210f78d99cc05013161</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 14:03:44</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value>Catalog item 2 dkk</value>
+    </sys_translated_text>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_page_cb3a1aecc3203210f78d99cc050131e2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page"><sp_page action="INSERT_OR_UPDATE"><category>sc</category><css/><draft>false</draft><dynamic_title_structure/><human_readable_url_structure/><id>copy_of_sw_sc_cat_item_2</id><internal>false</internal><omit_watcher>false</omit_watcher><public>false</public><roles>workspace_user</roles><seo_script/><short_description>Display a Catalog Item</short_description><sys_class_name>sp_page</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-09 14:03:21</sys_created_on><sys_id>cb3a1aecc3203210f78d99cc050131e2</sys_id><sys_mod_count>1</sys_mod_count><sys_name>copy_of_sw_sc_cat_item_2</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sp_page_cb3a1aecc3203210f78d99cc050131e2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-09 14:03:44</sys_updated_on><title>Copy of Catalog Item (1)</title><use_seo_script>false</use_seo_script></sp_page><sys_translated_text action="delete_multiple" query="documentkey=cb3a1aecc3203210f78d99cc050131e2"/><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>cb3a1aecc3203210f78d99cc050131e2</documentkey><fieldname>dynamic_title_structure</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-09 14:03:21</sys_created_on><sys_id>cb3a5aecc3203210f78d99cc05013163</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-09 14:03:21</sys_updated_on><tablename>sp_page</tablename><value/></sys_translated_text><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>cb3a1aecc3203210f78d99cc050131e2</documentkey><fieldname>short_description</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-09 14:03:21</sys_created_on><sys_id>c33a1aecc3203210f78d99cc050131e3</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-09 14:03:21</sys_updated_on><tablename>sp_page</tablename><value>Display a Catalog Item</value></sys_translated_text><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>cb3a1aecc3203210f78d99cc050131e2</documentkey><fieldname>title</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-09 14:03:21</sys_created_on><sys_id>0f3a5aecc3203210f78d99cc05013161</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-09 14:03:44</sys_updated_on><tablename>sp_page</tablename><value>Catalog item 2 dkk</value></sys_translated_text></record_update>]]></payload>
+        <payload_hash>-2088061333</payload_hash>
+        <record_name>copy_of_sw_sc_cat_item_2</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 14:03:44</sys_created_on>
+        <sys_id>685adaecc3203210f78d99cc05013193</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199c948f06f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 14:03:44</sys_updated_on>
+        <type>Page</type>
+        <update_guid>ec5adaec312032104fd6f671d10c9892</update_guid>
+        <update_guid_history>ec5adaec312032104fd6f671d10c9892:-2088061333,0b3a5aec15203210c78a1859d2f8b664:-1687247471,4b3a5aec1e203210658136e02d144e62:-1670829540,833a1aec77203210ffb6c76f563cbae4:156601058</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="copy_of_sw_sc_cat_item_2">202c9fbac3643210f78d99cc05013129</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 18:37:37</sys_created_on>
+        <sys_db_object display_value="" name="sp_page">sp_page</sys_db_object>
+        <sys_id>8ae16cd6409145e994973d31356fc1f9</sys_id>
+        <sys_metadata>cb3a1aecc3203210f78d99cc050131e2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>copy_of_sw_sc_cat_item_2</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_page_cb3a1aecc3203210f78d99cc050131e2</sys_update_name>
+        <sys_update_version display_value="sp_page_cb3a1aecc3203210f78d99cc050131e2">685adaecc3203210f78d99cc05013193</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 18:37:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

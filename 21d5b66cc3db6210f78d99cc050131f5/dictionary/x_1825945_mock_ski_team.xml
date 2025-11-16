@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="84c672ecc3db6210f78d99cc05013107" extends="sys_user" label="Team" max_length="40" name="x_1825945_mock_ski_team" type="collection">
+        <element label="Salary" max_length="20" name="salary" type="currency"/>
+        <element label="CPF" mandatory="true" max_length="40" name="cpf" type="string"/>
+        <element label="Termination Date" max_length="40" name="termination_date" type="glide_date"/>
+        <element choice="1" label="Cargo" mandatory="true" max_length="40" name="cargo" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Estagiário" value="estagiario"/>
+                <element inactive_on_update="false" label="Gestor" value="gestor"/>
+                <element inactive_on_update="false" label="Monitor" value="monitor"/>
+            </choice>
+        </element>
+        <element label="Admission Date" mandatory="true" max_length="40" name="admission_date" type="glide_date"/>
+    </element>
+</database>

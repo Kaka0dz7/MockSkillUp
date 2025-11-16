@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_m2m">
+    <sys_m2m action="DELETE">
+        <from_table>x_1825945_mock_ski_skill</from_table>
+        <m2m_from_field>x_1825945_mock_ski_skill</m2m_from_field>
+        <m2m_from_label>Teams</m2m_from_label>
+        <m2m_table>x_1825945_mock_ski_m2m_possui_skill</m2m_table>
+        <m2m_to_field>x_1825945_mock_ski_team</m2m_to_field>
+        <m2m_to_label>Skills</m2m_to_label>
+        <sys_class_name>sys_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 14:20:26</sys_created_on>
+        <sys_id>37b48d89c33bee10f78d99cc0501310a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1825945_mock_ski_m2m_possui_skill</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sys_m2m_37b48d89c33bee10f78d99cc0501310a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 14:20:26</sys_updated_on>
+        <to_table>x_1825945_mock_ski_team</to_table>
+    </sys_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sys_m2m_37b48d89c33bee10f78d99cc0501310a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_m2m"><sys_m2m action="INSERT_OR_UPDATE"><from_table>x_1825945_mock_ski_skill</from_table><m2m_from_field>x_1825945_mock_ski_skill</m2m_from_field><m2m_from_label>Teams</m2m_from_label><m2m_table>x_1825945_mock_ski_m2m_possui_skill</m2m_table><m2m_to_field>x_1825945_mock_ski_team</m2m_to_field><m2m_to_label>Skills</m2m_to_label><sys_class_name>sys_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-03 14:20:26</sys_created_on><sys_id>37b48d89c33bee10f78d99cc0501310a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1825945_mock_ski_m2m_possui_skill</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sys_m2m_37b48d89c33bee10f78d99cc0501310a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-03 14:20:26</sys_updated_on><to_table>x_1825945_mock_ski_team</to_table></sys_m2m></record_update>]]></payload>
+        <payload_hash>269456848</payload_hash>
+        <record_name>x_1825945_mock_ski_m2m_possui_skill</record_name>
+        <reverted_from/>
+        <source>81e53e6cc3db6210f78d99cc0501311e</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 14:20:27</sys_created_on>
+        <sys_id>2ae441c9c33bee10f78d99cc05013180</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1990ff34ec90000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 14:20:27</sys_updated_on>
+        <type>Many to Many Definition</type>
+        <update_guid>2ee441c9a83bee10b1d2049728a3a17f</update_guid>
+        <update_guid_history>2ee441c9a83bee10b1d2049728a3a17f:269456848</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 14:39:31</sys_created_on>
+        <sys_db_object display_value="" name="sys_m2m">sys_m2m</sys_db_object>
+        <sys_id>46e23f1c0bba4cd092541e9e1f75b900</sys_id>
+        <sys_metadata>37b48d89c33bee10f78d99cc0501310a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1825945_mock_ski_m2m_possui_skill</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sys_m2m_37b48d89c33bee10f78d99cc0501310a</sys_update_name>
+        <sys_update_version display_value="sys_m2m_37b48d89c33bee10f78d99cc0501310a">2ae441c9c33bee10f78d99cc05013180</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 14:39:31</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas">
+    <par_dashboard_canvas action="DELETE">
+        <dashboard display_value="Análise do projeto">ba6b31ffc3cc7210f78d99cc0501311f</dashboard>
+        <dashboard_tab display_value="Quantidade de Projetos Ativos">ba6bb5ffc3cc7210f78d99cc050131a1</dashboard_tab>
+        <layout>[{"sys_id":"13f1caf7c300b210f78d99cc05013133","x":2,"y":0,"w":11,"h":13,"component_id":"d24d53f60350de7a652caf3188a46ed2","component_props":"{\"configVersion\":\"23.0.0-ci-SNAPSHOT\",\"scoreSize\":\"auto\",\"headingPosition\":\"top\",\"sparklineStyle\":\"area\",\"scoreIcon\":\"\",\"iconStyle\":\"background\",\"showScoreDate\":false,\"chartSize\":null,\"useRelativeScoreTime\":false,\"showScoreUpdateTime\":false,\"showZero\":true,\"colorConfig\":{\"type\":\"default\"},\"newReporting\":false,\"enableAddZerosAtApi\":true,\"additionalGroupByConfig\":[],\"dataSources\":[{\"isDatabaseView\":false,\"allowRealTime\":true,\"label\":\"Project\",\"sourceType\":\"table\",\"tableOrViewName\":\"x_1825945_mock_ski_project\",\"filterQuery\":\"active=true\",\"reportSourceSysId\":null,\"preferredVisualizations\":[\"d24d53f60350de7a652caf3188a46ed2\"],\"id\":\"dGFibGV4XzE4MjU5NDVfbW9ja19za2lfcHJvamVjdDE3NTg3MzcwOTQxNzU=\",\"dataCategories\":[\"trend\",\"group\",\"simple\"]}],\"showHeader\":true,\"showTotalAggregate\":false,\"showSubAggregate\":false,\"showFirstGroupAggregate\":false,\"showSecondGroupAggregate\":false,\"hideMatrixAggregate\":false,\"wrapTitle\":false,\"showLoadingIndicator\":false,\"showHeaderSeparator\":false,\"contextMenuActions\":[],\"title\":null,\"headerTitle\":null,\"headingLevel\":2,\"description\":null,\"showBorder\":true,\"groupByConfig\":null,\"bareBorder\":false,\"formats\":null,\"dataCategory\":null,\"telemetry\":null,\"showDataPassthrough\":false,\"showAdditionalGroupBySelector\":false,\"allowAdditionalGroupByPerMetric\":false,\"metrics\":[{\"dataSource\":\"dGFibGV4XzE4MjU5NDVfbW9ja19za2lfcHJvamVjdDE3NTg3MzcwOTQxNzU=\",\"id\":\"ZEdGaWJHVjRYekU0TWpVNU5EVmZiVzlqYTE5emEybGZjSEp2YW1WamRERTNOVGczTXpjd09UUXhOelU9MTc1ODczNzA5NjQ4MQ==\",\"aggregateFunction\":\"COUNT\",\"numberFormat\":{\"customFormat\":false},\"axisId\":\"primary\"}],\"groupBy\":null,\"filterPerMetric\":[],\"sortBy\":\"value\",\"sortByOrder\":\"desc\",\"trendBy\":null,\"showChange\":false,\"showChangePercentage\":false,\"showTarget\":false,\"showForecast\":false,\"forecastConfig\":null,\"showForecastRange\":false,\"showTrend\":false,\"showConfidenceBand\":false,\"showGapPercentage\":false,\"showSparkline\":false,\"showMetricLabel\":true,\"showThreshold\":false,\"showComment\":false,\"showTotalValue\":null,\"followFilters\":true,\"showFilterIcon\":true,\"enableRealTimeUpdate\":false,\"enableDrilldown\":true,\"enableClickAndStay\":false,\"showDataTable\":false,\"enableCustomEmptyState\":false,\"componentId\":\"b5wukf3r\",\"emptyStateIllustration\":\"no-data\",\"emptyStateHeading\":\"No data available.\",\"emptyStateHeadingLevel\":3,\"emptyStateContent\":\"There are no scores available for the selected criteria. Contact your admin for more info.\",\"emptyStateAlignment\":\"vertical-centered\",\"refreshFrequency\":null,\"backgroundRefreshInterval\":null,\"standardFormatData\":null,\"hideDevSettings\":false,\"configPropModifiers\":{},\"filterConfigurations\":\"@state.parFilters\",\"showMaximumRange\":false,\"allowChangeDateRange\":false,\"showDateRangeByDefault\":false,\"applyDateRange\":false,\"chartExtraConfig\":null,\"numberOfPeriods\":3,\"showAbsolutePeriod\":false,\"scoreType\":null,\"showChangeFrom\":false,\"startTime\":null,\"endTime\":null,\"useCurrentDateForEnd\":false,\"period\":\"M\",\"useDataCache\":false,\"cacheExpirationTime\":0,\"showCacheTime\":true,\"isComponentInView\":null,\"pageId\":null,\"dateFormat\":\"default\",\"showRefresh\":true,\"showFilterAsSeparateSeries\":false,\"id\":\"refreshFrequency\",\"value\":null,\"noDebounce\":true,\"propLabel\":\"Live refresh rate (seconds)\"}","can_edit":true}]</layout>
+        <sys_class_name>par_dashboard_canvas</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 17:37:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>be6bb5ffc3cc7210f78d99cc050131a3</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>par_dashboard_canvas_be6bb5ffc3cc7210f78d99cc050131a3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 19:38:20</sys_updated_on>
+    </par_dashboard_canvas>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>par_dashboard_canvas_be6bb5ffc3cc7210f78d99cc050131a3</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="Análise do projeto">ba6b31ffc3cc7210f78d99cc0501311f</dashboard><dashboard_tab display_value="Quantidade de Projetos Ativos">ba6bb5ffc3cc7210f78d99cc050131a1</dashboard_tab><layout>[{"sys_id":"13f1caf7c300b210f78d99cc05013133","x":2,"y":0,"w":11,"h":13,"component_id":"d24d53f60350de7a652caf3188a46ed2","component_props":"{\"configVersion\":\"23.0.0-ci-SNAPSHOT\",\"scoreSize\":\"auto\",\"headingPosition\":\"top\",\"sparklineStyle\":\"area\",\"scoreIcon\":\"\",\"iconStyle\":\"background\",\"showScoreDate\":false,\"chartSize\":null,\"useRelativeScoreTime\":false,\"showScoreUpdateTime\":false,\"showZero\":true,\"colorConfig\":{\"type\":\"default\"},\"newReporting\":false,\"enableAddZerosAtApi\":true,\"additionalGroupByConfig\":[],\"dataSources\":[{\"isDatabaseView\":false,\"allowRealTime\":true,\"label\":\"Project\",\"sourceType\":\"table\",\"tableOrViewName\":\"x_1825945_mock_ski_project\",\"filterQuery\":\"active=true\",\"reportSourceSysId\":null,\"preferredVisualizations\":[\"d24d53f60350de7a652caf3188a46ed2\"],\"id\":\"dGFibGV4XzE4MjU5NDVfbW9ja19za2lfcHJvamVjdDE3NTg3MzcwOTQxNzU=\",\"dataCategories\":[\"trend\",\"group\",\"simple\"]}],\"showHeader\":true,\"showTotalAggregate\":false,\"showSubAggregate\":false,\"showFirstGroupAggregate\":false,\"showSecondGroupAggregate\":false,\"hideMatrixAggregate\":false,\"wrapTitle\":false,\"showLoadingIndicator\":false,\"showHeaderSeparator\":false,\"contextMenuActions\":[],\"title\":null,\"headerTitle\":null,\"headingLevel\":2,\"description\":null,\"showBorder\":true,\"groupByConfig\":null,\"bareBorder\":false,\"formats\":null,\"dataCategory\":null,\"telemetry\":null,\"showDataPassthrough\":false,\"showAdditionalGroupBySelector\":false,\"allowAdditionalGroupByPerMetric\":false,\"metrics\":[{\"dataSource\":\"dGFibGV4XzE4MjU5NDVfbW9ja19za2lfcHJvamVjdDE3NTg3MzcwOTQxNzU=\",\"id\":\"ZEdGaWJHVjRYekU0TWpVNU5EVmZiVzlqYTE5emEybGZjSEp2YW1WamRERTNOVGczTXpjd09UUXhOelU9MTc1ODczNzA5NjQ4MQ==\",\"aggregateFunction\":\"COUNT\",\"numberFormat\":{\"customFormat\":false},\"axisId\":\"primary\"}],\"groupBy\":null,\"filterPerMetric\":[],\"sortBy\":\"value\",\"sortByOrder\":\"desc\",\"trendBy\":null,\"showChange\":false,\"showChangePercentage\":false,\"showTarget\":false,\"showForecast\":false,\"forecastConfig\":null,\"showForecastRange\":false,\"showTrend\":false,\"showConfidenceBand\":false,\"showGapPercentage\":false,\"showSparkline\":false,\"showMetricLabel\":true,\"showThreshold\":false,\"showComment\":false,\"showTotalValue\":null,\"followFilters\":true,\"showFilterIcon\":true,\"enableRealTimeUpdate\":false,\"enableDrilldown\":true,\"enableClickAndStay\":false,\"showDataTable\":false,\"enableCustomEmptyState\":false,\"componentId\":\"b5wukf3r\",\"emptyStateIllustration\":\"no-data\",\"emptyStateHeading\":\"No data available.\",\"emptyStateHeadingLevel\":3,\"emptyStateContent\":\"There are no scores available for the selected criteria. Contact your admin for more info.\",\"emptyStateAlignment\":\"vertical-centered\",\"refreshFrequency\":null,\"backgroundRefreshInterval\":null,\"standardFormatData\":null,\"hideDevSettings\":false,\"configPropModifiers\":{},\"filterConfigurations\":\"@state.parFilters\",\"showMaximumRange\":false,\"allowChangeDateRange\":false,\"showDateRangeByDefault\":false,\"applyDateRange\":false,\"chartExtraConfig\":null,\"numberOfPeriods\":3,\"showAbsolutePeriod\":false,\"scoreType\":null,\"showChangeFrom\":false,\"startTime\":null,\"endTime\":null,\"useCurrentDateForEnd\":false,\"period\":\"M\",\"useDataCache\":false,\"cacheExpirationTime\":0,\"showCacheTime\":true,\"isComponentInView\":null,\"pageId\":null,\"dateFormat\":\"default\",\"showRefresh\":true,\"showFilterAsSeparateSeries\":false,\"id\":\"refreshFrequency\",\"value\":null,\"noDebounce\":true,\"propLabel\":\"Live refresh rate (seconds)\"}","can_edit":true}]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-24 17:37:35</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>be6bb5ffc3cc7210f78d99cc050131a3</sys_id><sys_mod_count>5</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>par_dashboard_canvas_be6bb5ffc3cc7210f78d99cc050131a3</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-25 19:38:20</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+        <payload_hash>-760060446</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>bb89b93fc3cc7210f78d99cc050131ef</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 19:38:20</sys_created_on>
+        <sys_id>61a0a3c8c3d8f210f78d99cc05013196</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19982623e990000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 19:38:20</sys_updated_on>
+        <type>PAR Dashboard Page Canvas</type>
+        <update_guid>29a0a3c82cd8f2109a6aca36c2ccfb95</update_guid>
+        <update_guid_history>29a0a3c82cd8f2109a6aca36c2ccfb95:-760060446,608e82b7cc40b210bcf2af7c248e28bf:-35832830,d7f1caf7dd00b210a62bb4a09be2b537:-215283031,de51cab77f00b21093166ddc7f34055a:1941056442,59d002b79100b210e1c7923198d6d8a2:43882951,fe6bb5ff4acc72100e003c752495e1a4:1941056442</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">f90eb7d8c3507610f78d99cc050131bc</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-26 16:25:11</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_canvas">par_dashboard_canvas</sys_db_object>
+        <sys_id>a642e181d0c34370835ccd2949a7d9d1</sys_id>
+        <sys_metadata>be6bb5ffc3cc7210f78d99cc050131a3</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>par_dashboard_canvas_be6bb5ffc3cc7210f78d99cc050131a3</sys_update_name>
+        <sys_update_version display_value="par_dashboard_canvas_be6bb5ffc3cc7210f78d99cc050131a3">61a0a3c8c3d8f210f78d99cc05013196</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-26 16:25:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

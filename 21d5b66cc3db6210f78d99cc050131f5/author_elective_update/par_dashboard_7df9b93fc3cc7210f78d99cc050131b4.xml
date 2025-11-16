@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard">
+    <par_dashboard action="DELETE">
+        <active>true</active>
+        <certified>false</certified>
+        <description>Exibe o número total de projetos com status "Ativo".</description>
+        <experience/>
+        <grid>48</grid>
+        <name>Quantidade de Projetos Ativos</name>
+        <sys_class_name>par_dashboard</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 17:31:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7df9b93fc3cc7210f78d99cc050131b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Quantidade de Projetos Ativos</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>par_dashboard_7df9b93fc3cc7210f78d99cc050131b4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 17:31:13</sys_updated_on>
+        <sys_ux_app_config/>
+        <sys_ux_app_route/>
+        <sys_ux_macroponent/>
+        <sys_ux_screen/>
+        <sys_ux_screen_type/>
+    </par_dashboard>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>par_dashboard_7df9b93fc3cc7210f78d99cc050131b4</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard"><par_dashboard action="INSERT_OR_UPDATE"><active>true</active><certified>false</certified><description>Exibe o número total de projetos com status "Ativo".</description><experience/><grid>48</grid><name>Quantidade de Projetos Ativos</name><sys_class_name>par_dashboard</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-24 17:31:13</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>7df9b93fc3cc7210f78d99cc050131b4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Quantidade de Projetos Ativos</sys_name><sys_overrides/><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>par_dashboard_7df9b93fc3cc7210f78d99cc050131b4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-24 17:31:13</sys_updated_on><sys_ux_app_config/><sys_ux_app_route/><sys_ux_macroponent/><sys_ux_screen/><sys_ux_screen_type/></par_dashboard></record_update>]]></payload>
+        <payload_hash>201340803</payload_hash>
+        <record_name>Quantidade de Projetos Ativos</record_name>
+        <reverted_from/>
+        <source>bb89b93fc3cc7210f78d99cc050131ef</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 17:31:13</sys_created_on>
+        <sys_id>f9f9b93fc3cc7210f78d99cc050131b7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1997cc782c70000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 17:31:13</sys_updated_on>
+        <type>PAR Dashboard</type>
+        <update_guid>bdf9b93fddcc7210b5121fc6dcea49b6</update_guid>
+        <update_guid_history>bdf9b93fddcc7210b5121fc6dcea49b6:201340803</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Quantidade de Projetos Ativos">96fa3dbfc3cc7210f78d99cc05013139</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 17:35:38</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard">par_dashboard</sys_db_object>
+        <sys_id>26062758778847889091084c78a47190</sys_id>
+        <sys_metadata>7df9b93fc3cc7210f78d99cc050131b4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Quantidade de Projetos Ativos</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>par_dashboard_7df9b93fc3cc7210f78d99cc050131b4</sys_update_name>
+        <sys_update_version display_value="par_dashboard_7df9b93fc3cc7210f78d99cc050131b4">f9f9b93fc3cc7210f78d99cc050131b7</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 17:35:38</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance">
+    <sp_instance_link action="DELETE">
+        <active>true</active>
+        <class_name/>
+        <color>default</color>
+        <css/>
+        <glyph>bug</glyph>
+        <id/>
+        <kb_article/>
+        <kb_category/>
+        <kb_topic/>
+        <order>1</order>
+        <roles/>
+        <sc_cat_item display_value="Reportar Bug">4c913564c3e36650f78d99cc0501316e</sc_cat_item>
+        <sc_category/>
+        <short_description/>
+        <size>md</size>
+        <sp_column display_value="1">d724d5fcc334f210f78d99cc05013172</sp_column>
+        <sp_page/>
+        <sp_widget/>
+        <sys_class_name>sp_instance_link</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 13:59:35</sys_created_on>
+        <sys_id>6a0651b0c374f210f78d99cc05013155</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>abertura de bugs</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_instance_link_6a0651b0c374f210f78d99cc05013155</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-22 14:00:49</sys_updated_on>
+        <title>abertura de bugs</title>
+        <type>sc_cat_item</type>
+        <url/>
+        <widget_parameters><![CDATA[{
+	"link_template": {
+		"value": "",
+		"displayValue": ""
+	}
+}]]></widget_parameters>
+    </sp_instance_link>
+    <sys_translated_text action="DELETE" query="documentkey=6a0651b0c374f210f78d99cc05013155"/>
+    <sys_translated_text action="DELETE">
+        <documentkey>6a0651b0c374f210f78d99cc05013155</documentkey>
+        <fieldname>short_description</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 13:59:35</sys_created_on>
+        <sys_id>a20651b0c374f210f78d99cc05013156</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-22 13:59:35</sys_updated_on>
+        <tablename>sp_instance_link</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>6a0651b0c374f210f78d99cc05013155</documentkey>
+        <fieldname>title</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 13:59:35</sys_created_on>
+        <sys_id>a60651b0c374f210f78d99cc05013158</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-22 14:00:49</sys_updated_on>
+        <tablename>sp_instance_link</tablename>
+        <value>abertura de bugs</value>
+    </sys_translated_text>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_instance_link_6a0651b0c374f210f78d99cc05013155</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_instance"&gt;&lt;sp_instance_link action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;class_name/&gt;&lt;color&gt;default&lt;/color&gt;&lt;css/&gt;&lt;glyph&gt;bug&lt;/glyph&gt;&lt;id/&gt;&lt;kb_article/&gt;&lt;kb_category/&gt;&lt;kb_topic/&gt;&lt;order&gt;1&lt;/order&gt;&lt;roles/&gt;&lt;sc_cat_item display_value="Reportar Bug"&gt;4c913564c3e36650f78d99cc0501316e&lt;/sc_cat_item&gt;&lt;sc_category/&gt;&lt;short_description/&gt;&lt;size&gt;md&lt;/size&gt;&lt;sp_column display_value="1"&gt;d724d5fcc334f210f78d99cc05013172&lt;/sp_column&gt;&lt;sp_page/&gt;&lt;sp_widget/&gt;&lt;sys_class_name&gt;sp_instance_link&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-22 13:59:35&lt;/sys_created_on&gt;&lt;sys_id&gt;6a0651b0c374f210f78d99cc05013155&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;abertura de bugs&lt;/sys_name&gt;&lt;sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Mock SkillUp"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_instance_link_6a0651b0c374f210f78d99cc05013155&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-22 14:00:49&lt;/sys_updated_on&gt;&lt;title&gt;abertura de bugs&lt;/title&gt;&lt;type&gt;sc_cat_item&lt;/type&gt;&lt;url/&gt;&lt;widget_parameters&gt;&lt;![CDATA[{
+	"link_template": {
+		"value": "",
+		"displayValue": ""
+	}
+}]]&gt;&lt;/widget_parameters&gt;&lt;/sp_instance_link&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=6a0651b0c374f210f78d99cc05013155"/&gt;&lt;sys_translated_text action="INSERT_OR_UPDATE"&gt;&lt;documentkey&gt;6a0651b0c374f210f78d99cc05013155&lt;/documentkey&gt;&lt;fieldname&gt;short_description&lt;/fieldname&gt;&lt;language&gt;pt&lt;/language&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-22 13:59:35&lt;/sys_created_on&gt;&lt;sys_id&gt;a20651b0c374f210f78d99cc05013156&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-22 13:59:35&lt;/sys_updated_on&gt;&lt;tablename&gt;sp_instance_link&lt;/tablename&gt;&lt;value/&gt;&lt;/sys_translated_text&gt;&lt;sys_translated_text action="INSERT_OR_UPDATE"&gt;&lt;documentkey&gt;6a0651b0c374f210f78d99cc05013155&lt;/documentkey&gt;&lt;fieldname&gt;title&lt;/fieldname&gt;&lt;language&gt;pt&lt;/language&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-22 13:59:35&lt;/sys_created_on&gt;&lt;sys_id&gt;a60651b0c374f210f78d99cc05013158&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-22 14:00:49&lt;/sys_updated_on&gt;&lt;tablename&gt;sp_instance_link&lt;/tablename&gt;&lt;value&gt;abertura de bugs&lt;/value&gt;&lt;/sys_translated_text&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1227374102</payload_hash>
+        <record_name>abertura de bugs</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 18:04:55</sys_created_on>
+        <sys_id>483ece38c378f210f78d99cc05013103</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a0d186a110000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-22 18:04:55</sys_updated_on>
+        <type>Instance with Link</type>
+        <update_guid>e456d5b08974f210c93ea04a37a59868</update_guid>
+        <update_guid_history>e456d5b08974f210c93ea04a37a59868:2118551651,6056dd703b74f210e345a76d3d380ead:2118551651,a20651b06174f210aeee2ed8de213a59:657458628,a20651b0fb74f2106d23db6f39d27a57:20698405</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="abertura de bugs">dabe8238c378f210f78d99cc0501313e</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 18:07:15</sys_created_on>
+        <sys_db_object display_value="" name="sp_instance_link">sp_instance_link</sys_db_object>
+        <sys_id>3a38100633b34bb0a5a449bf8a82cc40</sys_id>
+        <sys_metadata>6a0651b0c374f210f78d99cc05013155</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>abertura de bugs</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_instance_link_6a0651b0c374f210f78d99cc05013155</sys_update_name>
+        <sys_update_version display_value="sp_instance_link_6a0651b0c374f210f78d99cc05013155">483ece38c378f210f78d99cc05013103</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-22 18:07:15</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

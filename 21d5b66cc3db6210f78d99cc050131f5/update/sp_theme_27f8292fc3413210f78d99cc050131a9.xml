@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_theme">
+    <sp_theme action="INSERT_OR_UPDATE">
+        <css_variables>/*&#13;
+* 1. APLICA O FUNDO NA PÁGINA INTEIRA&#13;
+*/&#13;
+.page {&#13;
+  /* !! SUBSTITUA 'URL_DA_SUA_IMAGEM.jpg' PELA URL CORRETA !! */&#13;
+  background-image: url('x_1825945_mock_ski.cinza.jpg');&#13;
+  /* Faz a imagem cobrir a tela toda */&#13;
+  background-size: cover;&#13;
+  /* Faz a imagem ficar parada (efeito parallax) */&#13;
+  background-attachment: fixed;&#13;
+  /* Garante que a imagem está centralizada */&#13;
+  background-position: center center;&#13;
+}&#13;
+ &#13;
+/*&#13;
+* 2. DEIXA OS CONTAINERS TRANSPARENTES (MUITO IMPORTANTE!)&#13;
+* Se não fizer isso, os containers brancos vão cobrir seu fundo.&#13;
+*/&#13;
+.container, &#13;
+.container-fluid,&#13;
+.panel, &#13;
+.panel-body {&#13;
+  /* Remove as cores de fundo dos containers */&#13;
+  background-color: transparent !important;&#13;
+  /* Remove bordas e sombras que podem parecer estranhas */&#13;
+  border: none !important;&#13;
+  box-shadow: none !important;&#13;
+}&#13;
+ &#13;
+/*&#13;
+* 3. AJUSTA A COR DO TEXTO (QUE ESTAVA NA ÁREA BRANCA)&#13;
+* Seus textos de baixo (ex: "Quer solicitar...") ficarão ilegíveis.&#13;
+* Este código deixa todo texto padrão da página branco.&#13;
+*/&#13;
+body, .text-muted {&#13;
+   color: #000000 !important;&#13;
+}&#13;
+ &#13;
+/* Deixa o texto do "Icon Link" branco também */&#13;
+.widget-icon-link h4, .widget-icon-link p {&#13;
+  color: #000000;&#13;
+}</css_variables>
+        <footer display_value="Colab footer">dd255267c3453210f78d99cc05013160</footer>
+        <footer_fixed>false</footer_fixed>
+        <header display_value="Header colab">0c9c2d63c3813210f78d99cc0501315d</header>
+        <name>Theme colab</name>
+        <navbar_fixed>true</navbar_fixed>
+        <sys_class_name>sp_theme</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-12 14:41:48</sys_created_on>
+        <sys_id>27f8292fc3413210f78d99cc050131a9</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Theme colab</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_theme_27f8292fc3413210f78d99cc050131a9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-15 19:50:17</sys_updated_on>
+        <turn_off_scss_compilation>false</turn_off_scss_compilation>
+    </sp_theme>
+</record_update>

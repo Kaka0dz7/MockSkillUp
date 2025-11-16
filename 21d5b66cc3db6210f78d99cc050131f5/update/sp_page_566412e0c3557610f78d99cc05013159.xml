@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page">
+    <sp_page action="INSERT_OR_UPDATE">
+        <category>sc</category>
+        <css/>
+        <draft>false</draft>
+        <dynamic_title_structure>%item_name</dynamic_title_structure>
+        <human_readable_url_structure/>
+        <id>copy_of_sc_cat_item_1</id>
+        <internal>false</internal>
+        <omit_watcher>false</omit_watcher>
+        <public>false</public>
+        <roles>snc_external,snc_internal</roles>
+        <seo_script/>
+        <short_description>Display a Catalog Item</short_description>
+        <sys_class_name>sp_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-15 20:25:01</sys_created_on>
+        <sys_id>566412e0c3557610f78d99cc05013159</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>copy_of_sc_cat_item_1</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_page_566412e0c3557610f78d99cc05013159</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-15 20:25:01</sys_updated_on>
+        <title>Copy of Catalog Item (1)</title>
+        <use_seo_script>false</use_seo_script>
+    </sp_page>
+    <sys_translated_text action="delete_multiple" query="documentkey=566412e0c3557610f78d99cc05013159"/>
+    <sys_translated_text action="INSERT_OR_UPDATE">
+        <documentkey>566412e0c3557610f78d99cc05013159</documentkey>
+        <fieldname>dynamic_title_structure</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-15 20:25:01</sys_created_on>
+        <sys_id>266412e0c3557610f78d99cc0501315e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-15 20:25:01</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value>%item_name</value>
+    </sys_translated_text>
+    <sys_translated_text action="INSERT_OR_UPDATE">
+        <documentkey>566412e0c3557610f78d99cc05013159</documentkey>
+        <fieldname>short_description</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-15 20:25:01</sys_created_on>
+        <sys_id>926412e0c3557610f78d99cc0501315a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-15 20:25:01</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value>Display a Catalog Item</value>
+    </sys_translated_text>
+    <sys_translated_text action="INSERT_OR_UPDATE">
+        <documentkey>566412e0c3557610f78d99cc05013159</documentkey>
+        <fieldname>title</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-15 20:25:01</sys_created_on>
+        <sys_id>666412e0c3557610f78d99cc0501315c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-15 20:25:01</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value>Copy of Catalog Item (1)</value>
+    </sys_translated_text>
+</record_update>

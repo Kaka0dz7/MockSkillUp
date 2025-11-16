@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="555a680dc31be210f78d99cc050131e7" label="Allocated" max_length="40" name="x_1825945_mock_ski_m2m_allocated" type="collection">
+        <element attributes="encode_utf8=false" label="Projects" max_length="32" name="x_1825945_mock_ski_project" reference="x_1825945_mock_ski_project" type="reference"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Em andamento" value="em andamento"/>
+                <element inactive_on_update="false" label="Cancelado" value="cancelado"/>
+                <element inactive_on_update="false" label="Concluído" value="concluido"/>
+                <element inactive_on_update="false" label="Aberto" value="aberto"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Estagiário" max_length="32" name="x_1825945_mock_ski_team" reference="x_1825945_mock_ski_team" reference_qual="cargo=estagiario^EQ" reference_qual_condition="cargo=estagiario^EQ" type="reference"/>
+        <element label="Task" max_length="32" name="task" reference="x_1825945_mock_ski_project_task" type="reference"/>
+        <index name="index">
+            <element name="task"/>
+        </index>
+        <index name="index2">
+            <element name="x_1825945_mock_ski_project"/>
+        </index>
+        <index name="index3">
+            <element name="x_1825945_mock_ski_team"/>
+        </index>
+    </element>
+</database>

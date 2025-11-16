@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page">
+    <sp_page action="DELETE">
+        <category>custom</category>
+        <css/>
+        <draft>false</draft>
+        <dynamic_title_structure/>
+        <human_readable_url_structure/>
+        <id>my_user_profile</id>
+        <internal>false</internal>
+        <omit_watcher>false</omit_watcher>
+        <public>false</public>
+        <roles/>
+        <seo_script/>
+        <short_description/>
+        <sys_class_name>sp_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-10 14:32:30</sys_created_on>
+        <sys_id>75c397b6c38d3610f78d99cc050131d1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>my_user_profile</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_page_75c397b6c38d3610f78d99cc050131d1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-10 14:32:30</sys_updated_on>
+        <title>My user profile - Test Page</title>
+        <use_seo_script>false</use_seo_script>
+    </sp_page>
+    <sys_translated_text action="DELETE" query="documentkey=75c397b6c38d3610f78d99cc050131d1"/>
+    <sys_translated_text action="DELETE">
+        <documentkey>75c397b6c38d3610f78d99cc050131d1</documentkey>
+        <fieldname>dynamic_title_structure</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-10 14:32:30</sys_created_on>
+        <sys_id>7dc3dfb6c38d3610f78d99cc0501313e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-10 14:32:30</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>75c397b6c38d3610f78d99cc050131d1</documentkey>
+        <fieldname>short_description</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-10 14:32:30</sys_created_on>
+        <sys_id>35c3dfb6c38d3610f78d99cc0501313a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-10 14:32:30</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>75c397b6c38d3610f78d99cc050131d1</documentkey>
+        <fieldname>title</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-10 14:32:30</sys_created_on>
+        <sys_id>bdc3dfb6c38d3610f78d99cc0501313c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-10 14:32:30</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value>My user profile - Test Page</value>
+    </sys_translated_text>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_page_75c397b6c38d3610f78d99cc050131d1</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page"><sp_page action="INSERT_OR_UPDATE"><category>custom</category><css/><draft>false</draft><dynamic_title_structure/><human_readable_url_structure/><id>my_user_profile</id><internal>false</internal><omit_watcher>false</omit_watcher><public>false</public><roles/><seo_script/><short_description/><sys_class_name>sp_page</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-10 14:32:30</sys_created_on><sys_id>75c397b6c38d3610f78d99cc050131d1</sys_id><sys_mod_count>0</sys_mod_count><sys_name>my_user_profile</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sp_page_75c397b6c38d3610f78d99cc050131d1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-10 14:32:30</sys_updated_on><title>My user profile - Test Page</title><use_seo_script>false</use_seo_script></sp_page><sys_translated_text action="delete_multiple" query="documentkey=75c397b6c38d3610f78d99cc050131d1"/><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>75c397b6c38d3610f78d99cc050131d1</documentkey><fieldname>dynamic_title_structure</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-10 14:32:30</sys_created_on><sys_id>7dc3dfb6c38d3610f78d99cc0501313e</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-10 14:32:30</sys_updated_on><tablename>sp_page</tablename><value/></sys_translated_text><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>75c397b6c38d3610f78d99cc050131d1</documentkey><fieldname>short_description</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-10 14:32:30</sys_created_on><sys_id>35c3dfb6c38d3610f78d99cc0501313a</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-10 14:32:30</sys_updated_on><tablename>sp_page</tablename><value/></sys_translated_text><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>75c397b6c38d3610f78d99cc050131d1</documentkey><fieldname>title</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-10 14:32:30</sys_created_on><sys_id>bdc3dfb6c38d3610f78d99cc0501313c</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-10 14:32:30</sys_updated_on><tablename>sp_page</tablename><value>My user profile - Test Page</value></sys_translated_text></record_update>]]></payload>
+        <payload_hash>2139101763</payload_hash>
+        <record_name>my_user_profile</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-10 14:32:30</sys_created_on>
+        <sys_id>35c3dfb6c38d3610f78d99cc05013140</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a6e2ec6030000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-10 14:32:30</sys_updated_on>
+        <type>Page</type>
+        <update_guid>b9c3dfb6668d36105af7ff8a28435f3f</update_guid>
+        <update_guid_history>b9c3dfb6668d36105af7ff8a28435f3f:2139101763,f9c3dfb6e08d3610f3dd5e7ad392c23d:1744765015,b9c3dfb6378d36104783cc4205aa4e3b:-2090550416</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="my_user_profile">4256177ac38d3610f78d99cc0501310d</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-10 14:43:42</sys_created_on>
+        <sys_db_object display_value="" name="sp_page">sp_page</sys_db_object>
+        <sys_id>0291f14d16ad45fe8774099af8b1a761</sys_id>
+        <sys_metadata>75c397b6c38d3610f78d99cc050131d1</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>my_user_profile</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_page_75c397b6c38d3610f78d99cc050131d1</sys_update_name>
+        <sys_update_version display_value="sp_page_75c397b6c38d3610f78d99cc050131d1">35c3dfb6c38d3610f78d99cc05013140</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-10 14:43:42</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

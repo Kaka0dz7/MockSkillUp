@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2737cd93c3c9b610f78d99cc05013129" extends="sys_import_set_row" label="Impot" max_length="40" name="x_1825945_mock_ski_impot" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Level type" label="Level type" max_length="40" name="u_level_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Name" label="Name" max_length="42" name="u_name" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_header_footer">
+    <sp_header_footer action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  /* widget controller */
+  var c = this;
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.footer {
+  justify-content: space-between;
+  align-items: flex-start; 
+  color: white;
+  padding: 20px;
+  font-family: 'Inter', sans-serif;
+  
+}
+
+.footer-links {
+  display: flex;
+  justify-content: flex-end;
+  gap: 60px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+}
+
+#fe {
+  font-weight: 500;
+}
+
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>true</has_preview>
+        <id>colab_footer</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Colab footer</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  /* populate the 'data' object */
+  /* e.g., data.table = $sp.getValue('table'); */
+
+})();]]></script>
+        <servicenow>false</servicenow>
+        <static>false</static>
+        <sys_class_name>sp_header_footer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-12 17:54:39</sys_created_on>
+        <sys_id>dd255267c3453210f78d99cc05013160</sys_id>
+        <sys_mod_count>60</sys_mod_count>
+        <sys_name>Colab footer</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_header_footer_dd255267c3453210f78d99cc05013160</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-14 00:30:00</sys_updated_on>
+        <template><![CDATA[<div class="footer">
+  <div id="fe" class="footer-links">
+    <div class="footer-column">
+      <h4>EDX</h4>
+      <a>Serviços</a>
+      <a>Extreme Group</a>
+      <a>Carreiras</a>
+      <a>Compliance</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Nossas redes</h4>
+      <a>Instagram</a>
+      <a>LinkedIn</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Conheça</h4>
+      <a>Nimo</a>
+    </div>
+  </div>
+</div>
+]]></template>
+    </sp_header_footer>
+</record_update>

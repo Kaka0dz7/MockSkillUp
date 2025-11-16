@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page">
+    <sp_page action="DELETE">
+        <category>other</category>
+        <css>section.page {&#13;
+	background-color: $sp-homepage-bg;&#13;
+}&#13;
+section.page, main.body {&#13;
+    padding-top: 0px !important;&#13;
+}&#13;
+</css>
+        <draft>false</draft>
+        <dynamic_title_structure/>
+        <human_readable_url_structure/>
+        <id>page_of_aviso</id>
+        <internal>false</internal>
+        <omit_watcher>false</omit_watcher>
+        <public>false</public>
+        <roles/>
+        <seo_script/>
+        <short_description/>
+        <sys_class_name>sp_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 18:54:32</sys_created_on>
+        <sys_id>6c00ab72c3a43210f78d99cc0501312b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>page_of_aviso</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_page_6c00ab72c3a43210f78d99cc0501312b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 18:55:13</sys_updated_on>
+        <title>Copy of Home Page (1)</title>
+        <use_seo_script>false</use_seo_script>
+    </sp_page>
+    <sys_translated_text action="DELETE" query="documentkey=6c00ab72c3a43210f78d99cc0501312b"/>
+    <sys_translated_text action="DELETE">
+        <documentkey>6c00ab72c3a43210f78d99cc0501312b</documentkey>
+        <fieldname>dynamic_title_structure</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 18:54:32</sys_created_on>
+        <sys_id>6c00ab72c3a43210f78d99cc05013131</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 18:54:32</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>6c00ab72c3a43210f78d99cc0501312b</documentkey>
+        <fieldname>short_description</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 18:54:32</sys_created_on>
+        <sys_id>e800ab72c3a43210f78d99cc0501312d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 18:54:32</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>6c00ab72c3a43210f78d99cc0501312b</documentkey>
+        <fieldname>title</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 18:54:32</sys_created_on>
+        <sys_id>ac00ab72c3a43210f78d99cc0501312f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 18:55:13</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value>Avisos</value>
+    </sys_translated_text>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_page_6c00ab72c3a43210f78d99cc0501312b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page"><sp_page action="INSERT_OR_UPDATE"><category>other</category><css>section.page {&#13;
+	background-color: $sp-homepage-bg;&#13;
+}&#13;
+section.page, main.body {&#13;
+    padding-top: 0px !important;&#13;
+}&#13;
+</css><draft>false</draft><dynamic_title_structure/><human_readable_url_structure/><id>page_of_aviso</id><internal>false</internal><omit_watcher>false</omit_watcher><public>false</public><roles/><seo_script/><short_description/><sys_class_name>sp_page</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-16 18:54:32</sys_created_on><sys_id>6c00ab72c3a43210f78d99cc0501312b</sys_id><sys_mod_count>1</sys_mod_count><sys_name>page_of_aviso</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sp_page_6c00ab72c3a43210f78d99cc0501312b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-16 18:55:13</sys_updated_on><title>Copy of Home Page (1)</title><use_seo_script>false</use_seo_script></sp_page><sys_translated_text action="delete_multiple" query="documentkey=6c00ab72c3a43210f78d99cc0501312b"/><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>6c00ab72c3a43210f78d99cc0501312b</documentkey><fieldname>dynamic_title_structure</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-16 18:54:32</sys_created_on><sys_id>6c00ab72c3a43210f78d99cc05013131</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-16 18:54:32</sys_updated_on><tablename>sp_page</tablename><value/></sys_translated_text><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>6c00ab72c3a43210f78d99cc0501312b</documentkey><fieldname>short_description</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-16 18:54:32</sys_created_on><sys_id>e800ab72c3a43210f78d99cc0501312d</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-16 18:54:32</sys_updated_on><tablename>sp_page</tablename><value/></sys_translated_text><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>6c00ab72c3a43210f78d99cc0501312b</documentkey><fieldname>title</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-16 18:54:32</sys_created_on><sys_id>ac00ab72c3a43210f78d99cc0501312f</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-16 18:55:13</sys_updated_on><tablename>sp_page</tablename><value>Avisos</value></sys_translated_text></record_update>]]></payload>
+        <payload_hash>-1810680421</payload_hash>
+        <record_name>page_of_aviso</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 18:55:13</sys_created_on>
+        <sys_id>1220af72c3a43210f78d99cc0501314a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199ee604f6b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 18:55:13</sys_updated_on>
+        <type>Page</type>
+        <update_guid>9620af7251a43210040b22a8dcea7e49</update_guid>
+        <update_guid_history>9620af7251a43210040b22a8dcea7e49:-1810680421,a800ab729ba43210fe9b58c38df2ef32:1122709928,e800ab7275a43210c66b019ef19fe030:-676781053,a800ab7296a43210d219c2bb1cbb162e:-709481995</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="page_of_aviso">db65ef51c338b610f78d99cc050131d6</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-24 13:43:02</sys_created_on>
+        <sys_db_object display_value="" name="sp_page">sp_page</sys_db_object>
+        <sys_id>1956907c2a83433d82e2e6894e2c52e1</sys_id>
+        <sys_metadata>6c00ab72c3a43210f78d99cc0501312b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>page_of_aviso</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_page_6c00ab72c3a43210f78d99cc0501312b</sys_update_name>
+        <sys_update_version display_value="sp_page_6c00ab72c3a43210f78d99cc0501312b">1220af72c3a43210f78d99cc0501314a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-24 13:43:02</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

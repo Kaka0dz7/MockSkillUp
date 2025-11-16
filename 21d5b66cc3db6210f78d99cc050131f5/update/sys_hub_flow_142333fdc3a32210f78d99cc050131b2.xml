@@ -1,0 +1,781 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=62913000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>solicitao_de_frias</internal_name>
+        <label_cache>[{"name":"4436dafb-e775-487c-8e4b-1f0515b73917.status_code","label":"2 - Enviar solicitação ao gestor➛Status code","reference_display":"Status code","type":"string","base_type":"string","usedInstances":{"72e0d031-ae12-40bb-a950-e8556ef41aec":["condition"]},"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiType":"string","uiUniqueId":"cb1a5f7e-261d-4b06-a67e-5b797280b1af"}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Shared service Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"sys_id","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["req_sys_id"]}},{"name":"Created_1.current.description","label":"Trigger - Record Created➛Shared service Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"description","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["reason"]}},{"name":"Created_1.current.end_date","label":"Trigger - Record Created➛Shared service Record➛End date","reference":"","reference_display":"End date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"end_date","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["end_date"]}},{"name":"Created_1.current.start_date","label":"Trigger - Record Created➛Shared service Record➛Start date","reference":"","reference_display":"Start date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"start_date","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["start_date"]}},{"name":"Created_1.current.catalog_item","label":"Trigger - Record Created➛Shared service Record➛Catalog Item","reference":"sc_cat_item","reference_display":"Catalog Item","type":"reference","base_type":"reference","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"catalog_item","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["catalog_item"]}},{"name":"Created_1.current.requester","label":"Trigger - Record Created➛Shared service Record➛Requester","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"requester","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["requester"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Shared service Record","reference":"x_1825945_mock_ski_shared_service","reference_display":"Shared service","type":"reference","base_type":"reference","usedInstances":{"b4b7b193-9042-43d4-9a76-4879f59d2b2b":["record"],"b1adb906-d82f-420d-a608-d42b8e46ae61":["record"]},"attributes":{}}]</label_cache>
+        <master_snapshot>1823e786c3a76210f78d99cc050131a7</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Solicitação de Férias</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>ac23e786c3a76210f78d99cc050131fb</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 00:41:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>142333fdc3a32210f78d99cc050131b2</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Solicitação de Férias</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sys_hub_flow_142333fdc3a32210f78d99cc050131b2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-02 15:01:17</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=142333fdc3a32210f78d99cc050131b2"/>
+    <sys_variable_value action="delete_multiple" query="document_key=142333fdc3a32210f78d99cc050131b2"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1825945_mock_ski_shared_service">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:57</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ac23e786c3a76210f78d99cc050131fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:57</sys_updated_on>
+        <table>x_1825945_mock_ski_shared_service</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_on_extended":"false","run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any"}</data>
+        <identifier>142333fdc3a32210f78d99cc050131b2</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:57</sys_created_on>
+        <sys_id>e823e786c3a76210f78d99cc050131fc</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-02 15:01:17</sys_updated_on>
+        <trigger display_value="">ac23e786c3a76210f78d99cc050131fb</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=142333fdc3a32210f78d99cc050131b2^sys_idNOT INe823e786c3a76210f78d99cc050131fc"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=142333fdc3a32210f78d99cc050131b2"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=142333fdc3a32210f78d99cc050131b2^sys_idNOT IN9c2333fdc3a32210f78d99cc050131b5"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>142333fdc3a32210f78d99cc050131b2</id>
+        <name>Solicitação de Férias</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 00:41:22</sys_created_on>
+        <sys_id>9c2333fdc3a32210f78d99cc050131b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 00:41:22</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=9c2333fdc3a32210f78d99cc050131b5"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=142333fdc3a32210f78d99cc050131b2^sys_idNOT IN26132382c3a76210f78d99cc050131a2,ae13a786c3a76210f78d99cc05013161"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Solicitação de Férias">142333fdc3a32210f78d99cc050131b2</model>
+        <model_id>142333fdc3a32210f78d99cc050131b2</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_142333fdc3a32210f78d99cc050131b2</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:48</sys_created_on>
+        <sys_id>26132382c3a76210f78d99cc050131a2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:48</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=26132382c3a76210f78d99cc050131a2"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Solicitação de Férias">142333fdc3a32210f78d99cc050131b2</model>
+        <model_id>142333fdc3a32210f78d99cc050131b2</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_142333fdc3a32210f78d99cc050131b2</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:49</sys_created_on>
+        <sys_id>ae13a786c3a76210f78d99cc05013161</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ae13a786c3a76210f78d99cc05013161"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=142333fdc3a32210f78d99cc050131b2"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=142333fdc3a32210f78d99cc050131b2"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=142333fdc3a32210f78d99cc050131b2^sys_idNOT IN6613a786c3a76210f78d99cc05013184"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Solicitação de Férias">142333fdc3a32210f78d99cc050131b2</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:49</sys_created_on>
+        <sys_id>6613a786c3a76210f78d99cc05013184</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:55</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeACutixnbdtkkUDbDeo7W0fglSgRNIWQpOuSClxF/n3DnWxZV0cO1a2zosBcSjO4dGZM6Tvv5sM+YSZl+YM+YyYPTPkikQcsdl6RWBY6WGPo6WOLRHHSIlobV6qKCY9k0ZiOSPLFUMKJlPEJAyKCJPIvLR7ZoJYTKZreYthJXg/XSZf08zD8Pzs2SNnMO4PvKUIHj35GHpygSKCPUmiJAz0XBxKyLL+M39lmsaNbTxYhAxHhJuX9w89c4UiSKU0jO+VUKixBDRAY4dYgWu7jmNZzqhv+xeubzvYRcSyYMEqLxXsqoGe7cbJsyIcE7zhpMZcRBC+42y9mbEA4jOWluhZhv/C6iNLz6MEsAcki20evZyQbDhYCKDhbqVCwbORDGcWFCxe8q8Zfk0loShmqqASRmIJ65GVhqxB5IjodCGeJkXCzyFPd5cHmQgQ2zwhpaLQjxWRmnAaMqDey7iRIo5S9JObq7vJtffXp9nVbzcTb3IznU1ur2Y31+ZLui/vn1ivmCHMsXjZdl423/9zSJj+gDxe+oCmZ8ogClfqU6DCpFDgS2+r6ivBcZiyUlN2UITkrrKL3e+TtmW1ijsoZSwE/vfNH3UJZ4PH6fbiAiFMUItufVrSbXnnDdBUAwnl3e1TcD5yiIT7lvU/iTg3qLdqeCkwYdfb5UwIzueg6pCvYqXZekJcSU8JD2HslXjUUwHTa6LO9vbyqoKjmMML3uZ71HWc0rbh70soAe49VGHBTbokxOmXfMlJzA0BHw5+jCCOgBplFL5Gb5donjNKp4SRQJVEQL/J8tPvoZQhn5dQb5KmHNRybtKBmIxiS1lueWLyhy6LuE56UiGzUsxHV7JtU+oT6lhDXce25frUtobWAFHsWlbglCq5DqYVpapI4l0q+rh6lqkY2QHSq1Kcg7fK1XCQjJJdDRYkaInktnHVDTS7I2iOhlaxP/co/9vIMhu+3lXnvq113PsRThC8gQ+1wQMdkDLxBNb7BvfzUfA4j0TMcdWO9JpGyI3tDOOnnL+fO3RCKiKyH8DujHPywC3thXARX3fgfi61/THpEwtMzwW/8wfjsR8gh9LhxZA4dsX9tjAasX0I13tFbUmTXNscsFE4SZPejvC+EwDWfPBogKc7YC7MRv/LYh/D6Z4WhHsANfKY9rKa4c1ZiEkR67baa6mTbX2fWvF0NA4G9nAYDOHWAhVP+8RHdt8ZoPHwwh0NKhVfg7IPpmpg5ofcZeRapkBa3OBbFjqvy/l7ylYSpXQ7Or5LczjHpu+gLEmpU+rPYqSmIiLjq+C/3G7nGVMCDTC90HbVrg9BoT+s8b4wfKEWtfMCpP4VxndS63NmCytnd6WqiCTZ3evJVyrSHw3G1G22GDpuspgtmHaYZ3+8OLBCktZaazpnHCr4pLFuWg8Gb5BwRSblE8OeI01XpNidk+K8HynuyceoohZb75FvAfuBWlh6rjilj+mcxBO0bN7XwoCAAUmMkBr5P4kEG/7aUAsClDI4L0NCQ2c/1bXLXaQOZaPgHwskO4HXuhkMG/kB6vwaVUUK3d6ACR6iwcBtOQ+PqzfgJkCv4D37tnV0VSRNRba3dx23bnXNxu5VkuyuIg7sS53uurk5nbbrxvb02q5Pbzz77u8NKM60pTz8B1JOMCpSHwAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=142333fdc3a32210f78d99cc050131b2^sys_idNOT IN6213a786c3a76210f78d99cc05013188,a213a786c3a76210f78d99cc05013186"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Enviar solicitação ao gestor">aa2d0f8ac3276210f78d99cc05013113</action_type>
+        <action_type_parent display_value="Enviar solicitação ao gestor">53dbb7b9c3e32210f78d99cc0501316d</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>aa2d0f8ac3276210f78d99cc05013113</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Solicitação de Férias">142333fdc3a32210f78d99cc050131b2</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:49</sys_created_on>
+        <sys_id>6213a786c3a76210f78d99cc05013188</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:11:22</sys_updated_on>
+        <ui_id>4436dafb-e775-487c-8e4b-1f0515b73917</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XS2+cMBDHv0rEeb0CbMDkViWNVKltpKTNJYrQ4EeC5AUCJo+u8t07LOwz0YaVkhxWe2SY8cx/PD/Zvp46mXSOHaV86WoOgvpR6HuujriMYyHcwPWo54XOyMlhotCzUvdJ/VwnGDZyHsA0rXE6PakUWCUTbyyaqlK5HXdOLy/oJrO6NPB8Ncxb3GVGotE5vr4ZOSVUmNiqyjmebvwaWrmBVJnN0t+SY5/L1lbbKstv+++fffDl3FhUsi3GGznqyapcKqxCg6nVyJlALsEW1fPCgjrleW6Whrsst7ia0zo/1dk/zMdd1209tUJlQnV/F59J37zOrE/BApbSCNtUvau4KzKh6q4nUmlojD1ZtXUO56XNirwLsZCaeXRhmkn+u+uGs1hgvldoaWosQpWt1Lb2Xoi+vCseL+ZVnmX5rCv9T1MIMIsvsNi7tLFtPVOnyf5stLmzvGq0MmqCGZMJlCVakrIqHrJZFix6Mr41+DHWpnjE6ursNh+DaBWOcQtgfIb205n5CqqslfsLl8HgNt3fPLtv1I92fCSjXEmQhAseESYpkDgUmvjM5eCxWEsmnZeRgzNyYqCul43CHUrum1Zm17a+QUnX4zZEVFlpv2FRD6rvxcuo5y30t06tWBvQRtV2Vvk23BZ+Q4lbD9gNugHlz6G7WKn/DUm7IOcfkNsH5LyUx1FENeExSwkTNCYxxCnhHsQURBhEIf8M5GDrzOrlfApUY4rbJLNq8g51q65DwXsVsyN77+uYs3fSZTrqhbwtbxcC6YHAvSAw0ioSMiaCS0ZYpEMCAY9JlDLXDTVlHugvP/R8uhzR2kJlE9Sk3rtkLhwHXzTXIz7y3JspMIsdxTxHvYS3ZO3CHTtwtw/cccqCGAIgClRIWKAkXjY5EFdTEdHQB5eLLz/5/JXHHa46hLq521Dm1vw/8rTzV59333O5wduKnF1oCw607QNtIvaZBJcSEJFon3aCxFIERAJLI5Gmkfcp98xo+xkBq+8gqHHJ7axhA2bJUP5Q3DZDdiNuQP3Lt10vYFPQLrSFB9r2gbYwZcwNhEfcVErCcIAIMEoJp4EnUu3j+faRtN38ByDB1JS6FAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6213a786c3a76210f78d99cc05013188"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Solicitação de Férias">142333fdc3a32210f78d99cc050131b2</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:49</sys_created_on>
+        <sys_id>a213a786c3a76210f78d99cc05013186</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:11:22</sys_updated_on>
+        <ui_id>b4b7b193-9042-43d4-9a76-4879f59d2b2b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXYviMBT9K5JnKa1fqG+LIizMzsC4zMvsUGJyq2HSj01SR1f63/emTWtRVxyYF1mfvF/JOaf3tK8HIjiZkgFwP5gEI9YP+v2e7/fGg2A16q+CHu9TgIB0SUJjwE4FLFUc4y2VuU0cDjMF1AAPA4/lSkFiigLrXOhM0v2La8MM2wjJsU6mr29dklGFJxpQZHo4Kd0KSdIVSGx9rjGdYjT7zMY8ZXmMuEJRJx/c5NxVOt/nWMEhCyfwuwR2BhIOCCSiUkOXxDTh1KRqT6ZG5ZhA0vwpkfumYyMSUxGN6U6LP3jzwLd9ESAz5kRowtAJVKWjOTV0iSczk6tGr1Qw0JUmHCKaSzNr56qGp8yINKlGDF3JejqVeZw8VoqQ5oDW88g1goDM8rTIK1rRcpN+PNcgFyIpJXEUZcqobCJqjBKr3Fg4BwISSo1jmmUiWYeZSreiHEYosbeWGHiRTD/wTi3WiUeZxe2hqtRbYH5epl+oEpbEDzwGh4su0Xs9k1TrIxXUMPydWyQVMUchLFUoJQjLTbDDTInMfMOrttAAr5IWtNsU/HehsSiKrvPHanhtGdnkuHut648e2YXBuDecDIZhnLL3UL+LUG+oQs9oUFt8hud+WZb1zrH+OffcALh2z89yZy4TcAY6yz20ZzuPVcHZZ/hl9hnfk30cjbv3zz9c01jB7119L7c2qdx+3bKBNtTk+lfu+30OcceuhKWcnm//lc7P+eAGtLUPFgIk1xfg1yaAGCEaCCs6J0Zwxc6LKzbfki9zQzDyy98deeJ/+aQUb38B2KKyr0kJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a213a786c3a76210f78d99cc05013186"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=142333fdc3a32210f78d99cc050131b2"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=142333fdc3a32210f78d99cc050131b2"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=142333fdc3a32210f78d99cc050131b2"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=142333fdc3a32210f78d99cc050131b2"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_142333fdc3a32210f78d99cc050131b2</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:49</sys_created_on>
+        <sys_id>a213a786c3a76210f78d99cc05013164</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:49</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_142333fdc3a32210f78d99cc050131b2</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:49</sys_created_on>
+        <sys_id>a613a786c3a76210f78d99cc05013160</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:49</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_142333fdc3a32210f78d99cc050131b2"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_142333fdc3a32210f78d99cc050131b2"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>solicitao_de_frias</internal_name>
+        <label_cache>[{"name":"4436dafb-e775-487c-8e4b-1f0515b73917.status_code","label":"2 - Enviar solicitação ao gestor➛Status code","reference_display":"Status code","type":"string","base_type":"string","usedInstances":{"72e0d031-ae12-40bb-a950-e8556ef41aec":["condition"]},"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiType":"string","uiUniqueId":"cb1a5f7e-261d-4b06-a67e-5b797280b1af"}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Shared service Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"sys_id","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["req_sys_id"]}},{"name":"Created_1.current.description","label":"Trigger - Record Created➛Shared service Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"description","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["reason"]}},{"name":"Created_1.current.end_date","label":"Trigger - Record Created➛Shared service Record➛End date","reference":"","reference_display":"End date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"end_date","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["end_date"]}},{"name":"Created_1.current.start_date","label":"Trigger - Record Created➛Shared service Record➛Start date","reference":"","reference_display":"Start date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"start_date","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["start_date"]}},{"name":"Created_1.current.catalog_item","label":"Trigger - Record Created➛Shared service Record➛Catalog Item","reference":"sc_cat_item","reference_display":"Catalog Item","type":"reference","base_type":"reference","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"catalog_item","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["catalog_item"]}},{"name":"Created_1.current.requester","label":"Trigger - Record Created➛Shared service Record➛Requester","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"requester","usedInstances":{"4436dafb-e775-487c-8e4b-1f0515b73917":["requester"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Shared service Record","reference":"x_1825945_mock_ski_shared_service","reference_display":"Shared service","type":"reference","base_type":"reference","usedInstances":{"b4b7b193-9042-43d4-9a76-4879f59d2b2b":["record"],"b1adb906-d82f-420d-a608-d42b8e46ae61":["record"]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Solicitação de Férias</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Solicitação de Férias">142333fdc3a32210f78d99cc050131b2</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1823e786c3a76210f78d99cc050131a7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:56</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=1823e786c3a76210f78d99cc050131a7"/>
+    <sys_variable_value action="delete_multiple" query="document_key=1823e786c3a76210f78d99cc050131a7"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=1823e786c3a76210f78d99cc050131a7"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=1823e786c3a76210f78d99cc050131a7^sys_idNOT IN5c23e786c3a76210f78d99cc050131a8"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>1823e786c3a76210f78d99cc050131a7</id>
+        <name>Solicitação de Férias</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:56</sys_created_on>
+        <sys_id>5c23e786c3a76210f78d99cc050131a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:56</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=5c23e786c3a76210f78d99cc050131a8"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=1823e786c3a76210f78d99cc050131a7^sys_idNOT IN1423e786c3a76210f78d99cc050131c4,d023e786c3a76210f78d99cc050131aa"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Solicitação de Férias">1823e786c3a76210f78d99cc050131a7</model>
+        <model_id>1823e786c3a76210f78d99cc050131a7</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_1823e786c3a76210f78d99cc050131a7</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:56</sys_created_on>
+        <sys_id>1423e786c3a76210f78d99cc050131c4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:56</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1423e786c3a76210f78d99cc050131c4"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Solicitação de Férias">1823e786c3a76210f78d99cc050131a7</model>
+        <model_id>1823e786c3a76210f78d99cc050131a7</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_1823e786c3a76210f78d99cc050131a7</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:56</sys_created_on>
+        <sys_id>d023e786c3a76210f78d99cc050131aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:56</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d023e786c3a76210f78d99cc050131aa"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=1823e786c3a76210f78d99cc050131a7"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1823e786c3a76210f78d99cc050131a7"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=1823e786c3a76210f78d99cc050131a7^sys_idNOT INa423e786c3a76210f78d99cc050131d2"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Solicitação de Férias">1823e786c3a76210f78d99cc050131a7</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:56</sys_created_on>
+        <sys_id>a423e786c3a76210f78d99cc050131d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:56</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeACutixnbdtkkUDbDeo7W0fglSgRNIWQpOuSClxF/n3DnWxZV0cO1a2zosBcSjO4dGZM6Tvv5sM+YSZl+YM+YyYPTPkikQcsdl6RWBY6WGPo6WOLRHHSIlobV6qKCY9k0ZiOSPLFUMKJlPEJAyKCJPIvLR7ZoJYTKZreYthJXg/XSZf08zD8Pzs2SNnMO4PvKUIHj35GHpygSKCPUmiJAz0XBxKyLL+M39lmsaNbTxYhAxHhJuX9w89c4UiSKU0jO+VUKixBDRAY4dYgWu7jmNZzqhv+xeubzvYRcSyYMEqLxXsqoGe7cbJsyIcE7zhpMZcRBC+42y9mbEA4jOWluhZhv/C6iNLz6MEsAcki20evZyQbDhYCKDhbqVCwbORDGcWFCxe8q8Zfk0loShmqqASRmIJ65GVhqxB5IjodCGeJkXCzyFPd5cHmQgQ2zwhpaLQjxWRmnAaMqDey7iRIo5S9JObq7vJtffXp9nVbzcTb3IznU1ur2Y31+ZLui/vn1ivmCHMsXjZdl423/9zSJj+gDxe+oCmZ8ogClfqU6DCpFDgS2+r6ivBcZiyUlN2UITkrrKL3e+TtmW1ijsoZSwE/vfNH3UJZ4PH6fbiAiFMUItufVrSbXnnDdBUAwnl3e1TcD5yiIT7lvU/iTg3qLdqeCkwYdfb5UwIzueg6pCvYqXZekJcSU8JD2HslXjUUwHTa6LO9vbyqoKjmMML3uZ71HWc0rbh70soAe49VGHBTbokxOmXfMlJzA0BHw5+jCCOgBplFL5Gb5donjNKp4SRQJVEQL/J8tPvoZQhn5dQb5KmHNRybtKBmIxiS1lueWLyhy6LuE56UiGzUsxHV7JtU+oT6lhDXce25frUtobWAFHsWlbglCq5DqYVpapI4l0q+rh6lqkY2QHSq1Kcg7fK1XCQjJJdDRYkaInktnHVDTS7I2iOhlaxP/co/9vIMhu+3lXnvq113PsRThC8gQ+1wQMdkDLxBNb7BvfzUfA4j0TMcdWO9JpGyI3tDOOnnL+fO3RCKiKyH8DujHPywC3thXARX3fgfi61/THpEwtMzwW/8wfjsR8gh9LhxZA4dsX9tjAasX0I13tFbUmTXNscsFE4SZPejvC+EwDWfPBogKc7YC7MRv/LYh/D6Z4WhHsANfKY9rKa4c1ZiEkR67baa6mTbX2fWvF0NA4G9nAYDOHWAhVP+8RHdt8ZoPHwwh0NKhVfg7IPpmpg5ofcZeRapkBa3OBbFjqvy/l7ylYSpXQ7Or5LczjHpu+gLEmpU+rPYqSmIiLjq+C/3G7nGVMCDTC90HbVrg9BoT+s8b4wfKEWtfMCpP4VxndS63NmCytnd6WqiCTZ3evJVyrSHw3G1G22GDpuspgtmHaYZ3+8OLBCktZaazpnHCr4pLFuWg8Gb5BwRSblE8OeI01XpNidk+K8HynuyceoohZb75FvAfuBWlh6rjilj+mcxBO0bN7XwoCAAUmMkBr5P4kEG/7aUAsClDI4L0NCQ2c/1bXLXaQOZaPgHwskO4HXuhkMG/kB6vwaVUUK3d6ACR6iwcBtOQ+PqzfgJkCv4D37tnV0VSRNRba3dx23bnXNxu5VkuyuIg7sS53uurk5nbbrxvb02q5Pbzz77u8NKM60pTz8B1JOMCpSHwAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=1823e786c3a76210f78d99cc050131a7^sys_idNOT IN2c23e786c3a76210f78d99cc050131cf,ac23e786c3a76210f78d99cc050131d0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Solicitação de Férias">1823e786c3a76210f78d99cc050131a7</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:56</sys_created_on>
+        <sys_id>2c23e786c3a76210f78d99cc050131cf</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:56</sys_updated_on>
+        <ui_id>b4b7b193-9042-43d4-9a76-4879f59d2b2b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXYviMBT9K5JnKa1fqG+LIizMzsC4zMvsUGJyq2HSj01SR1f63/emTWtRVxyYF1mfvF/JOaf3tK8HIjiZkgFwP5gEI9YP+v2e7/fGg2A16q+CHu9TgIB0SUJjwE4FLFUc4y2VuU0cDjMF1AAPA4/lSkFiigLrXOhM0v2La8MM2wjJsU6mr29dklGFJxpQZHo4Kd0KSdIVSGx9rjGdYjT7zMY8ZXmMuEJRJx/c5NxVOt/nWMEhCyfwuwR2BhIOCCSiUkOXxDTh1KRqT6ZG5ZhA0vwpkfumYyMSUxGN6U6LP3jzwLd9ESAz5kRowtAJVKWjOTV0iSczk6tGr1Qw0JUmHCKaSzNr56qGp8yINKlGDF3JejqVeZw8VoqQ5oDW88g1goDM8rTIK1rRcpN+PNcgFyIpJXEUZcqobCJqjBKr3Fg4BwISSo1jmmUiWYeZSreiHEYosbeWGHiRTD/wTi3WiUeZxe2hqtRbYH5epl+oEpbEDzwGh4su0Xs9k1TrIxXUMPydWyQVMUchLFUoJQjLTbDDTInMfMOrttAAr5IWtNsU/HehsSiKrvPHanhtGdnkuHut648e2YXBuDecDIZhnLL3UL+LUG+oQs9oUFt8hud+WZb1zrH+OffcALh2z89yZy4TcAY6yz20ZzuPVcHZZ/hl9hnfk30cjbv3zz9c01jB7119L7c2qdx+3bKBNtTk+lfu+30OcceuhKWcnm//lc7P+eAGtLUPFgIk1xfg1yaAGCEaCCs6J0Zwxc6LKzbfki9zQzDyy98deeJ/+aQUb38B2KKyr0kJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2c23e786c3a76210f78d99cc050131cf"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Enviar solicitação ao gestor">aa2d0f8ac3276210f78d99cc05013113</action_type>
+        <action_type_parent display_value="Enviar solicitação ao gestor">53dbb7b9c3e32210f78d99cc0501316d</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>aa2d0f8ac3276210f78d99cc05013113</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Solicitação de Férias">1823e786c3a76210f78d99cc050131a7</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:56</sys_created_on>
+        <sys_id>ac23e786c3a76210f78d99cc050131d0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:56</sys_updated_on>
+        <ui_id>4436dafb-e775-487c-8e4b-1f0515b73917</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XS2+cMBDHv0rEeb0CbMDkViWNVKltpKTNJYrQ4EeC5AUCJo+u8t07LOwz0YaVkhxWe2SY8cx/PD/Zvp46mXSOHaV86WoOgvpR6HuujriMYyHcwPWo54XOyMlhotCzUvdJ/VwnGDZyHsA0rXE6PakUWCUTbyyaqlK5HXdOLy/oJrO6NPB8Ncxb3GVGotE5vr4ZOSVUmNiqyjmebvwaWrmBVJnN0t+SY5/L1lbbKstv+++fffDl3FhUsi3GGznqyapcKqxCg6nVyJlALsEW1fPCgjrleW6Whrsst7ia0zo/1dk/zMdd1209tUJlQnV/F59J37zOrE/BApbSCNtUvau4KzKh6q4nUmlojD1ZtXUO56XNirwLsZCaeXRhmkn+u+uGs1hgvldoaWosQpWt1Lb2Xoi+vCseL+ZVnmX5rCv9T1MIMIsvsNi7tLFtPVOnyf5stLmzvGq0MmqCGZMJlCVakrIqHrJZFix6Mr41+DHWpnjE6ursNh+DaBWOcQtgfIb205n5CqqslfsLl8HgNt3fPLtv1I92fCSjXEmQhAseESYpkDgUmvjM5eCxWEsmnZeRgzNyYqCul43CHUrum1Zm17a+QUnX4zZEVFlpv2FRD6rvxcuo5y30t06tWBvQRtV2Vvk23BZ+Q4lbD9gNugHlz6G7WKn/DUm7IOcfkNsH5LyUx1FENeExSwkTNCYxxCnhHsQURBhEIf8M5GDrzOrlfApUY4rbJLNq8g51q65DwXsVsyN77+uYs3fSZTrqhbwtbxcC6YHAvSAw0ioSMiaCS0ZYpEMCAY9JlDLXDTVlHugvP/R8uhzR2kJlE9Sk3rtkLhwHXzTXIz7y3JspMIsdxTxHvYS3ZO3CHTtwtw/cccqCGAIgClRIWKAkXjY5EFdTEdHQB5eLLz/5/JXHHa46hLq521Dm1vw/8rTzV59333O5wduKnF1oCw607QNtIvaZBJcSEJFon3aCxFIERAJLI5Gmkfcp98xo+xkBq+8gqHHJ7axhA2bJUP5Q3DZDdiNuQP3Lt10vYFPQLrSFB9r2gbYwZcwNhEfcVErCcIAIMEoJp4EnUu3j+faRtN38ByDB1JS6FAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ac23e786c3a76210f78d99cc050131d0"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=1823e786c3a76210f78d99cc050131a7"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=1823e786c3a76210f78d99cc050131a7"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=1823e786c3a76210f78d99cc050131a7"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=1823e786c3a76210f78d99cc050131a7"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1823e786c3a76210f78d99cc050131a7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:56</sys_created_on>
+        <sys_id>6823e786c3a76210f78d99cc050131c8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:56</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1823e786c3a76210f78d99cc050131a7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:56</sys_created_on>
+        <sys_id>9823e786c3a76210f78d99cc050131c1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:56</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_1823e786c3a76210f78d99cc050131a7"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_1823e786c3a76210f78d99cc050131a7"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>142333fdc3a32210f78d99cc050131b2</sys_id>
+        <latest_snapshot>1823e786c3a76210f78d99cc050131a7</latest_snapshot>
+        <compiler_build>glide-yokohama-12-18-2024__patch6-07-17-2025_07-27-2025_1301.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=142333fdc3a32210f78d99cc050131b2^sys_idNOT INec23e786c3a76210f78d99cc050131fd"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"ec23e786c3a76210f78d99cc050131fd","name":"plan","plan_signature":null}}</plan>
+        <plan_id>142333fdc3a32210f78d99cc050131b2</plan_id>
+        <snapshot>1573ef86c3a76210f78d99cc05013144</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:57</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ec23e786c3a76210f78d99cc050131fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:57</sys_updated_on>
+        <trigger display_value="">ac23e786c3a76210f78d99cc050131fb</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=142333fdc3a32210f78d99cc050131b2"/>
+</record_update>

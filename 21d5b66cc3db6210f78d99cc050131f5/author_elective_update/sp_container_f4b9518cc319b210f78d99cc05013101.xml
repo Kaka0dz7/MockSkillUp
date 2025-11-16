@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container">
+    <sp_container action="DELETE">
+        <background_color/>
+        <background_image/>
+        <background_style>default</background_style>
+        <bootstrap_alt>false</bootstrap_alt>
+        <class_name/>
+        <container_class_name/>
+        <name>Copy of User Profile (1) - Container 2</name>
+        <order>2</order>
+        <semantic_tag/>
+        <sp_page display_value="user_profile_colab">928e8eabc3053210f78d99cc050131bf</sp_page>
+        <subheader>false</subheader>
+        <sys_class_name>sp_container</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-14 02:51:32</sys_created_on>
+        <sys_id>f4b9518cc319b210f78d99cc05013101</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Copy of User Profile (1) - Container 2</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_container_f4b9518cc319b210f78d99cc05013101</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-14 02:55:17</sys_updated_on>
+        <title/>
+        <width>container</width>
+    </sp_container>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_container_f4b9518cc319b210f78d99cc05013101</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container"><sp_container action="INSERT_OR_UPDATE"><background_color/><background_image/><background_style>default</background_style><bootstrap_alt>false</bootstrap_alt><class_name/><container_class_name/><name>Copy of User Profile (1) - Container 2</name><order>2</order><semantic_tag/><sp_page display_value="user_profile_colab">928e8eabc3053210f78d99cc050131bf</sp_page><subheader>false</subheader><sys_class_name>sp_container</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-14 02:51:32</sys_created_on><sys_id>f4b9518cc319b210f78d99cc05013101</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Copy of User Profile (1) - Container 2</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sp_container_f4b9518cc319b210f78d99cc05013101</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-14 02:55:17</sys_updated_on><title/><width>container</width></sp_container></record_update>]]></payload>
+        <payload_hash>-1129579791</payload_hash>
+        <record_name>Copy of User Profile (1) - Container 2</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-14 02:55:17</sys_created_on>
+        <sys_id>b78ad1ccc319b210f78d99cc0501313b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a8049e3400000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-14 02:55:17</sys_updated_on>
+        <type>Container</type>
+        <update_guid>7f8ad1ccfa19b210c8e2f5bd1fb2f33a</update_guid>
+        <update_guid_history>7f8ad1ccfa19b210c8e2f5bd1fb2f33a:-1129579791,1b8a91cc5719b210e5a7da647f3a42f3:1984369264,30b9518ca519b2109b2ef677e3604103:-1129579791</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Copy of User Profile (1) - Container 2">949ad1ccc319b210f78d99cc05013199</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-14 02:55:19</sys_created_on>
+        <sys_db_object display_value="" name="sp_container">sp_container</sys_db_object>
+        <sys_id>b923e2a8ef7c44f8a2249c923c9d6110</sys_id>
+        <sys_metadata>f4b9518cc319b210f78d99cc05013101</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Copy of User Profile (1) - Container 2</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_container_f4b9518cc319b210f78d99cc05013101</sys_update_name>
+        <sys_update_version display_value="sp_container_f4b9518cc319b210f78d99cc05013101">b78ad1ccc319b210f78d99cc0501313b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-14 02:55:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

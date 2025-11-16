@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation action="DELETE" element="compania" label="Compania" language="pt" table="x_1825945_mock_ski_contact">
+        <sys_documentation action="DELETE">
+            <element>compania</element>
+            <help/>
+            <hint/>
+            <label>Compania</label>
+            <language>pt</language>
+            <name>x_1825945_mock_ski_contact</name>
+            <plural>Compania</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-02 14:50:29</sys_created_on>
+            <sys_id>45e12e92c394f210f78d99cc0501311d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Compania</sys_name>
+            <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+            <sys_update_name>sys_documentation_x_1825945_mock_ski_contact_compania_pt</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-02 14:50:29</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sys_documentation_x_1825945_mock_ski_contact_compania_pt</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="compania" label="Compania" language="pt" table="x_1825945_mock_ski_contact"><sys_documentation action="INSERT_OR_UPDATE"><element>compania</element><help/><hint/><label>Compania</label><language>pt</language><name>x_1825945_mock_ski_contact</name><plural>Compania</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-02 14:50:29</sys_created_on><sys_id>45e12e92c394f210f78d99cc0501311d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Compania</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sys_documentation_x_1825945_mock_ski_contact_compania_pt</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-02 14:50:29</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+        <payload_hash>2099153938</payload_hash>
+        <record_name>Contact.compania</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-02 14:50:29</sys_created_on>
+        <sys_id>8de12e92c394f210f78d99cc05013121</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199a56737e30000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-02 14:50:29</sys_updated_on>
+        <type>Field Label</type>
+        <update_guid>c5e12e927e94f210b009d139b4116e20</update_guid>
+        <update_guid_history>c5e12e927e94f210b009d139b4116e20:2099153938</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-02 14:54:25</sys_created_on>
+        <sys_db_object display_value="" name="sys_documentation">sys_documentation</sys_db_object>
+        <sys_id>d93583106726489aac48d477fcb000c4</sys_id>
+        <sys_metadata>45e12e92c394f210f78d99cc0501311d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Compania</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent display_value="">82b1e2dec354f210f78d99cc05013101</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sys_documentation_x_1825945_mock_ski_contact_compania_pt</sys_update_name>
+        <sys_update_version display_value="sys_documentation_x_1825945_mock_ski_contact_compania_pt">8de12e92c394f210f78d99cc05013121</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-02 14:54:25</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

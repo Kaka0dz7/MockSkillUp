@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[function($scope, spUtil, $interval, spModal) {
+  // dados apontados pelo server
+	var c = this;
+	$scope.records = [];
+	$scope.inputTitle = "";
+  $scope.inputDesc  = "";
+	$scope.inputUrg = "";
+	
+	
+  
+	console.log($scope)
+	
+	$interval(function() {
+		spUtil.update($scope);
+	}, 10000);
+
+	
+	$scope.$watch('data.records', function(newRecords, oldRecords) {
+		if(newRecords) {
+			$scope.records = newRecords;
+		}
+	});
+	
+  $scope.openRecord = function(sysId) {
+    var table = $scope.options.tableName || 'x_1825945_mock_ski_notice';
+    spUtil.openRecord(table, sysId);
+  };
+
+  $scope.urgClass = function(rec) {
+    if (!rec || !rec.urgencyValue) return '';
+    return 'urg-' + rec.urgencyValue.toLowerCase();  
+  };
+	 $scope.updateRecord = function () {
+		$scope.data.newUrg = $scope.inputUrg;
+    // $scope.data.newUrg   = $scope.inputUrg; // opcional
+
+    $scope.server.update();
+  };
+	
+	var myText = "";
+	$scope.sendToServer = function() {
+		$scope.data.myText = myText;
+		$scope.server.update()
+	}
+	
+	c.deleteAnnouncement = function(sys_id) {
+        if (confirm("Tem certeza que deseja excluir este aviso?")) {
+            c.server.get({
+                action: 'delete',
+                sys_id: sys_id
+            }).then(function(response) {
+                spUtil.addInfoMessage(response.data.message);
+                c.server.update(); // Recarrega o widget
+            });
+        }
+    };
+	
+	 $scope.editAnnouncement = function(rec) {
+    $scope.editing = angular.copy(rec);
+  };
+
+  $scope.cancelEdit = function() {
+    $scope.editing = null;
+  };
+
+  // Salvar edição (envia pro server action:update)
+  $scope.saveEdit = function() {
+    $scope.server.get({
+      action: 'update',
+      sys_id: $scope.editing.sys_id,
+      title: $scope.editing.title,
+      description: $scope.editing.description,
+      urgency: $scope.editing.urgencyValue   // cuidado: aqui vai o value interno
+    }).then(function(response) {
+      spUtil.addInfoMessage(response.data.message);
+      $scope.editing = null;
+      $scope.server.update(); // recarrega a lista de avisos
+    });
+  };
+	
+}
+]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.avisos-widget {
+  font-family: Arial, sans-serif;
+  padding: 8px;
+  line-height: 1px;
+}
+
+/* card */
+.aviso-card {
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  margin-bottom: 2px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+}
+
+/* header: título + urgência */
+.aviso-header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 10px 12px;
+  background: #f8f8f8;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+/* título clicável */
+.aviso-title {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* badge de urgência */
+.aviso-urgencia {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  text-transform: capitalize;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* corpo do aviso */
+.aviso-body {
+  padding: 12px;
+  background: #fff;
+}
+
+.aviso-desc {
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+
+/* mensagens de vazio */
+.no-records {
+  color: #666;
+  padding: 8px;
+}
+
+/* cores por urgência (classe criada no client) */
+.urg-alta { background: #ffd8d8; color: #7a0000; border-color: #ff9b9b; }
+.urg-media { background: #fff4cc; color: #7a5a00; border-color: #ffe58a; }
+.urg-baixa { background: #e6f7ff; color: #004a7a; border-color: #bfe9ff; }
+
+/* ajustar responsividade se quiser */
+@media (max-width: 600px) {
+  .aviso-header { padding: 8px; }
+  .aviso-body { padding: 10px; }
+}
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>true</has_preview>
+        <id>aviso</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>Copy of Aviso</name>
+        <option_schema/>
+        <public>false</public>
+        <roles>x_1825945_mock_ski.role_gerente,x_1825945_mock_ski.role_monitor,x_1825945_mock_ski.roles_estagiario</roles>
+        <script><![CDATA[(function() {
+ 
+  var gr = new GlideRecord('x_1825945_mock_ski_notice');
+	gr.orderByDesc('sys_created_on');
+  gr.query();
+
+  data.records = [];
+  while (gr.next()) {
+    data.records.push({
+      sys_id: gr.getValue('sys_id'),
+      title: gr.getValue('notice') || gr.getDisplayValue('notice'),
+      description: gr.getValue('description'),
+      urgencyValue: gr.getValue('urgent'),          
+      urgencyLabel: gr.getDisplayValue('urgent')   
+    });
+  }
+	
+	var form = new GlideRecord('x_1825945_mock_ski_notice');
+	form.query();
+	if (form.next()) {
+		data.form = {
+			titulo: form.getValue('notice'),
+      descrição: form.getValue('description'),
+      nível: form.getValue('urgent'),          
+		}
+	}
+	data.name = "";
+	console.log(input)
+	
+	var grCrud = new GlideRecord('x_1825945_mock_ski_notice');
+
+  if (input && input.action) {
+
+    switch (input.action) {
+
+      case 'delete':
+        if (grCrud.get(input.sys_id)) {
+          grCrud.deleteRecord();
+          data.message = "Aviso excluído";
+        }
+        break;
+
+      case 'update':
+        if (grCrud.get(input.sys_id)) {
+
+            grCrud.setValue('notice', input.title);
+            grCrud.setValue('description', input.description);
+            grCrud.setValue('urgent', input.urgent); 
+					  grCrud.update();
+
+          data.message = "Aviso atualizado com sucesso!";
+        }
+        break;
+    }
+  }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 17:23:27</sys_created_on>
+        <sys_id>5e2bcfb6c3243210f78d99cc050131a7</sys_id>
+        <sys_mod_count>244</sys_mod_count>
+        <sys_name>Copy of Aviso</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_widget_5e2bcfb6c3243210f78d99cc050131a7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-15 23:53:18</sys_updated_on>
+        <template><![CDATA[<div class="avisos-widget">
+  <div class="aviso-card" ng-repeat="rec in records track by rec.sys_id">
+    <div class="aviso-header">
+      <div class="aviso-title" ng-click="openRecord(rec.sys_id)">Title: {{rec.title}}</div>
+      <div class="aviso-urgencia" ng-class="urgClass(rec)">Nível: {{rec.urgencyLabel || rec.urgencyValue}}</div>
+    </div>
+    <div class="aviso-body">
+      <div class="aviso-desc">Description: {{rec.description}}</div>
+       
+      <button class="btn btn-sm btn-danger" ng-click="c.deleteAnnouncement(rec.sys_id)">
+       <i class="fa fa-trash"></i>
+        </button>  
+     <button class="btn btn-sm btn-primary" ng-click="editAnnouncement(rec)">
+       <div class="edit-modal-backdrop" ng-if="editing">
+  <div class="edit-modal">
+    <h4>Editar aviso</h4>
+
+    <div class="form-group">
+      <label>Título</label>
+      <input type="text" class="form-control" ng-model="editing.title">
+    </div>
+
+    <div class="form-group">
+      <label>Descrição</label>
+      <textarea class="form-control" ng-model="editing.description"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>Urgência</label>
+      <!-- pode ser um select com os values reais do campo 'urgent' -->
+      <select class="form-control" ng-model="updateRecord()">
+        <option value="alta">Alta</option>
+        <option value="media">Média</option>
+        <option value="baixa">Baixa</option>
+      </select>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn btn-primary" ng-click="sendToServer()">Salvar</button>
+      <button class="btn btn-default" ng-click="cancelEdit()">Cancelar</button>
+    </div>
+  </div>
+</div>
+    <i class="fa fa-pencil"></i>
+</button>     
+    </div>
+  </div>
+  <div ng-if="!records || records.length==0" class="no-records">Nenhum aviso encontrado.</div>
+</div>
+
+
+]]></template>
+    </sp_widget>
+</record_update>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f659cc38c393a210f78d99cc050131cf" extends="task" label="Project" max_length="40" name="x_1825945_mock_ski_project" type="collection">
+        <element label="Reason for cancellation" max_length="40" name="reason_for_cancellation" type="string"/>
+        <element display="true" label="Project name" mandatory="true" max_length="40" name="project_name" type="string"/>
+        <element label="Real Budget" max_length="20" name="real_budget" type="currency"/>
+        <element label="Start date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Manager" max_length="32" name="manager" reference="x_1825945_mock_ski_team" type="reference"/>
+        <element label="Budget Difference" max_length="20" name="budget_difference" type="currency"/>
+        <element label="End date" max_length="40" name="end_date" type="glide_date"/>
+        <element label="Estimated Budget" max_length="20" name="estimated_budget" type="currency"/>
+        <element label="Gerente" max_length="32" name="gerente" reference="x_1825945_mock_ski_team" type="reference"/>
+        <element choice="1" label="Status" mandatory="true" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Em andamento" value="em andamento"/>
+                <element inactive_on_update="false" label="Cancelado" value="cancelado"/>
+                <element inactive_on_update="false" label="Aberto" value="aberto"/>
+                <element inactive_on_update="false" label="Concluído" value="concluido"/>
+            </choice>
+        </element>
+    </element>
+</database>

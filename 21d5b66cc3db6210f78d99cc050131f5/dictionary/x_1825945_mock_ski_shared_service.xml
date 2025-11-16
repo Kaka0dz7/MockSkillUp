@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b1e2ddc1c31fe210f78d99cc05013162" extends="task" label="Shared service" max_length="40" name="x_1825945_mock_ski_shared_service" type="collection">
+        <element label="Catalog Item" max_length="32" name="catalog_item" reference="sc_cat_item" type="reference"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Em andamento" value="em andamento"/>
+                <element inactive_on_update="false" label="Concluído" value="concluido"/>
+                <element inactive_on_update="false" label="Aberto" value="aberto"/>
+                <element inactive_on_update="false" label="Cancelado" value="cancelado"/>
+            </choice>
+        </element>
+        <element label="End date" max_length="40" name="end_date" type="glide_date"/>
+        <element label="Start date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Requester" max_length="40" name="requester" reference="sys_user" type="reference"/>
+    </element>
+</database>

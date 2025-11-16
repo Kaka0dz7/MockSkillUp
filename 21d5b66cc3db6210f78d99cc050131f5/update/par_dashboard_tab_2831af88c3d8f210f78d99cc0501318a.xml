@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab">
+    <par_dashboard_tab action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <background_color/>
+        <dashboard display_value="Análise do projeto">ba6b31ffc3cc7210f78d99cc0501311f</dashboard>
+        <name>Estagiários por Projeto</name>
+        <order>1</order>
+        <sys_class_name>par_dashboard_tab</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 19:40:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2831af88c3d8f210f78d99cc0501318a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Estagiários por Projeto</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>par_dashboard_tab_2831af88c3d8f210f78d99cc0501318a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 19:40:43</sys_updated_on>
+    </par_dashboard_tab>
+</record_update>

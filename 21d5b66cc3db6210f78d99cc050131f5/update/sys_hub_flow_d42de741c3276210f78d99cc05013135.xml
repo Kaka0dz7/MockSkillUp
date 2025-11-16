@@ -1,0 +1,1069 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=438651000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>bug_em_lote</internal_name>
+        <label_cache>[{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Shared service Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"sys_id","usedInstances":{"3ca03e13-0eea-44d6-ae9e-bb517df1e69d":["conditions"]}},{"name":"818d3527-19d2-471a-8c48-1ae14cd02c49.parameter","label":"2 - Get Attachments on Record➛Attachment Records","reference":"sys_attachment","reference_display":"Attachment","type":"records","base_type":"records","usedInstances":{"2cdaae7a-9b74-472b-b7da-0450f5a5e8c5":["attachment_file_name"]},"attributes":{"uiTypeLabel":"Records","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"records"}},{"name":"e05139be-5785-4012-b73f-913efaaaf3cd.Record.sys_id","label":"1 - Look Up Record➛Data Source Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sys_data_source","column_name":"sys_id","usedInstances":{"818d3527-19d2-471a-8c48-1ae14cd02c49":["file_name"]}},{"name":"e05139be-5785-4012-b73f-913efaaaf3cd.Table","label":"1 - Look Up Record➛Data Source Table","reference":"sys_data_source","reference_display":"Data Source","type":"table_name","base_type":"table_name","usedInstances":{"6b82e13d-c30b-4367-81ed-c40827e47fee":["table"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","filter_table_source":"v_cluster_transaction"}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Shared service Table","reference":"x_1825945_mock_ski_shared_service","reference_display":"Shared service","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"e05139be-5785-4012-b73f-913efaaaf3cd.Record","label":"1 - Look Up Record➛Data Source Record","reference":"sys_data_source","reference_display":"Data Source","type":"reference","base_type":"reference","usedInstances":{"2cdaae7a-9b74-472b-b7da-0450f5a5e8c5":["record"],"9daaf7d3-95b0-4d8e-b2d6-7e736c706c5e":["attachment_record","target_record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Shared service Record","reference":"x_1825945_mock_ski_shared_service","reference_display":"Shared service","type":"reference","base_type":"reference","usedInstances":{"2d94f236-650f-43c4-ba0c-9b42418aa3d2":["record"],"2cdaae7a-9b74-472b-b7da-0450f5a5e8c5":["record"],"dc17fc4b-274e-47e4-9312-59fccf597f7d":["requested_item"],"347f8b36-3205-4a2b-b3df-49189d19dbf1":["source_attachment_record"],"9daaf7d3-95b0-4d8e-b2d6-7e736c706c5e":["attachment_record"]},"attributes":{}}]</label_cache>
+        <master_snapshot>09767976c36b2610f78d99cc05013125</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Bug em Lote</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>ac23e786c3a76210f78d99cc050131fb</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-22 16:19:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d42de741c3276210f78d99cc05013135</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Bug em Lote</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sys_hub_flow_d42de741c3276210f78d99cc05013135</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 18:34:52</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=d42de741c3276210f78d99cc05013135"/>
+    <sys_variable_value action="delete_multiple" query="document_key=d42de741c3276210f78d99cc05013135"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1825945_mock_ski_shared_service">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 18:09:57</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ac23e786c3a76210f78d99cc050131fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 18:09:57</sys_updated_on>
+        <table>x_1825945_mock_ski_shared_service</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>d42de741c3276210f78d99cc05013135</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:35</sys_created_on>
+        <sys_id>e9767976c36b2610f78d99cc0501319f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 18:34:52</sys_updated_on>
+        <trigger display_value="">ac23e786c3a76210f78d99cc050131fb</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=d42de741c3276210f78d99cc05013135^sys_idNOT INe9767976c36b2610f78d99cc0501319f"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=d42de741c3276210f78d99cc05013135"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=d42de741c3276210f78d99cc05013135^sys_idNOT IN1c2de741c3276210f78d99cc05013137"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>d42de741c3276210f78d99cc05013135</id>
+        <name>Bug em Lote</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-22 16:19:42</sys_created_on>
+        <sys_id>1c2de741c3276210f78d99cc05013137</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-22 16:19:42</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=1c2de741c3276210f78d99cc05013137"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=d42de741c3276210f78d99cc05013135^sys_idNOT IN04b7a059c32b6210f78d99cc05013135,7ba7a059c32b6210f78d99cc0501312e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</model>
+        <model_id>d42de741c3276210f78d99cc05013135</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d42de741c3276210f78d99cc05013135</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-22 20:35:33</sys_created_on>
+        <sys_id>04b7a059c32b6210f78d99cc05013135</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-22 20:35:33</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=04b7a059c32b6210f78d99cc05013135"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</model>
+        <model_id>d42de741c3276210f78d99cc05013135</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d42de741c3276210f78d99cc05013135</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-22 20:35:32</sys_created_on>
+        <sys_id>7ba7a059c32b6210f78d99cc0501312e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-22 20:35:32</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7ba7a059c32b6210f78d99cc0501312e"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=d42de741c3276210f78d99cc05013135"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d42de741c3276210f78d99cc05013135"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=d42de741c3276210f78d99cc05013135^sys_idNOT INc8b72c59c32b6210f78d99cc050131b3"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-22 20:35:33</sys_created_on>
+        <sys_id>c8b72c59c32b6210f78d99cc050131b3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-26 17:16:33</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeACutixnbdtkkUDbDeo7W0fglSgRNIWQpOuSClxF/n3DnWxZV0cO1a2zosBcSjO4dGZM6Tvv5sM+YSZl+YM+YyYPTPkikQcsdl6RWBY6WGPo6WOLRHHSIlobV6qKCY9k0ZiOSPLFUMKJlPEJAyKCJPIvLR7ZoJYTKZreYthJXg/XSZf08zD8Pzs2SNnMO4PvKUIHj35GHpygSKCPUmiJAz0XBxKyLL+M39lmsaNbTxYhAxHhJuX9w89c4UiSKU0jO+VUKixBDRAY4dYgWu7jmNZzqhv+xeubzvYRcSyYMEqLxXsqoGe7cbJsyIcE7zhpMZcRBC+42y9mbEA4jOWluhZhv/C6iNLz6MEsAcki20evZyQbDhYCKDhbqVCwbORDGcWFCxe8q8Zfk0loShmqqASRmIJ65GVhqxB5IjodCGeJkXCzyFPd5cHmQgQ2zwhpaLQjxWRmnAaMqDey7iRIo5S9JObq7vJtffXp9nVbzcTb3IznU1ur2Y31+ZLui/vn1ivmCHMsXjZdl423/9zSJj+gDxe+oCmZ8ogClfqU6DCpFDgS2+r6ivBcZiyUlN2UITkrrKL3e+TtmW1ijsoZSwE/vfNH3UJZ4PH6fbiAiFMUItufVrSbXnnDdBUAwnl3e1TcD5yiIT7lvU/iTg3qLdqeCkwYdfb5UwIzueg6pCvYqXZekJcSU8JD2HslXjUUwHTa6LO9vbyqoKjmMML3uZ71HWc0rbh70soAe49VGHBTbokxOmXfMlJzA0BHw5+jCCOgBplFL5Gb5donjNKp4SRQJVEQL/J8tPvoZQhn5dQb5KmHNRybtKBmIxiS1lueWLyhy6LuE56UiGzUsxHV7JtU+oT6lhDXce25frUtobWAFHsWlbglCq5DqYVpapI4l0q+rh6lqkY2QHSq1Kcg7fK1XCQjJJdDRYkaInktnHVDTS7I2iOhlaxP/co/9vIMhu+3lXnvq113PsRThC8gQ+1wQMdkDLxBNb7BvfzUfA4j0TMcdWO9JpGyI3tDOOnnL+fO3RCKiKyH8DujHPywC3thXARX3fgfi61/THpEwtMzwW/8wfjsR8gh9LhxZA4dsX9tjAasX0I13tFbUmTXNscsFE4SZPejvC+EwDWfPBogKc7YC7MRv/LYh/D6Z4WhHsANfKY9rKa4c1ZiEkR67baa6mTbX2fWvF0NA4G9nAYDOHWAhVP+8RHdt8ZoPHwwh0NKhVfg7IPpmpg5ofcZeRapkBa3OBbFjqvy/l7ylYSpXQ7Or5LczjHpu+gLEmpU+rPYqSmIiLjq+C/3G7nGVMCDTC90HbVrg9BoT+s8b4wfKEWtfMCpP4VxndS63NmCytnd6WqiCTZ3evJVyrSHw3G1G22GDpuspgtmHaYZ3+8OLBCktZaazpnHCr4pLFuWg8Gb5BwRSblE8OeI01XpNidk+K8HynuyceoohZb75FvAfuBWlh6rjilj+mcxBO0bN7XwoCAAUmMkBr5P4kEG/7aUAsClDI4L0NCQ2c/1bXLXaQOZaPgHwskO4HXuhkMG/kB6vwaVUUK3d6ACR6iwcBtOQ+PqzfgJkCv4D37tnV0VSRNRba3dx23bnXNxu5VkuyuIg7sS53uurk5nbbrxvb02q5Pbzz77u8NKM60pTz8B1JOMCpSHwAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=d42de741c3276210f78d99cc05013135^sys_idNOT IN8366f576c36b2610f78d99cc05013174,8366f576c36b2610f78d99cc05013177,8b66f576c36b2610f78d99cc05013174,8b66f576c36b2610f78d99cc05013176,8b66f576c36b2610f78d99cc05013177,8f66f576c36b2610f78d99cc05013172,c8b72c59c32b6210f78d99cc050131b5,cb66f576c36b2610f78d99cc05013175"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Delete Attachment">bdc2a0170f973300dfd3694e68767e47</action_type>
+        <action_type_parent display_value="Delete Attachment">6672502a9353130079b5925cf67ffbc6</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>bdc2a0170f973300dfd3694e68767e47</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:26</sys_created_on>
+        <sys_id>8366f576c36b2610f78d99cc05013174</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 18:36:14</sys_updated_on>
+        <ui_id>2cdaae7a-9b74-472b-b7da-0450f5a5e8c5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+WWbW+bMBDHv0rE6ySDAAHyZqoaRaq0tVJT9U1VocM2iSXzMDBtsyjffQcYyFPTdOq0TlNe+c5n3/3vfjEPa41TbaI5lIxANxw99BzT1HUaUnPsWWzsOmOHWa7W12KIGO7MGEkyiusnEEVpWK+ZbhumF7CB7bj2wNKN0SBwzHDgGSYLASA0CR3eVnGbDUZSnqcCVvfqALSQJRc0Y7E2eXjsaylkeJdkmTZZ77nOTVZAwARunSdFRljvtkl6vwi5Sss1TUgRsVj6vDF+UwdMlad3NUUPBpVZGX2NvUgWU4bphCBy1tciiCnIJFtpE5kVaMgY0JtYrNodSx7LutwIXnL+Ey82R+W+kGF9pMyDx4RTvE3bMvtKLnRfde5wChLmeBORRdaqmHDC8lopitIXQl5u2+oNN6nkSVyHSAhEE52IIoqva4G09oCmSyy0TDKmlg74C2xH14njhF4Qmq4DITO7iOlBe4scq2BpKVgpQa1POF8mz7dNlTMeV9IqrURCQLSrcM4gI8sZZ6Lsf1xEAe7tayBlxoNClvWttYLfHetmbT7eTyZYtTGCNOXxwk+z5IlXeaAc0XAhcDEMRfKM6ed8EQ+BlNoNsdMwnKF9WpnvIeOlkN/xGAze9LV8lV8KyPNOTuyn/6Moi6rFVWr4VSfqNpRxJOOpvMBbnpgqf9NvGPVOjb2td+NdH9chitn4Zcp+XuFwiGA5TL1543wnjW+n1dB4p/LaS1NBWC39yrfLYBXWu64dCsHRRyHo6rsIvoLe30DukJyWh7PReQWRHa13CdlRm+d+PZIq6erUTwTOW8wE9snhtLthRKGALKuiQt5p071yruFS0x45A8Ojo4HlGDBwieUODGCGRag+IpY3bGE59tD91hnvg/GMehsYL9qCezPedfy0HArVHIcqXuxhOm+MClHzNKLKch6j+n9JaSvzLqGt0P8MhcbJqYRu7CiWJJkPQvhb8OmHLDV/RO/E4+1EGjymVSa9CyF6HSn519dSVWAESSIYxPsPGL5GX2YqY0WH9WF0WJ+XjaZLx78MG++fwqdrxt4Lt92Oz87Q4y98Iov2ow0AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8366f576c36b2610f78d99cc05013174"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:26</sys_created_on>
+        <sys_id>8366f576c36b2610f78d99cc05013177</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 18:36:14</sys_updated_on>
+        <ui_id>9e2c08dd-0460-4cd9-a305-6f2d1004fb09</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBT8K8hnipyEz9yqIqRK3VYqKy7dKnLsF7DkOFnboWUR/33txAEEVZdKvaDl5vfeODOTN+RlizhDMeoDw8EkGNIoiKIQ43DcD9JhlAYhiwhAgLpIkhzspAJaKGbPayIqVxiOogmkmNEIomEY4Gw0ZpMJpXiAgygIHZRxXQqyWXiErdAVF0yBRPHLaxeVRNnLDSgUb09al7ITJAVhR59beqd0zaZ0Z1bQKgdpEt4WHzxy6jud+6ntWJCjE+AugncDkoElkhGhoYtyIhkxhdqg2KjKFhQQ9iTFZj+x4tI0QnPyrvkf++Q+dnMZWGXUm7A/Jt6gppxNiSFzezM1ldr7VXAKuvGEQUYqYe6Oa83AU2l4IRuIIalo0YWocvnYOIL2Fxy9j0pbElA6nY55Iyubr4q355bkjMvaEi9RFJSI/YkYo3haGUdni0BA7XFOypLLZVKqYs1rsKWS95bCHnqZKN7sMzVfyh6hjnfPukp6M1uf1uUFUdyJ+GGvseBdF+mNvhNE64MU62Hyu3JMGmFeQlK7UFuQ1JvgwFTx0tzaR63BE991/f6ng882jE4OC3V05yEDmq6AVQJYwvOyUCbRYM73ft5Oddwb7tzXo18OwwVU2zD8rFfgY+o+D2e1h2Ns57Fp+DQMvi0N42tKg5dx9XH4Vwhw+Onf7NEm1XuvjwKgKploQ5T5VWEcsRCHgxs8vglHnWAQRzjG+DwOF2G+lo0LFLTZmHEQTH8gqQ0G5JasgaSReBIO3+wsfHP/ufi2hARDXP+uKCf/y1ejLVrSu93rXwk/2Y1DCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8366f576c36b2610f78d99cc05013177"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:26</sys_created_on>
+        <sys_id>8b66f576c36b2610f78d99cc05013174</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 18:36:14</sys_updated_on>
+        <ui_id>3ca03e13-0eea-44d6-ae9e-bb517df1e69d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY32/iOBD+V6I8Uy7hV6Bvp1ZIK+1tpW1vX/ZWlmM7xaqxs7ZDSxH/+43jBBCkQHRUanWPHo/tb2a+b+zk5yrkNLwO6SSaZJPJcJxEUb8fRaNRn+A4TfsjkkYpHoSdUOI5A0+LU8FguMCicOMXFI97w8lgiOaKPCHzxJGZYc0oMkwvOHG+lJtc4OWPasl9OR9s58mMC6qZDK9//uqEOdZwlGU6vF7tTZ2LVeCUCXB9qMDuYbfLfDNE5Zy3fd1dFnzzE0pTByXqhOzFMkkZYMiwMKwTzrGk2Cq93Fg0w/ROiq1hxqWFHUPn/GL4K5w7jpxfxiAqwvzcZoiqVHlzdostvre6ILbQlSuZKUia8fmgLMOFsDe7Nu9wl1uupF/iw/arlSjm8ptPR7jZoK4MWAoDIFjuAnXIqzCy+5l6/l6jnHJZ5qSaFIpgsRlhazVPC+vwrEIm2Bw2QnOc51w+olyrBS8XA5Z591HAoJsJ9QyHGv4ou5g44F3IK+5OwX5bmn9gzV0Uf8E2sBgAcQEMQb6ERhW6TOUCEVGYckJjafxe4boTmqW5EdiYbeSQcvS7cLh9HqqIkU+aW0I0z+2fsMWCVcGtO7VchkcpONlSjihJuUNhdjSzWt0AUSxoJO6SQkNObRcQIk7X60O5nPBuKZ7TyGvx3OxCbwqnktGB7WvTBpWM4ovJaBBFn0lIcPjH01F7ZfgUnJBHTI+SjG75ZJS2yOdyRx+HGmjN8zMg1Dy/c8wM0uVbqCqaZ5wJ2nRbTN3E3m3R+3/eFh+S5ACIIl89LgWX5dUPQN+L/cOj1EvjPZ6V9Npyv7RhQw41gAOrgtfWSjgDTq2Eezg7ePB4GiDW/b6kzH6vr42VAPoXE0C/dxkBrDZhbhLZkPP6teeqWfu/On+87w8U3FkQr5sE1urMuO2ZvfWhgPutFLxLNj9z+wbnLvwsfEORnfdsATNYWp2HvH7RM6ePzG5Pr72oss9YPDXNV4xDdaHK8N7hiRkf/cpJd56YPENzqBzP4SWsGQFyGAQfWChThaSoegNvieQqmXFtbOV82Gi+M9CPDBQIM7AzFpTewca75UV8Oo46lV+yoA6kOs0EEEhQBhJsAmkXdpumNbjg4/TSTWuKuSirAZ83+U45mdZKv9G4ThTyCCPO7GpngoovCuq/t70mCTS2vxNYP8W38uVbE2E4HfTwKOnHcRTFEU2icZLE41GajXAyyLYaRchIAt0Uds6AKrA9qqlR1zk67D++pbZtNGegqil4q+Q/RRT1Ehs4WFDfoIZ1GnjVUFKlBMNyr6M8wD3xx7TCX/F1+OG6yqf4c1Twh/1Me1Njrt/r3VDwvyX/XbAvjmJjFvXGMSVX4yROrgYZHV1NKB5e4Uk6TPqUkUF2yafAr38BMOdlZJ4VAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8b66f576c36b2610f78d99cc05013174"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:26</sys_created_on>
+        <sys_id>8b66f576c36b2610f78d99cc05013176</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 18:36:14</sys_updated_on>
+        <ui_id>216c9d63-84ea-46ed-bbb0-db1c10ff4461</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBT8K8jnCDkEKHCripAqdVuprLh0q8ixX8CS42Rth5ZF/e9rJ06IAHWp1Ava3Py+PG8yk7zsEWdohobAcDgNxzQKo2iA8WAyDJNxlIQDFhGAEAVIkgxspQKaK2bPWyJKFxjfRFNIMKMRRONBiNObCZtOKcUjHEbhwLUyrgtBdivfYSN0wwVTINHs5TVABVF2uAGFZvuj1KXoBElA2NLnBt4xXLMr3JnltMxAmpg3wQffOfeZ3v3cZmyTgxPiAMG7AcnAAkmJ0BCgjEhGTK52aGZUaQMKCHuSYtdWbLg09aIZedf8j715iF1dCnYz6kloj7EnqA6nc2LI0k6mplQtXzmnoGtOGKSkFOauG6sLngrDc1m3GJKIpjsXZSYfa0ZQO6DzPkptQUDh9nTI67XS5SZ/e25ALrisKPEripwS0Z6IMYonpXFw9ggEVBxnpCi4XMeFyre8arZQsv5a2EM/FfmbvVPztewT6nD3Laukv7DxeRVeEcXdEj/sGNv8ESC903eCaH1YxXIY/y4dknoxv0JcsVBREFdKcM1U8cLc2qu24IF/BF7/yegzhdHpQVCdmQcPaLoBVgpgMc+KXJlYgznV/bKp6rk33LuvSr9shgugNmb4WUngPHTvh5PYQ7e391gnvBtG3+aGyTW5wa9x9Xb4lwnw4NPPbEdJle51xwCkGvirxDhiTgWn4j9T8TXdX4Cu0f2Cg2D6DNxG9JBZaAbiGv6R8H2yt/LJ9lfwbeoPx7h6rsgD/80f4fUvxu5akhMJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8b66f576c36b2610f78d99cc05013176"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:26</sys_created_on>
+        <sys_id>8b66f576c36b2610f78d99cc05013177</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 18:36:14</sys_updated_on>
+        <ui_id>0895d406-17f9-4db5-a392-364a708e849d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy27iMBT9FeR1hBwCFNhVRUiVOq1URmw6VeTYN2DJeYzt0DKo/z6244QIUIdK3aDJzvflc27OSV72iDM0Q0NgOJyGYxqFUTTAeDAZhsk4SsIBiwhAiAKUkwxMpQRaSGbOWyIqGxjfRFNIMKMRRONBiNObCZtOKcUjHEbhwLYyrkpBdivfYSJ0wwWTkKPZy2uASiLNcA0SzfZHqUvRCZKAMKXPDbxjuHpX2jMraJVBrmPeBB9859xnevdzkzFNFk6IAwTvGnIGBkhKhIIAZSRnRBdyh2ZaViYggbCnXOzaig3PdU00I++K/zE3D7GtS8Ewo34J7TH2C6rD6ZxosjSTqa5ku6+CU1D1ThikpBL6rhurC55KzYu8btEkEU13Iaosf6w3gtoBnfdRKQMCSsvTIq9ppctN8fbcgFzw3K3EUxQFJaI9Ea0lTypt4ewRCHA7zkhZ8nwdl7LYctdsoGT9tTCHfiqKN3On4uu8T6jF3TdbJf2Fic9deEUktyR+mDGm+SNAaqfuBFHqQMXsMP5dWSQ1MU8hdltwK4idEmwzlbzUt+aqLXjgH4HXfzL6TGF0ehBUZ+bBA4pugFUCWMyzspA6VqBPdb9sqnr2DffuXemXzXAB1MYMP50EzkP3fjiJPXR7e491wrth9G1umFyTGzyNq7fDv0yAB59+ZjtKcrpXHQMQN/BXhXHE3NBT9Z8r+ZryL8DXKH/BQTB1BnAje8gMNg1xTeBI+j7ZW/lk+zP4Nv2HY+yeK3LBf/NPeP0LkrPbqxUJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8b66f576c36b2610f78d99cc05013177"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Attachments on Record">082e70db0f4273003788001ea8767e02</action_type>
+        <action_type_parent display_value="Get Attachments on Record">31de959973c93300a3942ea3c4f6a774</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>082e70db0f4273003788001ea8767e02</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:26</sys_created_on>
+        <sys_id>8f66f576c36b2610f78d99cc05013172</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 18:36:14</sys_updated_on>
+        <ui_id>818d3527-19d2-471a-8c48-1ae14cd02c49</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUTW/bMAz9K4HOjqHYSe3kVjQIMGBrgWTopSgMWqITAYrtyXLbLMh/H+WPpE3XIsMu2816osjHRz4/7JmSbMZ4HGDEZcqzcRCFnIdRHHM+Qoijqwh5yDyWwxYpMlMak+bbY0+ga4ft98gno3Ca4nASxZPhmI+CYRqF2XA6CjEDgCwU0l+iKIz0q12VKHk4UAKpqlLD7v5v84iN0tJgzmYPjx4rwRA/i4bN9mdXlzarIUVNoQvqdnDbdvsbAeyudFBljcrX3flr93TVg8TVURl5DF8s5hKJQwa6Qo9tIZdgC7M7IgZB3uX6BGxUbikbc8EvlfpJ9Ygsd5EZUl8C29vjMelEbeFsDhaISi1sbbpQsSmUwKpVRJKutbY3r7E24K60qsjbJxZS3b8udL3Nb1sx2DFBP0NC6opIYOladdy7RrLVpnhe9iwXKm9U6S51IUAfT2BJu7S2js+e1er7mcwt8k5o1LiliskWypKQpDTFk2qqEOmtv9Z08DNdPBO7Sq1zH4Tr0KcRgL8gfN7A92CUa/cbpaHHB4/Rpt1oqKpT06R28qN2lFsJumaTVi/3RBhV2msq8IRdXwevM5sYf7p/8WnXqqI2NFHTLPwrw03xKuApTK5wPIIYIU2RTyeZpGQYYBC+t9Yfm+QCkr1JVg3LwbJn+QH5ziyyEHUzJiXPHDPvbgZf5ifbBJ/bhjb7QteEwVvPuN8HLRqIjav5gYOuXwf8l17KVghGbBYKtTz7e31gs7cDeuu144z/da89/gJM+TsV2gYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8f66f576c36b2610f78d99cc05013172"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-22 20:35:33</sys_created_on>
+        <sys_id>c8b72c59c32b6210f78d99cc050131b5</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 18:36:14</sys_updated_on>
+        <ui_id>e05139be-5785-4012-b73f-913efaaaf3cd</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VYTW/bOBD9K4LOjlfyl+zcFgkMFOg2QJPtpS0ISqRiYmlSJamkTpD/vkORkg1bsS2sAiTYI2eG5JuZ98aUvz+HjISXIVlEi3yxmM6TKBqPo2g2G2c4TtPxLEujFE/CQSjwmkKkwSmnsHzAvLRrvdGIYIORlqXKrIcwXXC8+eYDrsEZ3NbObMU4UVSEl99/DsICKzjVUBVePu+5zoXFcUo5hN55XHswzaZolqjyOdvn3W3BF+eQilgo0SCkvw0VhAKGHHNNB+EaC8hSqk1jURSTG8G3hhUTBk4MbfBvzZ7g3nlk43IKWWXU+Zol8nVy5tyW6daoMjOl8qHZSrKMalcPQnNccnO1a3MBN4VhUrgtLm23W/JyLb64coTNAXVbwFJqAEELm6hF7tPIb1fy8WuNcslEVRPv5DLDvFlhYxRLS2PxPIeU0zUchNa4KJi4R4WSD6zaDFjWw3sOi2HO5SNcqtm9GOLMAh9a9gyXYL+uzN+wYjaLv+AY2AyAGAeGINdCz7LL8AFlvNSVQ2Gh3Vnhy8AS8opjrbeZQ8nRr9LidnXwGSNXNLslU6wwf8IRD9Qn9zKolTE9SsHFlnKZFIRZFHpHHod66C6C0whqEVztQmiD5eVwYPvcdoCXQ9ybHCZR9JEEAZe/Pz10Z7grwQmax+QoyciWT1oqg1wt++X5GRBqnt9YZgbp5jVUnuY5o5y0Tf2ldexN/dH/c+q/S5IDIIJc95jgTFQ/4QD0rdg/PUq9NN7jWUWvnSeQtWGdHWoAB0YGT52VcAacWgm3cHdw5/C0QKznfUWZ/VlfG70Axr0JYDzqRwDPTZpNIVtqXr/abDfr+Ccbj/fjgYI7G+KXNoF1ujPueufo5VDA404K3iWb81y/wrmen3evKHLwliNgBVv9fcjpFz0yck/N9vY6ikjziPk/bX7POFQ3qkrvDZ6K8dGvlXTnqchytIbOsQJetIpmQA6NsKIol6UgyL9lt0SyncyZ0sYHHw6arxT0IwIJwgzMigZVdNBEd/whPp1HXcpPeVAn4m/TASQSVIkETSLd0u4ytCY9Pk77HlpLzHjVDfhMKXbaSZWS6pXBdaKRRxhx5lQ7E1TcK6j/PvbaJNA6/k5g/RDfvP2PpozidDLCs2Qcx1EURySJ5kkSz2dpPsPJJN9qFCEtMpimcHIOVIHjUU2Nus/R4fxxI7XroDkDVU3Bayl+lFE0SkxgYUF/gxrWaeB+oKRScorF3kS5g9+JP5Yev+fr9N1NlQ/xD1DJ7vYr7UyttX6rd0PJ/hbsV0k/WYrNaTSaxyS7mCdxcjHJyexiQfD0Ai/SaTImNJvkfT4Ffv4LfOWk0VEVAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c8b72c59c32b6210f78d99cc050131b5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Copy Attachment">30fe6cdb0f973300dfd3694e68767e5a</action_type>
+        <action_type_parent display_value="Copy Attachment">95849c2a9353130079b5925cf67ffb91</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>30fe6cdb0f973300dfd3694e68767e5a</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:26</sys_created_on>
+        <sys_id>cb66f576c36b2610f78d99cc05013175</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 18:36:14</sys_updated_on>
+        <ui_id>9daaf7d3-95b0-4d8e-b2d6-7e736c706c5e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/81V227iMBD9FeTngEIDBHhDRZVW2m2lUvWlqqKJPQZLJsk6TlsW8e87TgIEKL1IXW2Vp8zFPnPOnORhzZRgYya5xAEXsS9HYRD4vpAiGIx6OBiGgxD7wDyWwBKpEqwFvlhiYiODPDWCUk+gC5dbry8NgkURdTu8MIaKNhvKC5VnGlb3dRlF+EJpQXk2fnj0WAaGDrdo2Hh9lPooOg0xaiqdpYXh2JrsULZutyjfGMCuMpcyKJFu5liHftaH3jbi1OBwdj2GLxYTgQRQgs7RY0tIBNjUrNjYmoICRIa4SfRqV7FQia0IWMJLrv7QpcGF17h3zPJVHu0hskYyqmmkokmzQE7Bwoxu5LYwO35TxTGvOBQoodD2shmrCm4yq9KkarEQ6213qotlcl3xxXYHNPQrcoKDmZvfTVSPJ2eL9HlH1pVKSqrqpE456EYpguGLK4W6VFhpjEqBPCeQUXFhHdQ1K9TdqThV8DV5UGMp7RKyTCXzKDPpkyph0FTLzlzTS0fq9Jng52qedIA7CjokHHSuKD4tw/dglOPjFx1DzRvP6XKpIc/3rBCg6HfhZqo4qtmIKkJdCzcqsxO64AnrwTdebTja5TdWeuDv99WCmeOrZkO/3w1GMbb74bDf7vndi3YcBrI96gYkGIAMuOhU6/8lNvwA5q0N70rQJ947nqX2nUh5UaqmxJHzpnWm9WO6997Fv/LeGbf9D4+h7AV8IHo+0BP3Q9/nYShHsQyGIUgM9h3TE1WPzFnx8QlvnjHgoUqHFjzU6buYsKL7HSfK3ptbHTa31x23d6D7VDvIUV7+dE4d5pamNdsmP/nPex/W3mwVriOYtbnK1+23temtsq11XSVqawVfZa2h/22t9RW/rzMWOeD60CEHbKs8qlayBl2e+o2Mc84zj38BGZ2QfDAKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cb66f576c36b2610f78d99cc05013175"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=d42de741c3276210f78d99cc05013135"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=d42de741c3276210f78d99cc05013135"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=d42de741c3276210f78d99cc05013135"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=d42de741c3276210f78d99cc05013135"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d42de741c3276210f78d99cc05013135</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-22 20:35:33</sys_created_on>
+        <sys_id>44b7a059c32b6210f78d99cc05013137</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-22 20:35:33</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d42de741c3276210f78d99cc05013135</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-22 20:35:33</sys_created_on>
+        <sys_id>80b7a059c32b6210f78d99cc05013134</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-22 20:35:33</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_d42de741c3276210f78d99cc05013135"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_d42de741c3276210f78d99cc05013135"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>bug_em_lote</internal_name>
+        <label_cache>[{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Shared service Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1825945_mock_ski_shared_service","column_name":"sys_id","usedInstances":{"3ca03e13-0eea-44d6-ae9e-bb517df1e69d":["conditions"]}},{"name":"818d3527-19d2-471a-8c48-1ae14cd02c49.parameter","label":"2 - Get Attachments on Record➛Attachment Records","reference":"sys_attachment","reference_display":"Attachment","type":"records","base_type":"records","usedInstances":{"2cdaae7a-9b74-472b-b7da-0450f5a5e8c5":["attachment_file_name"]},"attributes":{"uiTypeLabel":"Records","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"records"}},{"name":"e05139be-5785-4012-b73f-913efaaaf3cd.Record.sys_id","label":"1 - Look Up Record➛Data Source Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sys_data_source","column_name":"sys_id","usedInstances":{"818d3527-19d2-471a-8c48-1ae14cd02c49":["file_name"]}},{"name":"e05139be-5785-4012-b73f-913efaaaf3cd.Table","label":"1 - Look Up Record➛Data Source Table","reference":"sys_data_source","reference_display":"Data Source","type":"table_name","base_type":"table_name","usedInstances":{"6b82e13d-c30b-4367-81ed-c40827e47fee":["table"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","filter_table_source":"v_cluster_transaction"}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Shared service Table","reference":"x_1825945_mock_ski_shared_service","reference_display":"Shared service","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"e05139be-5785-4012-b73f-913efaaaf3cd.Record","label":"1 - Look Up Record➛Data Source Record","reference":"sys_data_source","reference_display":"Data Source","type":"reference","base_type":"reference","usedInstances":{"2cdaae7a-9b74-472b-b7da-0450f5a5e8c5":["record"],"9daaf7d3-95b0-4d8e-b2d6-7e736c706c5e":["attachment_record","target_record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Shared service Record","reference":"x_1825945_mock_ski_shared_service","reference_display":"Shared service","type":"reference","base_type":"reference","usedInstances":{"2d94f236-650f-43c4-ba0c-9b42418aa3d2":["record"],"2cdaae7a-9b74-472b-b7da-0450f5a5e8c5":["record"],"dc17fc4b-274e-47e4-9312-59fccf597f7d":["requested_item"],"347f8b36-3205-4a2b-b3df-49189d19dbf1":["source_attachment_record"],"9daaf7d3-95b0-4d8e-b2d6-7e736c706c5e":["attachment_record"]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Bug em Lote</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Bug em Lote">d42de741c3276210f78d99cc05013135</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>09767976c36b2610f78d99cc05013125</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=09767976c36b2610f78d99cc05013125"/>
+    <sys_variable_value action="delete_multiple" query="document_key=09767976c36b2610f78d99cc05013125"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=09767976c36b2610f78d99cc05013125"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=09767976c36b2610f78d99cc05013125^sys_idNOT IN0d767976c36b2610f78d99cc05013126"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>09767976c36b2610f78d99cc05013125</id>
+        <name>Bug em Lote</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>0d767976c36b2610f78d99cc05013126</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=0d767976c36b2610f78d99cc05013126"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=09767976c36b2610f78d99cc05013125^sys_idNOT INc9767976c36b2610f78d99cc0501313a,cd767976c36b2610f78d99cc05013127"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Bug em Lote">09767976c36b2610f78d99cc05013125</model>
+        <model_id>09767976c36b2610f78d99cc05013125</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_09767976c36b2610f78d99cc05013125</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>c9767976c36b2610f78d99cc0501313a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c9767976c36b2610f78d99cc0501313a"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Bug em Lote">09767976c36b2610f78d99cc05013125</model>
+        <model_id>09767976c36b2610f78d99cc05013125</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_09767976c36b2610f78d99cc05013125</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>cd767976c36b2610f78d99cc05013127</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=cd767976c36b2610f78d99cc05013127"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=09767976c36b2610f78d99cc05013125"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=09767976c36b2610f78d99cc05013125"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=09767976c36b2610f78d99cc05013125^sys_idNOT INd9767976c36b2610f78d99cc05013159"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Bug em Lote">09767976c36b2610f78d99cc05013125</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>d9767976c36b2610f78d99cc05013159</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeACutixnbdtkkUDbDeo7W0fglSgRNIWQpOuSClxF/n3DnWxZV0cO1a2zosBcSjO4dGZM6Tvv5sM+YSZl+YM+YyYPTPkikQcsdl6RWBY6WGPo6WOLRHHSIlobV6qKCY9k0ZiOSPLFUMKJlPEJAyKCJPIvLR7ZoJYTKZreYthJXg/XSZf08zD8Pzs2SNnMO4PvKUIHj35GHpygSKCPUmiJAz0XBxKyLL+M39lmsaNbTxYhAxHhJuX9w89c4UiSKU0jO+VUKixBDRAY4dYgWu7jmNZzqhv+xeubzvYRcSyYMEqLxXsqoGe7cbJsyIcE7zhpMZcRBC+42y9mbEA4jOWluhZhv/C6iNLz6MEsAcki20evZyQbDhYCKDhbqVCwbORDGcWFCxe8q8Zfk0loShmqqASRmIJ65GVhqxB5IjodCGeJkXCzyFPd5cHmQgQ2zwhpaLQjxWRmnAaMqDey7iRIo5S9JObq7vJtffXp9nVbzcTb3IznU1ur2Y31+ZLui/vn1ivmCHMsXjZdl423/9zSJj+gDxe+oCmZ8ogClfqU6DCpFDgS2+r6ivBcZiyUlN2UITkrrKL3e+TtmW1ijsoZSwE/vfNH3UJZ4PH6fbiAiFMUItufVrSbXnnDdBUAwnl3e1TcD5yiIT7lvU/iTg3qLdqeCkwYdfb5UwIzueg6pCvYqXZekJcSU8JD2HslXjUUwHTa6LO9vbyqoKjmMML3uZ71HWc0rbh70soAe49VGHBTbokxOmXfMlJzA0BHw5+jCCOgBplFL5Gb5donjNKp4SRQJVEQL/J8tPvoZQhn5dQb5KmHNRybtKBmIxiS1lueWLyhy6LuE56UiGzUsxHV7JtU+oT6lhDXce25frUtobWAFHsWlbglCq5DqYVpapI4l0q+rh6lqkY2QHSq1Kcg7fK1XCQjJJdDRYkaInktnHVDTS7I2iOhlaxP/co/9vIMhu+3lXnvq113PsRThC8gQ+1wQMdkDLxBNb7BvfzUfA4j0TMcdWO9JpGyI3tDOOnnL+fO3RCKiKyH8DujHPywC3thXARX3fgfi61/THpEwtMzwW/8wfjsR8gh9LhxZA4dsX9tjAasX0I13tFbUmTXNscsFE4SZPejvC+EwDWfPBogKc7YC7MRv/LYh/D6Z4WhHsANfKY9rKa4c1ZiEkR67baa6mTbX2fWvF0NA4G9nAYDOHWAhVP+8RHdt8ZoPHwwh0NKhVfg7IPpmpg5ofcZeRapkBa3OBbFjqvy/l7ylYSpXQ7Or5LczjHpu+gLEmpU+rPYqSmIiLjq+C/3G7nGVMCDTC90HbVrg9BoT+s8b4wfKEWtfMCpP4VxndS63NmCytnd6WqiCTZ3evJVyrSHw3G1G22GDpuspgtmHaYZ3+8OLBCktZaazpnHCr4pLFuWg8Gb5BwRSblE8OeI01XpNidk+K8HynuyceoohZb75FvAfuBWlh6rjilj+mcxBO0bN7XwoCAAUmMkBr5P4kEG/7aUAsClDI4L0NCQ2c/1bXLXaQOZaPgHwskO4HXuhkMG/kB6vwaVUUK3d6ACR6iwcBtOQ+PqzfgJkCv4D37tnV0VSRNRba3dx23bnXNxu5VkuyuIg7sS53uurk5nbbrxvb02q5Pbzz77u8NKM60pTz8B1JOMCpSHwAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=09767976c36b2610f78d99cc05013125^sys_idNOT IN15767976c36b2610f78d99cc05013156,1d767976c36b2610f78d99cc05013153,9d767976c36b2610f78d99cc05013152,d1767976c36b2610f78d99cc05013155,d1767976c36b2610f78d99cc05013157,d1767976c36b2610f78d99cc05013158,d9767976c36b2610f78d99cc05013154,d9767976c36b2610f78d99cc05013157"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Copy Attachment">30fe6cdb0f973300dfd3694e68767e5a</action_type>
+        <action_type_parent display_value="Copy Attachment">95849c2a9353130079b5925cf67ffb91</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>30fe6cdb0f973300dfd3694e68767e5a</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">09767976c36b2610f78d99cc05013125</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>15767976c36b2610f78d99cc05013156</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <ui_id>9daaf7d3-95b0-4d8e-b2d6-7e736c706c5e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/81V227iMBD9FeTngEIDBHhDRZVW2m2lUvWlqqKJPQZLJsk6TlsW8e87TgIEKL1IXW2Vp8zFPnPOnORhzZRgYya5xAEXsS9HYRD4vpAiGIx6OBiGgxD7wDyWwBKpEqwFvlhiYiODPDWCUk+gC5dbry8NgkURdTu8MIaKNhvKC5VnGlb3dRlF+EJpQXk2fnj0WAaGDrdo2Hh9lPooOg0xaiqdpYXh2JrsULZutyjfGMCuMpcyKJFu5liHftaH3jbi1OBwdj2GLxYTgQRQgs7RY0tIBNjUrNjYmoICRIa4SfRqV7FQia0IWMJLrv7QpcGF17h3zPJVHu0hskYyqmmkokmzQE7Bwoxu5LYwO35TxTGvOBQoodD2shmrCm4yq9KkarEQ6213qotlcl3xxXYHNPQrcoKDmZvfTVSPJ2eL9HlH1pVKSqrqpE456EYpguGLK4W6VFhpjEqBPCeQUXFhHdQ1K9TdqThV8DV5UGMp7RKyTCXzKDPpkyph0FTLzlzTS0fq9Jng52qedIA7CjokHHSuKD4tw/dglOPjFx1DzRvP6XKpIc/3rBCg6HfhZqo4qtmIKkJdCzcqsxO64AnrwTdebTja5TdWeuDv99WCmeOrZkO/3w1GMbb74bDf7vndi3YcBrI96gYkGIAMuOhU6/8lNvwA5q0N70rQJ947nqX2nUh5UaqmxJHzpnWm9WO6997Fv/LeGbf9D4+h7AV8IHo+0BP3Q9/nYShHsQyGIUgM9h3TE1WPzFnx8QlvnjHgoUqHFjzU6buYsKL7HSfK3ptbHTa31x23d6D7VDvIUV7+dE4d5pamNdsmP/nPex/W3mwVriOYtbnK1+23temtsq11XSVqawVfZa2h/22t9RW/rzMWOeD60CEHbKs8qlayBl2e+o2Mc84zj38BGZ2QfDAKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=15767976c36b2610f78d99cc05013156"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Attachments on Record">082e70db0f4273003788001ea8767e02</action_type>
+        <action_type_parent display_value="Get Attachments on Record">31de959973c93300a3942ea3c4f6a774</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>082e70db0f4273003788001ea8767e02</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">09767976c36b2610f78d99cc05013125</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>1d767976c36b2610f78d99cc05013153</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <ui_id>818d3527-19d2-471a-8c48-1ae14cd02c49</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUTW/bMAz9K4HOjqHYSe3kVjQIMGBrgWTopSgMWqITAYrtyXLbLMh/H+WPpE3XIsMu2816osjHRz4/7JmSbMZ4HGDEZcqzcRCFnIdRHHM+Qoijqwh5yDyWwxYpMlMak+bbY0+ga4ft98gno3Ca4nASxZPhmI+CYRqF2XA6CjEDgCwU0l+iKIz0q12VKHk4UAKpqlLD7v5v84iN0tJgzmYPjx4rwRA/i4bN9mdXlzarIUVNoQvqdnDbdvsbAeyudFBljcrX3flr93TVg8TVURl5DF8s5hKJQwa6Qo9tIZdgC7M7IgZB3uX6BGxUbikbc8EvlfpJ9Ygsd5EZUl8C29vjMelEbeFsDhaISi1sbbpQsSmUwKpVRJKutbY3r7E24K60qsjbJxZS3b8udL3Nb1sx2DFBP0NC6opIYOladdy7RrLVpnhe9iwXKm9U6S51IUAfT2BJu7S2js+e1er7mcwt8k5o1LiliskWypKQpDTFk2qqEOmtv9Z08DNdPBO7Sq1zH4Tr0KcRgL8gfN7A92CUa/cbpaHHB4/Rpt1oqKpT06R28qN2lFsJumaTVi/3RBhV2msq8IRdXwevM5sYf7p/8WnXqqI2NFHTLPwrw03xKuApTK5wPIIYIU2RTyeZpGQYYBC+t9Yfm+QCkr1JVg3LwbJn+QH5ziyyEHUzJiXPHDPvbgZf5ifbBJ/bhjb7QteEwVvPuN8HLRqIjav5gYOuXwf8l17KVghGbBYKtTz7e31gs7cDeuu144z/da89/gJM+TsV2gYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1d767976c36b2610f78d99cc05013153"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">09767976c36b2610f78d99cc05013125</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>9d767976c36b2610f78d99cc05013152</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <ui_id>e05139be-5785-4012-b73f-913efaaaf3cd</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VYTW/bOBD9K4LOjlfyl+zcFgkMFOg2QJPtpS0ISqRiYmlSJamkTpD/vkORkg1bsS2sAiTYI2eG5JuZ98aUvz+HjISXIVlEi3yxmM6TKBqPo2g2G2c4TtPxLEujFE/CQSjwmkKkwSmnsHzAvLRrvdGIYIORlqXKrIcwXXC8+eYDrsEZ3NbObMU4UVSEl99/DsICKzjVUBVePu+5zoXFcUo5hN55XHswzaZolqjyOdvn3W3BF+eQilgo0SCkvw0VhAKGHHNNB+EaC8hSqk1jURSTG8G3hhUTBk4MbfBvzZ7g3nlk43IKWWXU+Zol8nVy5tyW6daoMjOl8qHZSrKMalcPQnNccnO1a3MBN4VhUrgtLm23W/JyLb64coTNAXVbwFJqAEELm6hF7tPIb1fy8WuNcslEVRPv5DLDvFlhYxRLS2PxPIeU0zUchNa4KJi4R4WSD6zaDFjWw3sOi2HO5SNcqtm9GOLMAh9a9gyXYL+uzN+wYjaLv+AY2AyAGAeGINdCz7LL8AFlvNSVQ2Gh3Vnhy8AS8opjrbeZQ8nRr9LidnXwGSNXNLslU6wwf8IRD9Qn9zKolTE9SsHFlnKZFIRZFHpHHod66C6C0whqEVztQmiD5eVwYPvcdoCXQ9ybHCZR9JEEAZe/Pz10Z7grwQmax+QoyciWT1oqg1wt++X5GRBqnt9YZgbp5jVUnuY5o5y0Tf2ldexN/dH/c+q/S5IDIIJc95jgTFQ/4QD0rdg/PUq9NN7jWUWvnSeQtWGdHWoAB0YGT52VcAacWgm3cHdw5/C0QKznfUWZ/VlfG70Axr0JYDzqRwDPTZpNIVtqXr/abDfr+Ccbj/fjgYI7G+KXNoF1ujPueufo5VDA404K3iWb81y/wrmen3evKHLwliNgBVv9fcjpFz0yck/N9vY6ikjziPk/bX7POFQ3qkrvDZ6K8dGvlXTnqchytIbOsQJetIpmQA6NsKIol6UgyL9lt0SyncyZ0sYHHw6arxT0IwIJwgzMigZVdNBEd/whPp1HXcpPeVAn4m/TASQSVIkETSLd0u4ytCY9Pk77HlpLzHjVDfhMKXbaSZWS6pXBdaKRRxhx5lQ7E1TcK6j/PvbaJNA6/k5g/RDfvP2PpozidDLCs2Qcx1EURySJ5kkSz2dpPsPJJN9qFCEtMpimcHIOVIHjUU2Nus/R4fxxI7XroDkDVU3Bayl+lFE0SkxgYUF/gxrWaeB+oKRScorF3kS5g9+JP5Yev+fr9N1NlQ/xD1DJ7vYr7UyttX6rd0PJ/hbsV0k/WYrNaTSaxyS7mCdxcjHJyexiQfD0Ai/SaTImNJvkfT4Ffv4LfOWk0VEVAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9d767976c36b2610f78d99cc05013152"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">09767976c36b2610f78d99cc05013125</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>d1767976c36b2610f78d99cc05013155</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <ui_id>3ca03e13-0eea-44d6-ae9e-bb517df1e69d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY32/iOBD+V6I8Uy7hV6Bvp1ZIK+1tpW1vX/ZWlmM7xaqxs7ZDSxH/+43jBBCkQHRUanWPHo/tb2a+b+zk5yrkNLwO6SSaZJPJcJxEUb8fRaNRn+A4TfsjkkYpHoSdUOI5A0+LU8FguMCicOMXFI97w8lgiOaKPCHzxJGZYc0oMkwvOHG+lJtc4OWPasl9OR9s58mMC6qZDK9//uqEOdZwlGU6vF7tTZ2LVeCUCXB9qMDuYbfLfDNE5Zy3fd1dFnzzE0pTByXqhOzFMkkZYMiwMKwTzrGk2Cq93Fg0w/ROiq1hxqWFHUPn/GL4K5w7jpxfxiAqwvzcZoiqVHlzdostvre6ILbQlSuZKUia8fmgLMOFsDe7Nu9wl1uupF/iw/arlSjm8ptPR7jZoK4MWAoDIFjuAnXIqzCy+5l6/l6jnHJZ5qSaFIpgsRlhazVPC+vwrEIm2Bw2QnOc51w+olyrBS8XA5Z591HAoJsJ9QyHGv4ou5g44F3IK+5OwX5bmn9gzV0Uf8E2sBgAcQEMQb6ERhW6TOUCEVGYckJjafxe4boTmqW5EdiYbeSQcvS7cLh9HqqIkU+aW0I0z+2fsMWCVcGtO7VchkcpONlSjihJuUNhdjSzWt0AUSxoJO6SQkNObRcQIk7X60O5nPBuKZ7TyGvx3OxCbwqnktGB7WvTBpWM4ovJaBBFn0lIcPjH01F7ZfgUnJBHTI+SjG75ZJS2yOdyRx+HGmjN8zMg1Dy/c8wM0uVbqCqaZ5wJ2nRbTN3E3m3R+3/eFh+S5ACIIl89LgWX5dUPQN+L/cOj1EvjPZ6V9Npyv7RhQw41gAOrgtfWSjgDTq2Eezg7ePB4GiDW/b6kzH6vr42VAPoXE0C/dxkBrDZhbhLZkPP6teeqWfu/On+87w8U3FkQr5sE1urMuO2ZvfWhgPutFLxLNj9z+wbnLvwsfEORnfdsATNYWp2HvH7RM6ePzG5Pr72oss9YPDXNV4xDdaHK8N7hiRkf/cpJd56YPENzqBzP4SWsGQFyGAQfWChThaSoegNvieQqmXFtbOV82Gi+M9CPDBQIM7AzFpTewca75UV8Oo46lV+yoA6kOs0EEEhQBhJsAmkXdpumNbjg4/TSTWuKuSirAZ83+U45mdZKv9G4ThTyCCPO7GpngoovCuq/t70mCTS2vxNYP8W38uVbE2E4HfTwKOnHcRTFEU2icZLE41GajXAyyLYaRchIAt0Uds6AKrA9qqlR1zk67D++pbZtNGegqil4q+Q/RRT1Ehs4WFDfoIZ1GnjVUFKlBMNyr6M8wD3xx7TCX/F1+OG6yqf4c1Twh/1Me1Njrt/r3VDwvyX/XbAvjmJjFvXGMSVX4yROrgYZHV1NKB5e4Uk6TPqUkUF2yafAr38BMOdlZJ4VAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d1767976c36b2610f78d99cc05013155"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">09767976c36b2610f78d99cc05013125</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>d1767976c36b2610f78d99cc05013157</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <ui_id>216c9d63-84ea-46ed-bbb0-db1c10ff4461</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBT8K8jnCDkEKHCripAqdVuprLh0q8ixX8CS42Rth5ZF/e9rJ06IAHWp1Ava3Py+PG8yk7zsEWdohobAcDgNxzQKo2iA8WAyDJNxlIQDFhGAEAVIkgxspQKaK2bPWyJKFxjfRFNIMKMRRONBiNObCZtOKcUjHEbhwLUyrgtBdivfYSN0wwVTINHs5TVABVF2uAGFZvuj1KXoBElA2NLnBt4xXLMr3JnltMxAmpg3wQffOfeZ3v3cZmyTgxPiAMG7AcnAAkmJ0BCgjEhGTK52aGZUaQMKCHuSYtdWbLg09aIZedf8j715iF1dCnYz6kloj7EnqA6nc2LI0k6mplQtXzmnoGtOGKSkFOauG6sLngrDc1m3GJKIpjsXZSYfa0ZQO6DzPkptQUDh9nTI67XS5SZ/e25ALrisKPEripwS0Z6IMYonpXFw9ggEVBxnpCi4XMeFyre8arZQsv5a2EM/FfmbvVPztewT6nD3Laukv7DxeRVeEcXdEj/sGNv8ESC903eCaH1YxXIY/y4dknoxv0JcsVBREFdKcM1U8cLc2qu24IF/BF7/yegzhdHpQVCdmQcPaLoBVgpgMc+KXJlYgznV/bKp6rk33LuvSr9shgugNmb4WUngPHTvh5PYQ7e391gnvBtG3+aGyTW5wa9x9Xb4lwnw4NPPbEdJle51xwCkGvirxDhiTgWn4j9T8TXdX4Cu0f2Cg2D6DNxG9JBZaAbiGv6R8H2yt/LJ9lfwbeoPx7h6rsgD/80f4fUvxu5akhMJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d1767976c36b2610f78d99cc05013157"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">09767976c36b2610f78d99cc05013125</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>d1767976c36b2610f78d99cc05013158</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <ui_id>0895d406-17f9-4db5-a392-364a708e849d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy27iMBT9FeR1hBwCFNhVRUiVOq1URmw6VeTYN2DJeYzt0DKo/z6244QIUIdK3aDJzvflc27OSV72iDM0Q0NgOJyGYxqFUTTAeDAZhsk4SsIBiwhAiAKUkwxMpQRaSGbOWyIqGxjfRFNIMKMRRONBiNObCZtOKcUjHEbhwLYyrkpBdivfYSJ0wwWTkKPZy2uASiLNcA0SzfZHqUvRCZKAMKXPDbxjuHpX2jMraJVBrmPeBB9859xnevdzkzFNFk6IAwTvGnIGBkhKhIIAZSRnRBdyh2ZaViYggbCnXOzaig3PdU00I++K/zE3D7GtS8Ewo34J7TH2C6rD6ZxosjSTqa5ku6+CU1D1ThikpBL6rhurC55KzYu8btEkEU13Iaosf6w3gtoBnfdRKQMCSsvTIq9ppctN8fbcgFzw3K3EUxQFJaI9Ea0lTypt4ewRCHA7zkhZ8nwdl7LYctdsoGT9tTCHfiqKN3On4uu8T6jF3TdbJf2Fic9deEUktyR+mDGm+SNAaqfuBFHqQMXsMP5dWSQ1MU8hdltwK4idEmwzlbzUt+aqLXjgH4HXfzL6TGF0ehBUZ+bBA4pugFUCWMyzspA6VqBPdb9sqnr2DffuXemXzXAB1MYMP50EzkP3fjiJPXR7e491wrth9G1umFyTGzyNq7fDv0yAB59+ZjtKcrpXHQMQN/BXhXHE3NBT9Z8r+ZryL8DXKH/BQTB1BnAje8gMNg1xTeBI+j7ZW/lk+zP4Nv2HY+yeK3LBf/NPeP0LkrPbqxUJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d1767976c36b2610f78d99cc05013158"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Delete Attachment">bdc2a0170f973300dfd3694e68767e47</action_type>
+        <action_type_parent display_value="Delete Attachment">6672502a9353130079b5925cf67ffbc6</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>bdc2a0170f973300dfd3694e68767e47</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">09767976c36b2610f78d99cc05013125</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>d9767976c36b2610f78d99cc05013154</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <ui_id>2cdaae7a-9b74-472b-b7da-0450f5a5e8c5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+WWbW+bMBDHv0rE6ySDAAHyZqoaRaq0tVJT9U1VocM2iSXzMDBtsyjffQcYyFPTdOq0TlNe+c5n3/3vfjEPa41TbaI5lIxANxw99BzT1HUaUnPsWWzsOmOHWa7W12KIGO7MGEkyiusnEEVpWK+ZbhumF7CB7bj2wNKN0SBwzHDgGSYLASA0CR3eVnGbDUZSnqcCVvfqALSQJRc0Y7E2eXjsaylkeJdkmTZZ77nOTVZAwARunSdFRljvtkl6vwi5Sss1TUgRsVj6vDF+UwdMlad3NUUPBpVZGX2NvUgWU4bphCBy1tciiCnIJFtpE5kVaMgY0JtYrNodSx7LutwIXnL+Ey82R+W+kGF9pMyDx4RTvE3bMvtKLnRfde5wChLmeBORRdaqmHDC8lopitIXQl5u2+oNN6nkSVyHSAhEE52IIoqva4G09oCmSyy0TDKmlg74C2xH14njhF4Qmq4DITO7iOlBe4scq2BpKVgpQa1POF8mz7dNlTMeV9IqrURCQLSrcM4gI8sZZ6Lsf1xEAe7tayBlxoNClvWttYLfHetmbT7eTyZYtTGCNOXxwk+z5IlXeaAc0XAhcDEMRfKM6ed8EQ+BlNoNsdMwnKF9WpnvIeOlkN/xGAze9LV8lV8KyPNOTuyn/6Moi6rFVWr4VSfqNpRxJOOpvMBbnpgqf9NvGPVOjb2td+NdH9chitn4Zcp+XuFwiGA5TL1543wnjW+n1dB4p/LaS1NBWC39yrfLYBXWu64dCsHRRyHo6rsIvoLe30DukJyWh7PReQWRHa13CdlRm+d+PZIq6erUTwTOW8wE9snhtLthRKGALKuiQt5p071yruFS0x45A8Ojo4HlGDBwieUODGCGRag+IpY3bGE59tD91hnvg/GMehsYL9qCezPedfy0HArVHIcqXuxhOm+MClHzNKLKch6j+n9JaSvzLqGt0P8MhcbJqYRu7CiWJJkPQvhb8OmHLDV/RO/E4+1EGjymVSa9CyF6HSn519dSVWAESSIYxPsPGL5GX2YqY0WH9WF0WJ+XjaZLx78MG++fwqdrxt4Lt92Oz87Q4y98Iov2ow0AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d9767976c36b2610f78d99cc05013154"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Bug em Lote">09767976c36b2610f78d99cc05013125</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>d9767976c36b2610f78d99cc05013157</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <ui_id>9e2c08dd-0460-4cd9-a305-6f2d1004fb09</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBT8K8hnipyEz9yqIqRK3VYqKy7dKnLsF7DkOFnboWUR/33txAEEVZdKvaDl5vfeODOTN+RlizhDMeoDw8EkGNIoiKIQ43DcD9JhlAYhiwhAgLpIkhzspAJaKGbPayIqVxiOogmkmNEIomEY4Gw0ZpMJpXiAgygIHZRxXQqyWXiErdAVF0yBRPHLaxeVRNnLDSgUb09al7ITJAVhR59beqd0zaZ0Z1bQKgdpEt4WHzxy6jud+6ntWJCjE+AugncDkoElkhGhoYtyIhkxhdqg2KjKFhQQ9iTFZj+x4tI0QnPyrvkf++Q+dnMZWGXUm7A/Jt6gppxNiSFzezM1ldr7VXAKuvGEQUYqYe6Oa83AU2l4IRuIIalo0YWocvnYOIL2Fxy9j0pbElA6nY55Iyubr4q355bkjMvaEi9RFJSI/YkYo3haGUdni0BA7XFOypLLZVKqYs1rsKWS95bCHnqZKN7sMzVfyh6hjnfPukp6M1uf1uUFUdyJ+GGvseBdF+mNvhNE64MU62Hyu3JMGmFeQlK7UFuQ1JvgwFTx0tzaR63BE991/f6ng882jE4OC3V05yEDmq6AVQJYwvOyUCbRYM73ft5Oddwb7tzXo18OwwVU2zD8rFfgY+o+D2e1h2Ns57Fp+DQMvi0N42tKg5dx9XH4Vwhw+Onf7NEm1XuvjwKgKploQ5T5VWEcsRCHgxs8vglHnWAQRzjG+DwOF2G+lo0LFLTZmHEQTH8gqQ0G5JasgaSReBIO3+wsfHP/ufi2hARDXP+uKCf/y1ejLVrSu93rXwk/2Y1DCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d9767976c36b2610f78d99cc05013157"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=09767976c36b2610f78d99cc05013125"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=09767976c36b2610f78d99cc05013125"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=09767976c36b2610f78d99cc05013125"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=09767976c36b2610f78d99cc05013125"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_09767976c36b2610f78d99cc05013125</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>0d767976c36b2610f78d99cc05013137</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_09767976c36b2610f78d99cc05013125</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:34</sys_created_on>
+        <sys_id>11767976c36b2610f78d99cc0501313f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:34</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_09767976c36b2610f78d99cc05013125"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_09767976c36b2610f78d99cc05013125"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>d42de741c3276210f78d99cc05013135</sys_id>
+        <latest_snapshot>09767976c36b2610f78d99cc05013125</latest_snapshot>
+        <compiler_build>glide-yokohama-12-18-2024__patch6-07-17-2025_07-27-2025_1301.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=d42de741c3276210f78d99cc05013135^sys_idNOT IN25767976c36b2610f78d99cc050131a0"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"25767976c36b2610f78d99cc050131a0","name":"plan","plan_signature":null}}</plan>
+        <plan_id>d42de741c3276210f78d99cc05013135</plan_id>
+        <snapshot>754c2714c3bb2e10f78d99cc0501312a</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 18:10:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>25767976c36b2610f78d99cc050131a0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 18:10:35</sys_updated_on>
+        <trigger display_value="">ac23e786c3a76210f78d99cc050131fb</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=d42de741c3276210f78d99cc05013135"/>
+</record_update>

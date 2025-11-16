@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="cc941145c31fe210f78d99cc050131d2" extends="sys_user" label="Contact" max_length="40" name="x_1825945_mock_ski_contact" type="collection"/>
+</database>

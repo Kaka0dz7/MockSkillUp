@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="DELETE">
+        <choices/>
+        <description>If true, portal css would be in rem units</description>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>glide.service_portal.resize_text.colaborador.enable_rem_conversion</name>
+        <read_roles/>
+        <suffix/>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-30 13:10:33</sys_created_on>
+        <sys_id>b1d7fbe5c3103210f78d99cc05013174</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>glide.service_portal.resize_text.colaborador.enable_rem_conversion</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sys_properties_b1d7fbe5c3103210f78d99cc05013174</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-07 18:50:08</sys_updated_on>
+        <type>boolean</type>
+        <value>true</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="DELETE" query="documentkey=b1d7fbe5c3103210f78d99cc05013174"/>
+    <sys_translated_text action="DELETE">
+        <documentkey name="glide.service_portal.resize_text.colaborador.enable_rem_conversion" tablename="sys_properties">b1d7fbe5c3103210f78d99cc05013174</documentkey>
+        <fieldname>description</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-30 13:10:33</sys_created_on>
+        <sys_id>31d7fbe5c3103210f78d99cc05013177</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-30 13:10:33</sys_updated_on>
+        <tablename>sys_properties</tablename>
+        <value>If true, portal css would be in rem units</value>
+    </sys_translated_text>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sys_properties_b1d7fbe5c3103210f78d99cc05013174</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties"><sys_properties action="INSERT_OR_UPDATE"><choices/><description>If true, portal css would be in rem units</description><ignore_cache>true</ignore_cache><is_private>false</is_private><name>glide.service_portal.resize_text.colaborador.enable_rem_conversion</name><read_roles/><suffix/><sys_class_name>sys_properties</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-30 13:10:33</sys_created_on><sys_id>b1d7fbe5c3103210f78d99cc05013174</sys_id><sys_mod_count>1</sys_mod_count><sys_name>glide.service_portal.resize_text.colaborador.enable_rem_conversion</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sys_properties_b1d7fbe5c3103210f78d99cc05013174</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-07 18:50:08</sys_updated_on><type>boolean</type><value>true</value><write_roles/></sys_properties><sys_translated_text action="delete_multiple" query="documentkey=b1d7fbe5c3103210f78d99cc05013174"/><sys_translated_text action="INSERT_OR_UPDATE"><documentkey name="glide.service_portal.resize_text.colaborador.enable_rem_conversion" tablename="sys_properties">b1d7fbe5c3103210f78d99cc05013174</documentkey><fieldname>description</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-30 13:10:33</sys_created_on><sys_id>31d7fbe5c3103210f78d99cc05013177</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-30 13:10:33</sys_updated_on><tablename>sys_properties</tablename><value>If true, portal css would be in rem units</value></sys_translated_text></record_update>]]></payload>
+        <payload_hash>-1850904363</payload_hash>
+        <record_name>glide.service_portal.resize_text.colaborador.enable_rem_conversion</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-07 18:50:08</sys_created_on>
+        <sys_id>60b80540c3ec7210f78d99cc05013140</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199c0026d7d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-07 18:50:08</sys_updated_on>
+        <type>System Property</type>
+        <update_guid>a4b8054087ec7210796c9701d3b5423f</update_guid>
+        <update_guid_history>a4b8054087ec7210796c9701d3b5423f:-1850904363,3dd7fbe517103210acdba61c85ae0077:1482858122</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 13:06:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_properties">sys_properties</sys_db_object>
+        <sys_id>344f52d92c6a41708c4988310e710710</sys_id>
+        <sys_metadata>b1d7fbe5c3103210f78d99cc05013174</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>glide.service_portal.resize_text.colaborador.enable_rem_conversion</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sys_properties_b1d7fbe5c3103210f78d99cc05013174</sys_update_name>
+        <sys_update_version display_value="sys_properties_b1d7fbe5c3103210f78d99cc05013174">60b80540c3ec7210f78d99cc05013140</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 13:06:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

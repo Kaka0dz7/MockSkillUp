@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_alias">
+    <sys_alias action="DELETE">
+        <configuration_template display_value="Basic Auth Demo Configuration">cbdcec63b70333008321e916de11a96c</configuration_template>
+        <connection_type>http_connection</connection_type>
+        <id>x_1825945_mock_ski.solicitacao_CC</id>
+        <is_internal>false</is_internal>
+        <multiple_connections>true</multiple_connections>
+        <name>solicitacao_CC</name>
+        <parent/>
+        <retry_policy display_value="Default HTTP Retry Policy">ef751ff07301330025d71afe2ff6a7f9</retry_policy>
+        <sys_class_name>sys_alias</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 16:46:30</sys_created_on>
+        <sys_id>cadf870ac3276210f78d99cc050131c8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1825945_mock_ski.solicitacao_CC</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sys_alias_cadf870ac3276210f78d99cc050131c8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 16:46:30</sys_updated_on>
+        <type>connection</type>
+    </sys_alias>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sys_alias_cadf870ac3276210f78d99cc050131c8</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_alias"><sys_alias action="INSERT_OR_UPDATE"><configuration_template display_value="Basic Auth Demo Configuration">cbdcec63b70333008321e916de11a96c</configuration_template><connection_type>http_connection</connection_type><id>x_1825945_mock_ski.solicitacao_CC</id><is_internal>false</is_internal><multiple_connections>true</multiple_connections><name>solicitacao_CC</name><parent/><retry_policy display_value="Default HTTP Retry Policy">ef751ff07301330025d71afe2ff6a7f9</retry_policy><sys_class_name>sys_alias</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-25 16:46:30</sys_created_on><sys_id>cadf870ac3276210f78d99cc050131c8</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1825945_mock_ski.solicitacao_CC</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sys_alias_cadf870ac3276210f78d99cc050131c8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-25 16:46:30</sys_updated_on><type>connection</type></sys_alias></record_update>]]></payload>
+        <payload_hash>-1916552855</payload_hash>
+        <record_name>x_1825945_mock_ski.solicitacao_CC</record_name>
+        <reverted_from/>
+        <source>0f1b0088c3e3a250f78d99cc0501312d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 16:46:31</sys_created_on>
+        <sys_id>d600d7cac3276210f78d99cc05013106</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198e21fcad00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 16:46:31</sys_updated_on>
+        <type>Connection &amp; Credential Aliases</type>
+        <update_guid>da00d7cab72762101b5a2fd04d986105</update_guid>
+        <update_guid_history>da00d7cab72762101b5a2fd04d986105:-1916552855</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-25 17:56:00</sys_created_on>
+        <sys_db_object display_value="" name="sys_alias">sys_alias</sys_db_object>
+        <sys_id>450fd60fded040b6a3a7b21f7b77ec11</sys_id>
+        <sys_metadata>cadf870ac3276210f78d99cc050131c8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1825945_mock_ski.solicitacao_CC</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sys_alias_cadf870ac3276210f78d99cc050131c8</sys_update_name>
+        <sys_update_version display_value="sys_alias_cadf870ac3276210f78d99cc050131c8">d600d7cac3276210f78d99cc05013106</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-25 17:56:00</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

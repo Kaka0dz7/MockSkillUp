@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance_link">
+    <sp_instance_link action="DELETE">
+        <active>true</active>
+        <class_name>bg-primary</class_name>
+        <color/>
+        <css/>
+        <glyph>empty</glyph>
+        <id/>
+        <kb_article/>
+        <kb_category/>
+        <kb_topic/>
+        <order>1</order>
+        <roles/>
+        <sc_cat_item display_value="Reportar Bug em Lote (Cliente)">b5274a2cc3276650f78d99cc0501310b</sc_cat_item>
+        <sc_category/>
+        <short_description>Record Producer</short_description>
+        <size>md</size>
+        <sp_column display_value="2">f5265a68c3203210f78d99cc05013164</sp_column>
+        <sp_page/>
+        <sp_widget display_value="Icon Link">3caa67afcb13020000f8d856634c9c2e</sp_widget>
+        <sys_class_name>sp_instance_link</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 14:18:20</sys_created_on>
+        <sys_id>e6add224c3603210f78d99cc05013188</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Reportar bug em lote</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_instance_link_e6add224c3603210f78d99cc05013188</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 14:56:32</sys_updated_on>
+        <title>Reportar bug em Lote</title>
+        <type>sc_cat_item</type>
+        <url/>
+        <widget_parameters><![CDATA[{
+	"link_template": {
+		"value": "Top Icon",
+		"displayValue": "Top Icon"
+	}
+}]]></widget_parameters>
+    </sp_instance_link>
+    <sys_translated_text action="DELETE" query="documentkey=e6add224c3603210f78d99cc05013188"/>
+    <sys_translated_text action="DELETE">
+        <documentkey>e6add224c3603210f78d99cc05013188</documentkey>
+        <fieldname>short_description</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 14:18:20</sys_created_on>
+        <sys_id>22add224c3603210f78d99cc05013189</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 14:37:08</sys_updated_on>
+        <tablename>sp_instance_link</tablename>
+        <value>Record producer</value>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>e6add224c3603210f78d99cc05013188</documentkey>
+        <fieldname>title</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-09 14:18:20</sys_created_on>
+        <sys_id>26add224c3603210f78d99cc0501318b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-09 14:21:16</sys_updated_on>
+        <tablename>sp_instance_link</tablename>
+        <value>Reportar bug em lote</value>
+    </sys_translated_text>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_instance_link_e6add224c3603210f78d99cc05013188</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_instance_link"&gt;&lt;sp_instance_link action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;class_name&gt;bg-primary&lt;/class_name&gt;&lt;color/&gt;&lt;css/&gt;&lt;glyph&gt;empty&lt;/glyph&gt;&lt;id/&gt;&lt;kb_article/&gt;&lt;kb_category/&gt;&lt;kb_topic/&gt;&lt;order&gt;1&lt;/order&gt;&lt;roles/&gt;&lt;sc_cat_item display_value="Reportar Bug em Lote (Cliente)"&gt;b5274a2cc3276650f78d99cc0501310b&lt;/sc_cat_item&gt;&lt;sc_category/&gt;&lt;short_description&gt;Record Producer&lt;/short_description&gt;&lt;size&gt;md&lt;/size&gt;&lt;sp_column display_value="2"&gt;f5265a68c3203210f78d99cc05013164&lt;/sp_column&gt;&lt;sp_page/&gt;&lt;sp_widget display_value="Icon Link"&gt;3caa67afcb13020000f8d856634c9c2e&lt;/sp_widget&gt;&lt;sys_class_name&gt;sp_instance_link&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-09 14:18:20&lt;/sys_created_on&gt;&lt;sys_id&gt;e6add224c3603210f78d99cc05013188&lt;/sys_id&gt;&lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;&lt;sys_name&gt;Reportar bug em lote&lt;/sys_name&gt;&lt;sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Mock SkillUp"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_instance_link_e6add224c3603210f78d99cc05013188&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-09 14:56:32&lt;/sys_updated_on&gt;&lt;title&gt;Reportar bug em Lote&lt;/title&gt;&lt;type&gt;sc_cat_item&lt;/type&gt;&lt;url/&gt;&lt;widget_parameters&gt;&lt;![CDATA[{
+	"link_template": {
+		"value": "Top Icon",
+		"displayValue": "Top Icon"
+	}
+}]]&gt;&lt;/widget_parameters&gt;&lt;/sp_instance_link&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=e6add224c3603210f78d99cc05013188"/&gt;&lt;sys_translated_text action="INSERT_OR_UPDATE"&gt;&lt;documentkey&gt;e6add224c3603210f78d99cc05013188&lt;/documentkey&gt;&lt;fieldname&gt;short_description&lt;/fieldname&gt;&lt;language&gt;pt&lt;/language&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-09 14:18:20&lt;/sys_created_on&gt;&lt;sys_id&gt;22add224c3603210f78d99cc05013189&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-09 14:37:08&lt;/sys_updated_on&gt;&lt;tablename&gt;sp_instance_link&lt;/tablename&gt;&lt;value&gt;Record producer&lt;/value&gt;&lt;/sys_translated_text&gt;&lt;sys_translated_text action="INSERT_OR_UPDATE"&gt;&lt;documentkey&gt;e6add224c3603210f78d99cc05013188&lt;/documentkey&gt;&lt;fieldname&gt;title&lt;/fieldname&gt;&lt;language&gt;pt&lt;/language&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-09 14:18:20&lt;/sys_created_on&gt;&lt;sys_id&gt;26add224c3603210f78d99cc0501318b&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-09 14:21:16&lt;/sys_updated_on&gt;&lt;tablename&gt;sp_instance_link&lt;/tablename&gt;&lt;value&gt;Reportar bug em lote&lt;/value&gt;&lt;/sys_translated_text&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-257942212</payload_hash>
+        <record_name>Reportar bug em Lote</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 18:37:44</sys_created_on>
+        <sys_id>522c9f3ec3643210f78d99cc0501311d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199ee504d870000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 18:37:44</sys_updated_on>
+        <type>Instance with Link</type>
+        <update_guid>026626ec466032107776fc3468fafe95</update_guid>
+        <update_guid_history>026626ec466032107776fc3468fafe95:-1342808413,026626ec466032107776fc3468fafe95:-1342808413,e7f12a683b6032101acc078ef4c7a7df:-29655296,b9f12a6893603210f340f8ed98fc4ad9:282884904,655e526426603210014726ca4b6d75ce:1992082184,264e1a243c60321015bce014ea93cf4f:2124919056,542e9660f0603210d12d2954922d103b:1410575176,f70e96a0706032102abef613b5af058d:-1296047728,7b0e96a0b2603210b41d9bec96e2f08b:-1728224752,22add224ac60321047d4e994eec6148c:1218074835,22add224cf60321002b667aaa25cfe8a:-2091566437</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Reportar bug em lote">c8752391c338b610f78d99cc050131e0</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-24 13:43:03</sys_created_on>
+        <sys_db_object display_value="" name="sp_instance_link">sp_instance_link</sys_db_object>
+        <sys_id>25462785a9a1424cb6558f12d48bea10</sys_id>
+        <sys_metadata>e6add224c3603210f78d99cc05013188</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reportar bug em lote</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_instance_link_e6add224c3603210f78d99cc05013188</sys_update_name>
+        <sys_update_version display_value="sp_instance_link_e6add224c3603210f78d99cc05013188">522c9f3ec3643210f78d99cc0501311d</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-24 13:43:03</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

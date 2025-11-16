@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation action="DELETE" element="" label="Imagens" language="pt" table="x_1825945_mock_ski_imagens">
+        <sys_documentation action="DELETE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Imagens</label>
+            <language>pt</language>
+            <name>x_1825945_mock_ski_imagens</name>
+            <plural>Imagens</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-22 19:48:33</sys_created_on>
+            <sys_id>dae56238c3f8f210f78d99cc0501316b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Imagens</sys_name>
+            <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+            <sys_update_name>sys_documentation_x_1825945_mock_ski_imagens__pt</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-22 19:48:33</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sys_documentation_x_1825945_mock_ski_imagens__pt</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="" label="Imagens" language="pt" table="x_1825945_mock_ski_imagens"><sys_documentation action="INSERT_OR_UPDATE"><element/><help/><hint/><label>Imagens</label><language>pt</language><name>x_1825945_mock_ski_imagens</name><plural>Imagens</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-22 19:48:33</sys_created_on><sys_id>dae56238c3f8f210f78d99cc0501316b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Imagens</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sys_documentation_x_1825945_mock_ski_imagens__pt</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-22 19:48:33</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+        <payload_hash>2003382818</payload_hash>
+        <record_name>x_1825945_mock_ski_imagens</record_name>
+        <reverted_from/>
+        <source>f365e6f4c3f8f210f78d99cc0501315f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 19:48:33</sys_created_on>
+        <sys_id>dae56238c3f8f210f78d99cc0501316e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a0d774cbe0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-22 19:48:33</sys_updated_on>
+        <type>Field Label</type>
+        <update_guid>1ae56238f9f8f21052992de11921986d</update_guid>
+        <update_guid_history>1ae56238f9f8f21052992de11921986d:2003382818</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 19:56:14</sys_created_on>
+        <sys_db_object display_value="" name="sys_documentation">sys_documentation</sys_db_object>
+        <sys_id>3204b93a2f5e4f8e8c836a12806acf24</sys_id>
+        <sys_metadata>dae56238c3f8f210f78d99cc0501316b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Imagens</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent display_value="">a6e56238c3f8f210f78d99cc05013197</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sys_documentation_x_1825945_mock_ski_imagens__pt</sys_update_name>
+        <sys_update_version display_value="sys_documentation_x_1825945_mock_ski_imagens__pt">dae56238c3f8f210f78d99cc0501316e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-22 19:56:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

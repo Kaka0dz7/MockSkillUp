@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="DELETE">
+        <category>custom</category>
+        <client_script><![CDATA[function aviso($scope) {
+  // inicializações
+  $scope.saving = false;
+  $scope.notice = '';
+  $scope.description = '';
+  
+  // 1. CORREÇÃO: Unificar o nome da variável de urgência para $scope.urgent
+  $scope.urgent = ''; // Corrigido de $scope.urgent_level para $scope.urgent
+
+  // permissões vindas do server (data.*)
+  // 2. CORREÇÃO: Usar o objeto data que é carregado na inicialização
+  $scope.canCreate = $scope.data.canCreate;
+  $scope.canWrite  = $scope.data.canWrite;
+  $scope.canDelete = $scope.data.canDelete;
+  $scope.canRead   = $scope.data.canRead;
+  
+  // Opcional: Para evitar erro se o servidor não retornar, adicione checks:
+  // $scope.canCreate = $scope.data && $scope.data.canCreate;
+
+  $scope.save = function() {
+    if (!$scope.canCreate) {
+      alert('Você não tem permissão para criar avisos.');
+      return;
+    }
+
+    // validação simples
+    // 3. CORREÇÃO: Verificar se $scope.urgent está preenchido
+    if (!$scope.notice || !$scope.description || !$scope.urgent) {
+      alert('Preencha todos os campos.');
+      return;
+    }
+
+    $scope.saving = true;
+
+    // 4. CORREÇÃO: O Payload deve usar os nomes que o Server Script espera:
+    var payload = {
+      action: 'create',
+      // O Server Script espera 'notice' e 'description'
+      notice: $scope.notice, 
+      description: $scope.description,
+      // O Server Script espera 'urgent'
+      urgent: $scope.urgent // Não precisa de parseInt(), o Server faz o processamento
+    };
+
+    $scope.server.update(payload).then(function() { // Não precisamos da 'response' diretamente
+      $scope.saving = false;
+      
+      // O servidor retorna a mensagem/erro no objeto $scope.data
+      if ($scope.data && $scope.data.sys_id) {
+        // sucesso: limpa campos e opcionalmente notifica
+        $scope.notice = '';
+        $scope.description = '';
+        $scope.urgent = ''; // Limpando a variável $scope.urgent
+        alert($scope.data.message || 'Aviso criado.');
+      } else if ($scope.data && $scope.data.error) {
+        alert('Erro: ' + $scope.data.error);
+      } else {
+        console.error('Resposta inesperada do servidor:', $scope.data);
+        alert('Erro inesperado. Veja console.');
+      }
+    }).catch(function(err) {
+      $scope.saving = false;
+      console.error('Erro ao criar registro:', err);
+      alert('Erro ao criar aviso. Veja console.');
+    });
+  };
+}
+]]></client_script>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>true</has_preview>
+        <id>created_avisos</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Criando Avisos</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  // Roles (ajuste os nomes se necessário)
+  var rolesManager = ['x_1825945_mock_ski.role_gerente', 'x_1825945_mock_ski.role_monitor'];
+  var roleIntern = 'x_1825945_mock_ski.roles_estagiario';
+
+  // helper: verifica se o usuário tem qualquer uma das roles passadas
+  function hasAnyRole(arr) {
+    for (var i = 0; i < arr.length; i++) {
+      if (gs.hasRole(arr[i])) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  var isManager = hasAnyRole(rolesManager);
+  var isIntern = gs.hasRole(roleIntern);
+
+  // permissões que serão usadas no client
+  data.canCreate = isManager;
+  data.canWrite  = isManager;
+  data.canDelete = isManager;
+  // leitores: gestores ou estagiários podem apenas visualizar
+  data.canRead = isManager || isIntern;
+
+  // se o client requisitou criação, valide permissões e crie
+  if (input && input.action === 'create') {
+    if (!data.canCreate) {
+      data.error = 'Você não tem permissão para criar avisos.';
+      return;
+    }
+
+    // nome da tabela (ajuste caso necessário)
+    var tableName = 'warning'; // ]]>💡<![CDATA[ Assumindo que este é o nome correto da sua tabela
+
+    try {
+      // 1. CORREÇÃO: Variáveis do INPUT devem usar os nomes corretos do payload
+      // O Client Script envia 'notice', 'description' e 'urgent' no payload.
+      var notice = (input.notice || '').toString(); // Mapeia title de input.notice
+      var description = (input.description || '').toString();
+      var urgencyValue = (input.urgent || '1').toString(); // Mapeia urgência de input.urgent
+
+      if (!notice || !description) { // Usando 'notice' e não 'title'
+        data.error = 'Título e descrição são obrigatórios.';
+        return;
+      }
+
+      var gr = new GlideRecord(tableName);
+      gr.initialize();
+
+      // 2. CORREÇÃO: Mapeamento dos campos do GlideRecord
+      // Os nomes dos campos ('title', 'description') devem corresponder ao schema da sua tabela.
+      gr.setValue('title', notice); // Salvando o valor do input.notice no campo 'title'
+      gr.setValue('description', description);
+
+      // 3. CORREÇÃO DE LÓGICA: O valor da urgência vem do input, não do gr.getValue()
+      // O gr.getValue('urgent') daria null, pois o registro ainda não foi inserido.
+      
+      // Processamento da urgência (ajustado para usar urgencyValue do input)
+      var rawUrg = urgencyValue.toLowerCase().trim(); // Ex: '1', '2' ou '3'
+    
+      // 4. CORREÇÃO: O mapeamento de string 'alta'/'média'/'baixa' está correto, 
+      // mas você deve USAR o valor gerado para salvar no campo 'urgent' da tabela.
+      var urgentLevel = 'baixa'; // Mapeado para 'baixa', 'média', ou 'alta'
+      
+      if (rawUrg === '3') { // 3 = Alta
+        urgentLevel = 'alta';
+      } else if (rawUrg === '2') { // 2 = Média
+        urgentLevel = 'média';
+      } else { // 1 = Baixa (ou qualquer outro valor)
+        urgentLevel = 'baixa';
+      }
+
+      // 5. CORREÇÃO: Salvar o valor processado ('alta', 'média', 'baixa') no campo 'urgent'
+      // O nome do campo 'urgent' deve corresponder ao da sua tabela.
+      gr.setValue('urgent', urgentLevel);
+
+      var newSysId = gr.insert();
+
+      if (newSysId) {
+        data.sys_id = newSysId;
+        data.message = 'Aviso criado com sucesso.';
+      } else {
+        data.error = 'Falha ao inserir o registro.';
+      }
+    } catch (e) {
+      data.error = 'Erro no servidor: ' + e.message;
+      gs.error('Erro no Server Script do widget: ' + e.message);
+    }
+  }
+})();
+
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-23 16:45:28</sys_created_on>
+        <sys_id>de6daecdc3fc3610f78d99cc0501318c</sys_id>
+        <sys_mod_count>21</sys_mod_count>
+        <sys_name>Criando Avisos</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_widget_de6daecdc3fc3610f78d99cc0501318c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-29 19:38:29</sys_updated_on>
+        <template><![CDATA[<div ng-if="!canCreate">
+  <p>Você não tem permissão para criar avisos pelo portal. Apenas visualização está disponível.</p>
+</div>
+
+<form ng-if="canCreate" ng-submit="save()" novalidate>
+  <div class="form-group">
+    <label>Título</label>
+    <input type="text" class="form-control" ng-model="notice" required />
+  </div>
+
+  <div class="form-group">
+    <label>Descrição</label>
+    <textarea class="form-control" ng-model="description" required></textarea>
+  </div>
+
+  <div class="form-group">
+    <label>Nível de urgência</label>
+    <select class="form-control" ng-model="urgent" required>
+      <option value="">Selecione</option>       <option value="1">Baixa</option>
+      <option value="2">Média</option>
+      <option value="3">Alta</option>
+    </select>
+  </div>
+
+  <button type="submit" class="btn btn-primary" ng-disabled="saving">Salvar</button>
+</form>
+]]></template>
+    </sp_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_widget_de6daecdc3fc3610f78d99cc0501318c</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_widget"&gt;&lt;sp_widget action="INSERT_OR_UPDATE"&gt;&lt;category&gt;custom&lt;/category&gt;&lt;client_script&gt;&lt;![CDATA[function aviso($scope) {
+  // inicializações
+  $scope.saving = false;
+  $scope.notice = '';
+  $scope.description = '';
+  
+  // 1. CORREÇÃO: Unificar o nome da variável de urgência para $scope.urgent
+  $scope.urgent = ''; // Corrigido de $scope.urgent_level para $scope.urgent
+
+  // permissões vindas do server (data.*)
+  // 2. CORREÇÃO: Usar o objeto data que é carregado na inicialização
+  $scope.canCreate = $scope.data.canCreate;
+  $scope.canWrite  = $scope.data.canWrite;
+  $scope.canDelete = $scope.data.canDelete;
+  $scope.canRead   = $scope.data.canRead;
+  
+  // Opcional: Para evitar erro se o servidor não retornar, adicione checks:
+  // $scope.canCreate = $scope.data &amp;&amp; $scope.data.canCreate;
+
+  $scope.save = function() {
+    if (!$scope.canCreate) {
+      alert('Você não tem permissão para criar avisos.');
+      return;
+    }
+
+    // validação simples
+    // 3. CORREÇÃO: Verificar se $scope.urgent está preenchido
+    if (!$scope.notice || !$scope.description || !$scope.urgent) {
+      alert('Preencha todos os campos.');
+      return;
+    }
+
+    $scope.saving = true;
+
+    // 4. CORREÇÃO: O Payload deve usar os nomes que o Server Script espera:
+    var payload = {
+      action: 'create',
+      // O Server Script espera 'notice' e 'description'
+      notice: $scope.notice, 
+      description: $scope.description,
+      // O Server Script espera 'urgent'
+      urgent: $scope.urgent // Não precisa de parseInt(), o Server faz o processamento
+    };
+
+    $scope.server.update(payload).then(function() { // Não precisamos da 'response' diretamente
+      $scope.saving = false;
+      
+      // O servidor retorna a mensagem/erro no objeto $scope.data
+      if ($scope.data &amp;&amp; $scope.data.sys_id) {
+        // sucesso: limpa campos e opcionalmente notifica
+        $scope.notice = '';
+        $scope.description = '';
+        $scope.urgent = ''; // Limpando a variável $scope.urgent
+        alert($scope.data.message || 'Aviso criado.');
+      } else if ($scope.data &amp;&amp; $scope.data.error) {
+        alert('Erro: ' + $scope.data.error);
+      } else {
+        console.error('Resposta inesperada do servidor:', $scope.data);
+        alert('Erro inesperado. Veja console.');
+      }
+    }).catch(function(err) {
+      $scope.saving = false;
+      console.error('Erro ao criar registro:', err);
+      alert('Erro ao criar aviso. Veja console.');
+    });
+  };
+}
+]]&gt;&lt;/client_script&gt;&lt;controller_as&gt;c&lt;/controller_as&gt;&lt;css/&gt;&lt;data_table&gt;sp_instance&lt;/data_table&gt;&lt;demo_data/&gt;&lt;description/&gt;&lt;docs/&gt;&lt;field_list/&gt;&lt;has_preview&gt;true&lt;/has_preview&gt;&lt;id&gt;created_avisos&lt;/id&gt;&lt;internal&gt;false&lt;/internal&gt;&lt;link&gt;&lt;![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]&gt;&lt;/link&gt;&lt;name&gt;Criando Avisos&lt;/name&gt;&lt;option_schema/&gt;&lt;public&gt;false&lt;/public&gt;&lt;roles/&gt;&lt;script&gt;&lt;![CDATA[(function() {
+  // Roles (ajuste os nomes se necessário)
+  var rolesManager = ['x_1825945_mock_ski.role_gerente', 'x_1825945_mock_ski.role_monitor'];
+  var roleIntern = 'x_1825945_mock_ski.roles_estagiario';
+
+  // helper: verifica se o usuário tem qualquer uma das roles passadas
+  function hasAnyRole(arr) {
+    for (var i = 0; i &lt; arr.length; i++) {
+      if (gs.hasRole(arr[i])) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  var isManager = hasAnyRole(rolesManager);
+  var isIntern = gs.hasRole(roleIntern);
+
+  // permissões que serão usadas no client
+  data.canCreate = isManager;
+  data.canWrite  = isManager;
+  data.canDelete = isManager;
+  // leitores: gestores ou estagiários podem apenas visualizar
+  data.canRead = isManager || isIntern;
+
+  // se o client requisitou criação, valide permissões e crie
+  if (input &amp;&amp; input.action === 'create') {
+    if (!data.canCreate) {
+      data.error = 'Você não tem permissão para criar avisos.';
+      return;
+    }
+
+    // nome da tabela (ajuste caso necessário)
+    var tableName = 'warning'; // ]]&gt;💡&lt;![CDATA[ Assumindo que este é o nome correto da sua tabela
+
+    try {
+      // 1. CORREÇÃO: Variáveis do INPUT devem usar os nomes corretos do payload
+      // O Client Script envia 'notice', 'description' e 'urgent' no payload.
+      var notice = (input.notice || '').toString(); // Mapeia title de input.notice
+      var description = (input.description || '').toString();
+      var urgencyValue = (input.urgent || '1').toString(); // Mapeia urgência de input.urgent
+
+      if (!notice || !description) { // Usando 'notice' e não 'title'
+        data.error = 'Título e descrição são obrigatórios.';
+        return;
+      }
+
+      var gr = new GlideRecord(tableName);
+      gr.initialize();
+
+      // 2. CORREÇÃO: Mapeamento dos campos do GlideRecord
+      // Os nomes dos campos ('title', 'description') devem corresponder ao schema da sua tabela.
+      gr.setValue('title', notice); // Salvando o valor do input.notice no campo 'title'
+      gr.setValue('description', description);
+
+      // 3. CORREÇÃO DE LÓGICA: O valor da urgência vem do input, não do gr.getValue()
+      // O gr.getValue('urgent') daria null, pois o registro ainda não foi inserido.
+      
+      // Processamento da urgência (ajustado para usar urgencyValue do input)
+      var rawUrg = urgencyValue.toLowerCase().trim(); // Ex: '1', '2' ou '3'
+    
+      // 4. CORREÇÃO: O mapeamento de string 'alta'/'média'/'baixa' está correto, 
+      // mas você deve USAR o valor gerado para salvar no campo 'urgent' da tabela.
+      var urgentLevel = 'baixa'; // Mapeado para 'baixa', 'média', ou 'alta'
+      
+      if (rawUrg === '3') { // 3 = Alta
+        urgentLevel = 'alta';
+      } else if (rawUrg === '2') { // 2 = Média
+        urgentLevel = 'média';
+      } else { // 1 = Baixa (ou qualquer outro valor)
+        urgentLevel = 'baixa';
+      }
+
+      // 5. CORREÇÃO: Salvar o valor processado ('alta', 'média', 'baixa') no campo 'urgent'
+      // O nome do campo 'urgent' deve corresponder ao da sua tabela.
+      gr.setValue('urgent', urgentLevel);
+
+      var newSysId = gr.insert();
+
+      if (newSysId) {
+        data.sys_id = newSysId;
+        data.message = 'Aviso criado com sucesso.';
+      } else {
+        data.error = 'Falha ao inserir o registro.';
+      }
+    } catch (e) {
+      data.error = 'Erro no servidor: ' + e.message;
+      gs.error('Erro no Server Script do widget: ' + e.message);
+    }
+  }
+})();
+
+]]&gt;&lt;/script&gt;&lt;servicenow&gt;false&lt;/servicenow&gt;&lt;sys_class_name&gt;sp_widget&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-23 16:45:28&lt;/sys_created_on&gt;&lt;sys_id&gt;de6daecdc3fc3610f78d99cc0501318c&lt;/sys_id&gt;&lt;sys_mod_count&gt;21&lt;/sys_mod_count&gt;&lt;sys_name&gt;Criando Avisos&lt;/sys_name&gt;&lt;sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Mock SkillUp"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_widget_de6daecdc3fc3610f78d99cc0501318c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-29 19:38:29&lt;/sys_updated_on&gt;&lt;template&gt;&lt;![CDATA[&lt;div ng-if="!canCreate"&gt;
+  &lt;p&gt;Você não tem permissão para criar avisos pelo portal. Apenas visualização está disponível.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;form ng-if="canCreate" ng-submit="save()" novalidate&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label&gt;Título&lt;/label&gt;
+    &lt;input type="text" class="form-control" ng-model="notice" required /&gt;
+  &lt;/div&gt;
+
+  &lt;div class="form-group"&gt;
+    &lt;label&gt;Descrição&lt;/label&gt;
+    &lt;textarea class="form-control" ng-model="description" required&gt;&lt;/textarea&gt;
+  &lt;/div&gt;
+
+  &lt;div class="form-group"&gt;
+    &lt;label&gt;Nível de urgência&lt;/label&gt;
+    &lt;select class="form-control" ng-model="urgent" required&gt;
+      &lt;option value=""&gt;Selecione&lt;/option&gt;       &lt;option value="1"&gt;Baixa&lt;/option&gt;
+      &lt;option value="2"&gt;Média&lt;/option&gt;
+      &lt;option value="3"&gt;Alta&lt;/option&gt;
+    &lt;/select&gt;
+  &lt;/div&gt;
+
+  &lt;button type="submit" class="btn btn-primary" ng-disabled="saving"&gt;Salvar&lt;/button&gt;
+&lt;/form&gt;
+]]&gt;&lt;/template&gt;&lt;/sp_widget&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1572813580</payload_hash>
+        <record_name>Criando Avisos</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-29 19:38:29</sys_created_on>
+        <sys_id>cbb6a28bc37cbe10f78d99cc05013180</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a317a99780000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-29 19:38:29</sys_updated_on>
+        <type>Widget</type>
+        <update_guid>83b6a28b377cbe10f6bc046192cc4680</update_guid>
+        <update_guid_history>83b6a28b377cbe10f6bc046192cc4680:1572813580,27d126c7977cbe1061314263a6d43f78:1457046278,25d06a0b637cbe10475c15f1c7ff8c5f:-2122586940,6ccfd64ba93cbe10b2b26e1527280d68:1737982310,26e0d603583cbe10475c6b85b9b6c18b:-1767587575,8bb595cb1bf4be107c16b4e3dd57fc78:-1216067926,679515cbaff4be1051eef633d4c99a55:1013862422,9394114bedf4be104feae81970387f6a:-1157461890,f154510ba6f4be10cac69ec6433c5c28:-1205854450,625359c71cf4be105ca32565ff0903e0:1451825318,3982e9bede347e101ae13c8fd40cbe72:-1567220860,949dd53a24347e10f7026826491ad4ce:-2018061549,ccbc91f6b8347e100d2dbc5bfa7a58d2:-1652567539,cb5c5db6e8347e10ac3b2b451224ed77:-1668078625,be3f8389b2b07610548bfb39f6a2baea:-2140766674,4d9e8f4985b0761052b7570d835a0280:-745046257,f6adc7c53fb07610cda71b40bbe7679e:2091504661,288b8b4155b07610e898b7facb9a9173:-477195537,862b038141b0761071a6aa99bec0a1ab:1227613003,f7aa4341e9b07610a5b29694f13d02cc:819869842,d7068b8d147076107396446f5de8ae83:-1092675409,8e95038daf7076105db7812ae75b48a7:273086238</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Criando Avisos">24d7b8efc3f83210f78d99cc05013144</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-31 00:50:51</sys_created_on>
+        <sys_db_object display_value="" name="sp_widget">sp_widget</sys_db_object>
+        <sys_id>6a858f2c438049aca1d0f1dd07e47690</sys_id>
+        <sys_metadata>de6daecdc3fc3610f78d99cc0501318c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Criando Avisos</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_widget_de6daecdc3fc3610f78d99cc0501318c</sys_update_name>
+        <sys_update_version display_value="sp_widget_de6daecdc3fc3610f78d99cc0501318c">cbb6a28bc37cbe10f78d99cc05013180</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-31 00:50:51</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

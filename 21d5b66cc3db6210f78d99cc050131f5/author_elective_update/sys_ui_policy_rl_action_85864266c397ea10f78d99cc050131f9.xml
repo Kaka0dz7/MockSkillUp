@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_rl_action">
+    <sys_ui_policy_rl_action action="DELETE">
+        <list>x_1825945_mock_ski_progresso.x_1825945_mock_ski_team</list>
+        <sys_class_name>sys_ui_policy_rl_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-14 14:27:05</sys_created_on>
+        <sys_id>85864266c397ea10f78d99cc050131f9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_1825945_mock_ski_progresso.x_1825945_mock_ski_team</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sys_ui_policy_rl_action_85864266c397ea10f78d99cc050131f9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-14 14:29:17</sys_updated_on>
+        <ui_policy display_value="Apenas Estagiários">19658ae2c397ea10f78d99cc050131bb</ui_policy>
+        <visible>true</visible>
+    </sys_ui_policy_rl_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sys_ui_policy_rl_action_85864266c397ea10f78d99cc050131f9</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_rl_action"><sys_ui_policy_rl_action action="INSERT_OR_UPDATE"><list>x_1825945_mock_ski_progresso.x_1825945_mock_ski_team</list><sys_class_name>sys_ui_policy_rl_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-14 14:27:05</sys_created_on><sys_id>85864266c397ea10f78d99cc050131f9</sys_id><sys_mod_count>1</sys_mod_count><sys_name>x_1825945_mock_ski_progresso.x_1825945_mock_ski_team</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sys_ui_policy_rl_action_85864266c397ea10f78d99cc050131f9</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-14 14:29:17</sys_updated_on><ui_policy display_value="Apenas Estagiários">19658ae2c397ea10f78d99cc050131bb</ui_policy><visible>true</visible></sys_ui_policy_rl_action></record_update>]]></payload>
+        <payload_hash>627378405</payload_hash>
+        <record_name>x_1825945_mock_ski_progresso.x_1825945_mock_ski_team</record_name>
+        <reverted_from/>
+        <source>81e53e6cc3db6210f78d99cc0501311e</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-14 14:29:17</sys_created_on>
+        <sys_id>342702a6c397ea10f78d99cc050131f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198a8fc338b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-14 14:29:17</sys_updated_on>
+        <type>UI Policy Related List Action</type>
+        <update_guid>f82702a6d997ea109778a51df88ee3f8</update_guid>
+        <update_guid_history>f82702a6d997ea109778a51df88ee3f8:627378405,60a606662a97ea103025c3f5a3bc0b01:1085851890</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-20 14:37:30</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_rl_action">sys_ui_policy_rl_action</sys_db_object>
+        <sys_id>93ecb00fc8bf487aae62ff7d8ec539c4</sys_id>
+        <sys_metadata>85864266c397ea10f78d99cc050131f9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1825945_mock_ski_progresso.x_1825945_mock_ski_team</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_rl_action_85864266c397ea10f78d99cc050131f9</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_rl_action_85864266c397ea10f78d99cc050131f9">342702a6c397ea10f78d99cc050131f9</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-20 14:37:30</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

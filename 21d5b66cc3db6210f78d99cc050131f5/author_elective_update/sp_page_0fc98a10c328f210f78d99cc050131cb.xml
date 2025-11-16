@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page">
+    <sp_page action="DELETE">
+        <category>custom</category>
+        <css>$banner-768-svg : "d9bc1319533130101865ddeeff7b12ba.iix";&#13;
+&#13;
+main.body {&#13;
+  padding-top: 0rem !important;&#13;
+}&#13;
+&#13;
+/* Padding for container after banner image */&#13;
+.padding-top {&#13;
+  padding-top: 2.4rem;&#13;
+}&#13;
+&#13;
+/* Padding bottom after each widget */&#13;
+.child-b-margin &gt; span &gt; div &gt; *{&#13;
+  margin-bottom: 2.4rem;&#13;
+}&#13;
+&#13;
+.mobile-banner {&#13;
+  background-position: right bottom !important;&#13;
+}&#13;
+&#13;
+/* Max width for Containers to stay in view port*/&#13;
+.container {&#13;
+  max-width: 100%;&#13;
+}&#13;
+&#13;
+@media (max-width: 48em) {&#13;
+  .ng-scope.mobile-banner {&#13;
+    background-image:url($banner-768-svg) !important;&#13;
+    background-repeat: no-repeat;&#13;
+    background-size: cover;&#13;
+  }&#13;
+  .child-b-margin &gt; span &gt; div &gt; *{&#13;
+    margin-bottom: 1.6rem;&#13;
+  }&#13;
+  .padding-right {&#13;
+    padding-right: 0rem;&#13;
+  }&#13;
+   .padding-top {&#13;
+    padding-top: 1.6rem;&#13;
+  }&#13;
+}&#13;
+&#13;
+@media (max-width : 62em) {&#13;
+  .container {&#13;
+    width : 100%;&#13;
+  }&#13;
+  .col-md-4 {&#13;
+    width : 100%&#13;
+  }&#13;
+  .col-md-8 {&#13;
+    width : 100%&#13;
+  }&#13;
+  .left-column{&#13;
+    padding-left: 2.4rem;&#13;
+    padding-right: 2.4rem;	&#13;
+  }	&#13;
+  .right-column{&#13;
+    padding-left: 2.4rem;&#13;
+    padding-right: 2.4rem;	&#13;
+  }&#13;
+}&#13;
+&#13;
+@media (min-width: 62em) {	&#13;
+  .container {	&#13;
+    padding-left: 1.2rem;	&#13;
+    padding-right: 1.2rem;	&#13;
+  }	&#13;
+  .left-column{&#13;
+    padding-right: 0rem;	&#13;
+  }	&#13;
+  .right-column{&#13;
+    padding-left: 2.4rem;&#13;
+    padding-right: 1.6rem;&#13;
+  }	&#13;
+}</css>
+        <draft>false</draft>
+        <dynamic_title_structure/>
+        <human_readable_url_structure/>
+        <id>copy_of_ec_home_1</id>
+        <internal>false</internal>
+        <omit_watcher>false</omit_watcher>
+        <public>false</public>
+        <roles/>
+        <seo_script/>
+        <short_description>An employee's one stop shop to get help.</short_description>
+        <sys_class_name>sp_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 18:13:04</sys_created_on>
+        <sys_id>0fc98a10c328f210f78d99cc050131cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>copy_of_ec_home_1</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_page_0fc98a10c328f210f78d99cc050131cb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 18:13:04</sys_updated_on>
+        <title>Copy of Employee Center Homepage (1)</title>
+        <use_seo_script>false</use_seo_script>
+    </sp_page>
+    <sys_translated_text action="DELETE" query="documentkey=0fc98a10c328f210f78d99cc050131cb"/>
+    <sys_translated_text action="DELETE">
+        <documentkey>0fc98a10c328f210f78d99cc050131cb</documentkey>
+        <fieldname>dynamic_title_structure</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 18:13:04</sys_created_on>
+        <sys_id>dbc98250c328f210f78d99cc050131b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 18:13:04</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>0fc98a10c328f210f78d99cc050131cb</documentkey>
+        <fieldname>short_description</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 18:13:04</sys_created_on>
+        <sys_id>03c98a10c328f210f78d99cc050131cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 18:13:04</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value>An employee's one stop shop to get help.</value>
+    </sys_translated_text>
+    <sys_translated_text action="DELETE">
+        <documentkey>0fc98a10c328f210f78d99cc050131cb</documentkey>
+        <fieldname>title</fieldname>
+        <language>pt</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 18:13:04</sys_created_on>
+        <sys_id>1fc98250c328f210f78d99cc050131ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 18:13:04</sys_updated_on>
+        <tablename>sp_page</tablename>
+        <value>Copy of Employee Center Homepage (1)</value>
+    </sys_translated_text>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_page_0fc98a10c328f210f78d99cc050131cb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page"><sp_page action="INSERT_OR_UPDATE"><category>custom</category><css>$banner-768-svg : "d9bc1319533130101865ddeeff7b12ba.iix";&#13;
+&#13;
+main.body {&#13;
+  padding-top: 0rem !important;&#13;
+}&#13;
+&#13;
+/* Padding for container after banner image */&#13;
+.padding-top {&#13;
+  padding-top: 2.4rem;&#13;
+}&#13;
+&#13;
+/* Padding bottom after each widget */&#13;
+.child-b-margin &gt; span &gt; div &gt; *{&#13;
+  margin-bottom: 2.4rem;&#13;
+}&#13;
+&#13;
+.mobile-banner {&#13;
+  background-position: right bottom !important;&#13;
+}&#13;
+&#13;
+/* Max width for Containers to stay in view port*/&#13;
+.container {&#13;
+  max-width: 100%;&#13;
+}&#13;
+&#13;
+@media (max-width: 48em) {&#13;
+  .ng-scope.mobile-banner {&#13;
+    background-image:url($banner-768-svg) !important;&#13;
+    background-repeat: no-repeat;&#13;
+    background-size: cover;&#13;
+  }&#13;
+  .child-b-margin &gt; span &gt; div &gt; *{&#13;
+    margin-bottom: 1.6rem;&#13;
+  }&#13;
+  .padding-right {&#13;
+    padding-right: 0rem;&#13;
+  }&#13;
+   .padding-top {&#13;
+    padding-top: 1.6rem;&#13;
+  }&#13;
+}&#13;
+&#13;
+@media (max-width : 62em) {&#13;
+  .container {&#13;
+    width : 100%;&#13;
+  }&#13;
+  .col-md-4 {&#13;
+    width : 100%&#13;
+  }&#13;
+  .col-md-8 {&#13;
+    width : 100%&#13;
+  }&#13;
+  .left-column{&#13;
+    padding-left: 2.4rem;&#13;
+    padding-right: 2.4rem;	&#13;
+  }	&#13;
+  .right-column{&#13;
+    padding-left: 2.4rem;&#13;
+    padding-right: 2.4rem;	&#13;
+  }&#13;
+}&#13;
+&#13;
+@media (min-width: 62em) {	&#13;
+  .container {	&#13;
+    padding-left: 1.2rem;	&#13;
+    padding-right: 1.2rem;	&#13;
+  }	&#13;
+  .left-column{&#13;
+    padding-right: 0rem;	&#13;
+  }	&#13;
+  .right-column{&#13;
+    padding-left: 2.4rem;&#13;
+    padding-right: 1.6rem;&#13;
+  }	&#13;
+}</css><draft>false</draft><dynamic_title_structure/><human_readable_url_structure/><id>copy_of_ec_home_1</id><internal>false</internal><omit_watcher>false</omit_watcher><public>false</public><roles/><seo_script/><short_description>An employee's one stop shop to get help.</short_description><sys_class_name>sp_page</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-08 18:13:04</sys_created_on><sys_id>0fc98a10c328f210f78d99cc050131cb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>copy_of_ec_home_1</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sp_page_0fc98a10c328f210f78d99cc050131cb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-08 18:13:04</sys_updated_on><title>Copy of Employee Center Homepage (1)</title><use_seo_script>false</use_seo_script></sp_page><sys_translated_text action="delete_multiple" query="documentkey=0fc98a10c328f210f78d99cc050131cb"/><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>0fc98a10c328f210f78d99cc050131cb</documentkey><fieldname>dynamic_title_structure</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-08 18:13:04</sys_created_on><sys_id>dbc98250c328f210f78d99cc050131b0</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-08 18:13:04</sys_updated_on><tablename>sp_page</tablename><value/></sys_translated_text><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>0fc98a10c328f210f78d99cc050131cb</documentkey><fieldname>short_description</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-08 18:13:04</sys_created_on><sys_id>03c98a10c328f210f78d99cc050131cd</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-08 18:13:04</sys_updated_on><tablename>sp_page</tablename><value>An employee's one stop shop to get help.</value></sys_translated_text><sys_translated_text action="INSERT_OR_UPDATE"><documentkey>0fc98a10c328f210f78d99cc050131cb</documentkey><fieldname>title</fieldname><language>pt</language><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-08 18:13:04</sys_created_on><sys_id>1fc98250c328f210f78d99cc050131ae</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-08 18:13:04</sys_updated_on><tablename>sp_page</tablename><value>Copy of Employee Center Homepage (1)</value></sys_translated_text></record_update>]]></payload>
+        <payload_hash>-396831789</payload_hash>
+        <record_name>copy_of_ec_home_1</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 18:13:04</sys_created_on>
+        <sys_id>93c98250c328f210f78d99cc050131b2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199c506d8640000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 18:13:04</sys_updated_on>
+        <type>Page</type>
+        <update_guid>1bc98250d528f210699f0f7ebf02e1b1</update_guid>
+        <update_guid_history>1bc98250d528f210699f0f7ebf02e1b1:-396831789,5bc982503a28f2109df7600439a88daf:278013332,c3c982507d28f2100724769f77be16ad:47760973</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="copy_of_ec_home_1">d0b6d650c368f210f78d99cc050131b8</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 19:09:24</sys_created_on>
+        <sys_db_object display_value="" name="sp_page">sp_page</sys_db_object>
+        <sys_id>24c74a4370eb4c48ac7fd6a4f773ba24</sys_id>
+        <sys_metadata>0fc98a10c328f210f78d99cc050131cb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>copy_of_ec_home_1</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_page_0fc98a10c328f210f78d99cc050131cb</sys_update_name>
+        <sys_update_version display_value="sp_page_0fc98a10c328f210f78d99cc050131cb">93c98250c328f210f78d99cc050131b2</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 19:09:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

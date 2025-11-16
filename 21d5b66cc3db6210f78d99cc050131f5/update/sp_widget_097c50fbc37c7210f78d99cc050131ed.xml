@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function($scope) {
+  var c = this;
+
+  $scope.inputTitle = "";
+  $scope.inputDesc  = "";
+	$scope.inputUrg = "";
+  // $scope.inputUrg   = ""; // opcional: 'alta' | 'media' | 'baixa'
+
+  $scope.createRecord = function () {
+    $scope.data.action   = 'create_warning';
+    $scope.data.newTitle = $scope.inputTitle;
+    $scope.data.newDesc  = $scope.inputDesc;
+		$scope.data.newUrg = $scope.inputUrg;
+    // $scope.data.newUrg   = $scope.inputUrg; // opcional
+
+    $scope.server.update();
+  };
+};
+]]></client_script>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>true</has_preview>
+        <id>criando_avisos</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Criando Avisos</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  // (Opcional) listar algo para exibir no widget
+  var gr = new GlideRecord('x_1825945_mock_ski_notice');
+  gr.orderByDesc('sys_created_on');
+  gr.query();
+  data.lastNotice = gr.next() ? {
+    title: gr.getValue('notice'),
+    desc: gr.getValue('description'),
+    urgency: gr.getValue('urgent'),
+    sysId: gr.getValue('sys_id')
+  } : null;
+
+  // Criação de UM registro com notice + description (e opcional: urgent)
+  if (input && input.action === 'create_warning') {
+    var title = (input.newTitle || '').toString().trim();
+    var desc  = (input.newDesc  || '').toString().trim();
+    // (Opcional) validar urgent se vier do client: 'alta' | 'media' | 'baixa'
+    var urg   = (input.newUrg   || 'alta' | 'media' | 'baixa').toString().trim();
+
+    if (!title) {
+      data.createResult = { success: false, message: 'Título (notice) é obrigatório.' };
+      return;
+    }
+    if (!desc) {
+      data.createResult = { success: false, message: 'Descrição (description) é obrigatória.' };
+      return;
+    }
+
+    var newGr = new GlideRecord('x_1825945_mock_ski_notice');
+    newGr.initialize();
+    newGr.setValue('notice', title);
+    newGr.setValue('description', desc);
+
+    // Descomente se quiser salvar a urgência também (choice: alta | media | baixa)
+     if (urg) newGr.setValue('urgent', urg);
+
+    var sysId = newGr.insert();
+
+    data.createResult = {
+      success: true,
+      sys_id: sysId
+    };
+  }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-31 17:30:07</sys_created_on>
+        <sys_id>097c50fbc37c7210f78d99cc050131ed</sys_id>
+        <sys_mod_count>71</sys_mod_count>
+        <sys_name>Criando Avisos</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_widget_097c50fbc37c7210f78d99cc050131ed</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-15 21:59:33</sys_updated_on>
+        <template><![CDATA[<div class="myContainer" ng-controller="api.controller as c">
+  <h2>Criar aviso</h2>
+
+  <label for="titleInput">Título:</label>
+  <input id="titleInput" type="text" ng-model="inputTitle" />
+
+  <br /><br />
+
+  <label for="descInput">Description:</label>
+  <input id="descInput" rows="4" ng-model="inputDesc" />
+
+  <br /><br />
+  <label for="urgInput">Urgent:</label>
+  <select id="urgInput" ng-model="inputUrg">
+    <option value="">(selecionar)</option>
+    <option value="alta">alta</option>
+    <option value="media">media</option>
+    <option value="baixa">baixa</option>
+  </select>
+  
+
+  <br /><br />
+  <button type="button" ng-click="createRecord()">Criar registro</button>
+
+  <div style="margin-top:12px">
+    <p ng-if="c.data.createResult && c.data.createResult.success">
+      Criado com sys_id: {{ c.data.createResult.sys_id }}
+    </p>
+    <p ng-if="c.data.createResult && !c.data.createResult.success" style="color:#c00">
+      Erro: {{ c.data.createResult.message }}
+    </p>
+  </div>
+</div>
+]]></template>
+    </sp_widget>
+</record_update>

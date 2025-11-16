@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>true</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allow delete for records in x_1825945_mock_ski_notice, for users with role x_1825945_mock_ski.role_monitor, and if the ACL script returns true.</description>
+        <local_or_existing>Local</local_or_existing>
+        <name>x_1825945_mock_ski_notice</name>
+        <operation display_value="delete">delete</operation>
+        <script><![CDATA[// ACL (script) — permite edição se:
+// 1) o registro foi criado pelo próprio usuário atual (owner), OU
+// 2) o usuário que criou o registro NÃO tiver a role de Manager.
+
+(function() {
+    // nome (string) do usuário que criou o registro
+    var criadoPor = current.sys_created_by;
+
+    // se o usuário atual é o criador -> permitir
+    if (criadoPor === gs.getUserName()) {
+        answer = true;
+        return;
+    }
+
+    // tenta carregar o usuário que criou o registro
+    var criador = new GlideRecord('sys_user');
+    if (!criador.get('user_name', criadoPor)) {
+        // não encontrou o usuário criador -> negar por segurança (ou ajuste conforme a política)
+        answer = false;
+        return;
+    }
+
+    // nome exato da role; ajuste para o nome correto da sua role no sistema
+    var roleName = 'x_1825945_mock_ski.role_gerente';
+
+    // checa se existe um registro em sys_user_has_role ligando esse usuário a essa role
+    var sr = new GlideRecord('sys_user_has_role');
+    sr.addQuery('user', criador.sys_id);
+    // pode ser 'role.name' se você quiser comparar pelo campo name da role
+    sr.addQuery('role.name', roleName);
+    sr.query();
+
+    var criadorTemRoleManager = sr.hasNext();
+
+    // permitir se o criador NÃO for Manager
+    answer = !criadorTemRoleManager;
+})();
+]]></script>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-23 17:42:52</sys_created_on>
+        <sys_id>87e2f4e3c3843210f78d99cc0501314a</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>x_1825945_mock_ski_notice</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sys_security_acl_87e2f4e3c3843210f78d99cc0501314a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 21:11:16</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="02b74cb4c393a210f78d99cc0501316c" label="certificates" max_length="40" name="x_1825945_mock_ski_certificados" type="collection">
+        <element label="Course" mandatory="true" max_length="32" name="course" reference="x_1825945_mock_ski_courses" type="reference"/>
+        <element label="Anexo" max_length="40" name="anexo" type="file_attachment"/>
+        <element label="Dada de Emissão" max_length="40" name="dada_de_emissao" type="glide_date"/>
+        <element label="Quantidade de horas" mandatory="true" max_length="40" name="quantidade_de_horas" type="glide_duration"/>
+        <element label="Estagiário" mandatory="true" max_length="32" name="estagiario" reference="x_1825945_mock_ski_team" type="reference"/>
+        <index name="index">
+            <element name="course"/>
+        </index>
+        <index name="index2">
+            <element name="estagiario"/>
+        </index>
+    </element>
+</database>

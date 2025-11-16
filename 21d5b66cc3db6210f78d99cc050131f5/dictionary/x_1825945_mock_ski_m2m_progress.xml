@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="9cdab46cc3af2650f78d99cc050131e5" label="Progress" max_length="40" name="x_1825945_mock_ski_m2m_progress" type="collection">
+        <element attributes="encode_utf8=false" label="Courses" max_length="32" name="x_1825945_mock_ski_courses" reference="x_1825945_mock_ski_courses" type="reference"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Em progresso" value="em progresso"/>
+                <element inactive_on_update="false" label="Concluído" value="concluído"/>
+                <element inactive_on_update="false" label="Cancelado" value="cancelado"/>
+                <element inactive_on_update="false" label="Aberto" value="aberto"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Estagiário" max_length="32" name="x_1825945_mock_ski_team" reference="x_1825945_mock_ski_team" reference_qual="cargo=estagiario^EQ" reference_qual_condition="cargo=estagiario^EQ" type="reference"/>
+        <index name="index">
+            <element name="x_1825945_mock_ski_courses"/>
+        </index>
+        <index name="index2">
+            <element name="x_1825945_mock_ski_team"/>
+        </index>
+    </element>
+</database>

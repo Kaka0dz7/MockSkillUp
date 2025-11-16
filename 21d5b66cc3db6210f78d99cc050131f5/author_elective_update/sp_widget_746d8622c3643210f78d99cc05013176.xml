@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="DELETE">
+        <category>custom</category>
+        <client_script><![CDATA[function tabela($scope, spUtil) {
+    $scope.dataLoaded = false;
+
+    spUtil.addTrivialMessageListener($scope, function(event, data) {
+        if (event === 'record.updated') {
+            $scope.server.update().then(function(response) {
+                $scope.data.records = response.data.records;
+            });
+        }
+    });
+
+    $scope.$on('data_table.reload', function table() {
+        $scope.server.update().then(function(response) {
+            $scope.data.records = response.data.records;
+        });
+    });
+
+    $scope.dataLoaded = true;
+}]]></client_script>
+        <controller_as>c</controller_as>
+        <css>body {
+    font-family: Arial;
+    padding: 20px;
+  }
+
+  .widget {
+    width: 260px;             /* ajuste a largura */
+    border: 2px solid #333;   /* borda externa grossa */
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  /* cabeçalho com duas colunas: título (flex) + urgência (fixa) */
+  .widget-header {
+    display: grid;
+    grid-template-columns: 1fr 120px; /* 120px para coluna 'urgência' — ajuste se quiser */
+    align-items: center;
+    border-bottom: 2px solid #333; /* linha separadora forte como na imagem */
+    background: #f8f8f8;           /* leve fundo para o cabeçalho */
+  }
+
+  .title {
+    padding: 8px 12px;
+    font-weight: 700;
+    font-size: 16px;
+    border-right: 1px solid #bbb;  /* separador vertical fino entre título e área */
+  }
+
+  .urgency {
+    padding: 6px 10px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  /* corpo do aviso grande com espaço interno */
+  .widget-body {
+    padding: 18px 12px;
+    min-height: 120px; /* altura mínima — ajuste conforme necessidade */
+    line-height: 1.4;
+  }
+
+  /* variações para urgência (opcional) */
+  .urgency.low   { color: #155724; background: #e6f4ea; }
+  .urgency.medium{ color: #856404; background: #fff3cd; }
+  .urgency.high  { color: #721c24; background: #f8d7da; }
+
+  /* responsivo: reduz largura em telas pequenas */
+  @media (max-width: 480px) {
+    .widget { width: 100%; }
+    .widget-header { grid-template-columns: 1fr 90px; }
+  }
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>true</has_preview>
+        <id/>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>Copy of Aviso</name>
+        <option_schema/>
+        <public>false</public>
+        <roles>x_1825945_mock_ski.role_gerente,x_1825945_mock_ski.role_monitor,x_1825945_mock_ski.roles_estagiario</roles>
+        <script><![CDATA[(function table() {
+    data.records = [];
+    var gr = new GlideRecord('x_1825945_mock_ski_notice');
+    gr.orderBy();
+    gr.query();
+
+    while (gr.next()) {
+        data.records.push({
+            sys_id: gr.getUniqueValue(),
+            notice: gr.getValue('notice'),
+            description: gr.getValue('description'),
+            urgent: gr.getValue('urgent')
+        });
+    }
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-15 18:15:04</sys_created_on>
+        <sys_id>746d8622c3643210f78d99cc05013176</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>Copy of Aviso</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_widget_746d8622c3643210f78d99cc05013176</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-15 19:54:54</sys_updated_on>
+        <template><![CDATA[<div>
+  <title>Widget de Avisos</title>
+<body>
+
+<div class="widget">
+  <div class="widget-header">
+    <div class="title"><script>
+     {{r.notice}} </script></div>
+    <div class="urgency high"><script>
+      {{urgent}}
+      </script></div>
+  </div>
+
+  <div class="widget-body">
+    <script>
+      {{r.description}}
+    </script> 
+  </div>
+</div>
+
+</body>
+</div>
+<div ng-if="data.records.length > 0">
+  <table class="table table-striped">
+  </table>
+</div>
+
+<div ng-if="data.records.length == 0">
+  <p>Nenhum registro encontrado.</p>
+</div>]]></template>
+    </sp_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_widget_746d8622c3643210f78d99cc05013176</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_widget"&gt;&lt;sp_widget action="INSERT_OR_UPDATE"&gt;&lt;category&gt;custom&lt;/category&gt;&lt;client_script&gt;&lt;![CDATA[function tabela($scope, spUtil) {
+    $scope.dataLoaded = false;
+
+    spUtil.addTrivialMessageListener($scope, function(event, data) {
+        if (event === 'record.updated') {
+            $scope.server.update().then(function(response) {
+                $scope.data.records = response.data.records;
+            });
+        }
+    });
+
+    $scope.$on('data_table.reload', function table() {
+        $scope.server.update().then(function(response) {
+            $scope.data.records = response.data.records;
+        });
+    });
+
+    $scope.dataLoaded = true;
+}]]&gt;&lt;/client_script&gt;&lt;controller_as&gt;c&lt;/controller_as&gt;&lt;css&gt;body {
+    font-family: Arial;
+    padding: 20px;
+  }
+
+  .widget {
+    width: 260px;             /* ajuste a largura */
+    border: 2px solid #333;   /* borda externa grossa */
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  /* cabeçalho com duas colunas: título (flex) + urgência (fixa) */
+  .widget-header {
+    display: grid;
+    grid-template-columns: 1fr 120px; /* 120px para coluna 'urgência' — ajuste se quiser */
+    align-items: center;
+    border-bottom: 2px solid #333; /* linha separadora forte como na imagem */
+    background: #f8f8f8;           /* leve fundo para o cabeçalho */
+  }
+
+  .title {
+    padding: 8px 12px;
+    font-weight: 700;
+    font-size: 16px;
+    border-right: 1px solid #bbb;  /* separador vertical fino entre título e área */
+  }
+
+  .urgency {
+    padding: 6px 10px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  /* corpo do aviso grande com espaço interno */
+  .widget-body {
+    padding: 18px 12px;
+    min-height: 120px; /* altura mínima — ajuste conforme necessidade */
+    line-height: 1.4;
+  }
+
+  /* variações para urgência (opcional) */
+  .urgency.low   { color: #155724; background: #e6f4ea; }
+  .urgency.medium{ color: #856404; background: #fff3cd; }
+  .urgency.high  { color: #721c24; background: #f8d7da; }
+
+  /* responsivo: reduz largura em telas pequenas */
+  @media (max-width: 480px) {
+    .widget { width: 100%; }
+    .widget-header { grid-template-columns: 1fr 90px; }
+  }
+&lt;/css&gt;&lt;data_table&gt;sp_instance&lt;/data_table&gt;&lt;demo_data/&gt;&lt;description/&gt;&lt;docs/&gt;&lt;field_list/&gt;&lt;has_preview&gt;true&lt;/has_preview&gt;&lt;id/&gt;&lt;internal&gt;false&lt;/internal&gt;&lt;link&gt;&lt;![CDATA[function link(scope, element, attrs, controller) {  }]]&gt;&lt;/link&gt;&lt;name&gt;Copy of Aviso&lt;/name&gt;&lt;option_schema/&gt;&lt;public&gt;false&lt;/public&gt;&lt;roles&gt;x_1825945_mock_ski.role_gerente,x_1825945_mock_ski.role_monitor,x_1825945_mock_ski.roles_estagiario&lt;/roles&gt;&lt;script&gt;&lt;![CDATA[(function table() {
+    data.records = [];
+    var gr = new GlideRecord('x_1825945_mock_ski_notice');
+    gr.orderBy();
+    gr.query();
+
+    while (gr.next()) {
+        data.records.push({
+            sys_id: gr.getUniqueValue(),
+            notice: gr.getValue('notice'),
+            description: gr.getValue('description'),
+            urgent: gr.getValue('urgent')
+        });
+    }
+})();]]&gt;&lt;/script&gt;&lt;servicenow&gt;false&lt;/servicenow&gt;&lt;sys_class_name&gt;sp_widget&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-15 18:15:04&lt;/sys_created_on&gt;&lt;sys_id&gt;746d8622c3643210f78d99cc05013176&lt;/sys_id&gt;&lt;sys_mod_count&gt;15&lt;/sys_mod_count&gt;&lt;sys_name&gt;Copy of Aviso&lt;/sys_name&gt;&lt;sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Mock SkillUp"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_widget_746d8622c3643210f78d99cc05013176&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-15 19:54:54&lt;/sys_updated_on&gt;&lt;template&gt;&lt;![CDATA[&lt;div&gt;
+  &lt;title&gt;Widget de Avisos&lt;/title&gt;
+&lt;body&gt;
+
+&lt;div class="widget"&gt;
+  &lt;div class="widget-header"&gt;
+    &lt;div class="title"&gt;&lt;script&gt;
+     {{r.notice}} &lt;/script&gt;&lt;/div&gt;
+    &lt;div class="urgency high"&gt;&lt;script&gt;
+      {{urgent}}
+      &lt;/script&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="widget-body"&gt;
+    &lt;script&gt;
+      {{r.description}}
+    &lt;/script&gt; 
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/div&gt;
+&lt;div ng-if="data.records.length &gt; 0"&gt;
+  &lt;table class="table table-striped"&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
+
+&lt;div ng-if="data.records.length == 0"&gt;
+  &lt;p&gt;Nenhum registro encontrado.&lt;/p&gt;
+&lt;/div&gt;]]&gt;&lt;/template&gt;&lt;/sp_widget&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-939970910</payload_hash>
+        <record_name>Copy of Aviso</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-15 19:54:54</sys_created_on>
+        <sys_id>0b34a2a2c3e43210f78d99cc0501313a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199e97099150000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-15 19:54:54</sys_updated_on>
+        <type>Widget</type>
+        <update_guid>cf34a2a250e43210832bd8a827d15339</update_guid>
+        <update_guid_history>cf34a2a250e43210832bd8a827d15339:-939970910,7943ee227ae43210720288d22015eb18:-558241751,30c2262237e432103958a2749c8a24e4:1166895475,c4a2a2aeb7a432102afc92886cfdb72f:1576781532,7e62aeeeb4a4321014a679ffc7fa4c21:-1268444988,86a0926a1f64321047b9ba7eaf37762c:362952202,4070926a7a643210f8d3c52d1b978825:-1173022290,c6401e2a8c643210d75e93e7d1553c53:-1256613677,412056a6d56432109b1e2e5065d397de:1616419916,a5ff0a2a9c64321033291225fc49d3c3:-1615772757,775f4ea66a643210e373f9876ab572c5:1616419916,3c9e8666996432105291e2a8111c92bd:812524008,d13e06660f643210f4e6cc0d9f92a29d:1169374734,72ed4a666c643210a8a6d76195d32fd8:709455429,b06d86222f64321097c13b0a367c1e79:294575504</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Teste do aviso">d9c59e36c3203210f78d99cc050131b6</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 13:30:11</sys_created_on>
+        <sys_db_object display_value="" name="sp_widget">sp_widget</sys_db_object>
+        <sys_id>9e2db847639f409893ba32e5ffb9dab9</sys_id>
+        <sys_metadata>746d8622c3643210f78d99cc05013176</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Copy of Aviso</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_widget_746d8622c3643210f78d99cc05013176</sys_update_name>
+        <sys_update_version display_value="sp_widget_746d8622c3643210f78d99cc05013176">0b34a2a2c3e43210f78d99cc0501313a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 13:30:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

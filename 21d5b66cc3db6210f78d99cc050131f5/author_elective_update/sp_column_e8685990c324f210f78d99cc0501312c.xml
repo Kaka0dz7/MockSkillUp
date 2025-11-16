@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_column">
+    <sp_column action="DELETE">
+        <class_name>padder-t-md padder-b-md</class_name>
+        <order>1</order>
+        <semantic_tag/>
+        <size/>
+        <size_lg/>
+        <size_sm/>
+        <size_xs>12</size_xs>
+        <sp_row display_value="1">a4685990c324f210f78d99cc0501312a</sp_row>
+        <sys_class_name>sp_column</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 14:37:10</sys_created_on>
+        <sys_id>e8685990c324f210f78d99cc0501312c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_column_e8685990c324f210f78d99cc0501312c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 14:37:10</sys_updated_on>
+    </sp_column>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_column_e8685990c324f210f78d99cc0501312c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_column"><sp_column action="INSERT_OR_UPDATE"><class_name>padder-t-md padder-b-md</class_name><order>1</order><semantic_tag/><size/><size_lg/><size_sm/><size_xs>12</size_xs><sp_row display_value="1">a4685990c324f210f78d99cc0501312a</sp_row><sys_class_name>sp_column</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-08 14:37:10</sys_created_on><sys_id>e8685990c324f210f78d99cc0501312c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sp_column_e8685990c324f210f78d99cc0501312c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-08 14:37:10</sys_updated_on></sp_column></record_update>]]></payload>
+        <payload_hash>-2018165138</payload_hash>
+        <record_name>1</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 14:37:10</sys_created_on>
+        <sys_id>e8685990c324f210f78d99cc0501312e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199c4412f1d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 14:37:10</sys_updated_on>
+        <type>Column</type>
+        <update_guid>ec6859904324f2106219b436b30fca2d</update_guid>
+        <update_guid_history>ec6859904324f2106219b436b30fca2d:-2018165138</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="1">f3652391c338b610f78d99cc0501318a</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-24 13:43:03</sys_created_on>
+        <sys_db_object display_value="" name="sp_column">sp_column</sys_db_object>
+        <sys_id>017b82ac60d44502802b39de684a78a4</sys_id>
+        <sys_metadata>e8685990c324f210f78d99cc0501312c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_column_e8685990c324f210f78d99cc0501312c</sys_update_name>
+        <sys_update_version display_value="sp_column_e8685990c324f210f78d99cc0501312c">e8685990c324f210f78d99cc0501312e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-24 13:43:03</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

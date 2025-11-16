@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allow read for termination_date in x_1825945_mock_ski_team, for users with role x_1825945_mock_ski.roles_estagiario.</description>
+        <local_or_existing>Local</local_or_existing>
+        <name>x_1825945_mock_ski_team.termination_date</name>
+        <operation display_value="read">read</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 14:31:13</sys_created_on>
+        <sys_id>53c30895c3403210f78d99cc05013150</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>x_1825945_mock_ski_team.termination_date</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sys_security_acl_53c30895c3403210f78d99cc05013150</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 14:53:04</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sys_security_acl_53c30895c3403210f78d99cc05013150</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Allow read for termination_date in x_1825945_mock_ski_team, for users with role x_1825945_mock_ski.roles_estagiario.</description><local_or_existing>Local</local_or_existing><name>x_1825945_mock_ski_team.termination_date</name><operation display_value="read">read</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-16 14:31:13</sys_created_on><sys_id>53c30895c3403210f78d99cc05013150</sys_id><sys_mod_count>2</sys_mod_count><sys_name>x_1825945_mock_ski_team.termination_date</sys_name><sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope><sys_update_name>sys_security_acl_53c30895c3403210f78d99cc05013150</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-16 14:53:04</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>580930779</payload_hash>
+        <record_name>x_1825945_mock_ski_team.termination_date</record_name>
+        <reverted_from/>
+        <source>2566084cc3cc7e50f78d99cc050131d2</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 14:53:05</sys_created_on>
+        <sys_id>9309089dc3403210f78d99cc050131c5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1995303da7d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 14:53:05</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>4b09089dd9403210d8c7288ff31939c4</update_guid>
+        <update_guid_history>4b09089dd9403210d8c7288ff31939c4:580930779,6828881df8403210d148eb00c9e400d0:730864239,cb0444956f4032101d538090ef8811a9:590757618</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-17 13:25:22</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>1969ba4339fd43a087fe835180fe0400</sys_id>
+        <sys_metadata>53c30895c3403210f78d99cc05013150</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1825945_mock_ski_team.termination_date</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent display_value="Termination Date">91e672ecc3db6210f78d99cc050131dc</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sys_security_acl_53c30895c3403210f78d99cc05013150</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_53c30895c3403210f78d99cc05013150">9309089dc3403210f78d99cc050131c5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-17 13:25:22</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

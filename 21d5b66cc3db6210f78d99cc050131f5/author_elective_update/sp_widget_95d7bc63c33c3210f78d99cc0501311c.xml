@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="DELETE">
+        <category>custom</category>
+        <client_script/>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>true</has_preview>
+        <id>criando_aviso</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Criando avisos</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-31 00:51:16</sys_created_on>
+        <sys_id>95d7bc63c33c3210f78d99cc0501311c</sys_id>
+        <sys_mod_count>21</sys_mod_count>
+        <sys_name>Criando avisos</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_update_name>sp_widget_95d7bc63c33c3210f78d99cc0501311c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-31 17:26:59</sys_updated_on>
+        <template/>
+    </sp_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</application>
+        <file_path/>
+        <instance_id>f8b4765cdb0a3994199b172913961926</instance_id>
+        <instance_name>dev189998</instance_name>
+        <name>sp_widget_95d7bc63c33c3210f78d99cc0501311c</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_widget"&gt;&lt;sp_widget action="INSERT_OR_UPDATE"&gt;&lt;category&gt;custom&lt;/category&gt;&lt;client_script/&gt;&lt;controller_as&gt;c&lt;/controller_as&gt;&lt;css/&gt;&lt;data_table&gt;sp_instance&lt;/data_table&gt;&lt;demo_data/&gt;&lt;description/&gt;&lt;docs/&gt;&lt;field_list/&gt;&lt;has_preview&gt;true&lt;/has_preview&gt;&lt;id&gt;criando_aviso&lt;/id&gt;&lt;internal&gt;false&lt;/internal&gt;&lt;link&gt;&lt;![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]&gt;&lt;/link&gt;&lt;name&gt;Criando avisos&lt;/name&gt;&lt;option_schema/&gt;&lt;public&gt;false&lt;/public&gt;&lt;roles/&gt;&lt;script&gt;&lt;![CDATA[
+]]&gt;&lt;/script&gt;&lt;servicenow&gt;false&lt;/servicenow&gt;&lt;sys_class_name&gt;sp_widget&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-31 00:51:16&lt;/sys_created_on&gt;&lt;sys_id&gt;95d7bc63c33c3210f78d99cc0501311c&lt;/sys_id&gt;&lt;sys_mod_count&gt;21&lt;/sys_mod_count&gt;&lt;sys_name&gt;Criando avisos&lt;/sys_name&gt;&lt;sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Mock SkillUp"&gt;21d5b66cc3db6210f78d99cc050131f5&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_widget_95d7bc63c33c3210f78d99cc0501311c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-31 17:26:59&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;/sp_widget&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1315616351</payload_hash>
+        <record_name>Criando avisos</record_name>
+        <reverted_from/>
+        <source>170bc869c3d43210f78d99cc0501310b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-31 17:26:59</sys_created_on>
+        <sys_id>9cdbd4ffc37c7210f78d99cc05013106</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a3b4eecbb0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-31 17:26:59</sys_updated_on>
+        <type>Widget</type>
+        <update_guid>54dbd4ff627c7210a4858e9ab27e6c06</update_guid>
+        <update_guid_history>54dbd4ff627c7210a4858e9ab27e6c06:-1315616351,eb3850fb277c7210aa4b38a3615139e6:-84397664,acf7d8bb787c7210a28962ba4d884192:-406012851,ce8710bb877c7210fe00b39de97f016a:-1524110663,1c27d8f7687c72102ef12cc44e09c5a2:-51169111,fd849c37487c72109f10ce129f2ca9b5:-133566738,50549c77db7c721074b91887c25f09b8:1391615288,b5a35077397c7210eed8c0eb30890c9d:1852823852,e7dbfbe7e7f8721010f3d105f7c8a047:2059537684,3cabb7e3e0f87210bf71ec52afc8951c:1451202234,607b772300f87210ee7310a32a5b6a3d:-1165591156,cc3bb363baf87210fb121ac624480827:423125150,c3babba73df87210fda3c6ad3bf85736:-1019453564,85f773e378f87210b8c4883edbc252a9:-1665566196,9e9477af8ab872106961ef35853687fc:-371164072,7b3477afb8b872104f9850b828de6c26:1927455771,9273fb6b7ab872104bf5003be0c0c9b6:-1654007559,a5b13f6b24b872102f479dd344fb5a9f:-1925216543,8c80fb2bc7b872104ad6effef74148f9:1273281081,6760bb6b6bb872100b9840d378e98e3d:1754196937,ae18f4675a3c32103e5bd2a806f1490f:-401381717,aae7b0673d3c321058b6d827610417ac:1153869749</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Criando Avisos">907c987bc37c7210f78d99cc050131d7</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-31 17:29:43</sys_created_on>
+        <sys_db_object display_value="" name="sp_widget">sp_widget</sys_db_object>
+        <sys_id>427fb80a06354f6f939dd5f8137a1c71</sys_id>
+        <sys_metadata>95d7bc63c33c3210f78d99cc0501311c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Criando avisos</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1825945_mock_ski">21d5b66cc3db6210f78d99cc050131f5</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">21d5b66cc3db6210f78d99cc050131f5</sys_scope>
+        <sys_scope_delete display_value="">4f7d55b3f8aa4a389b8f6afc516ab369</sys_scope_delete>
+        <sys_update_name>sp_widget_95d7bc63c33c3210f78d99cc0501311c</sys_update_name>
+        <sys_update_version display_value="sp_widget_95d7bc63c33c3210f78d99cc0501311c">9cdbd4ffc37c7210f78d99cc05013106</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-31 17:29:43</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
